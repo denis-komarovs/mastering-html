@@ -9,23 +9,23 @@ All HTML elements can use global attributes The table below lists only element-s
 
 | Done | Element | What it does | Available attributes |
 | --- | --- | --- | --- |
-|  | `html` | Root element |  |
-|  | `head` | Container for document metadata |  |
-|  | `title` | Document title |  |
-|  | `body` | Document body | onafterprint, onbeforeprint, onbeforeunload, onhashchange, onlanguagechange, onmessage, onmessageerror, onoffline, ononline, onpageswap, onpagehide, onpagereveal, onpageshow, onpopstate, onrejectionhandled, onstorage, onunhandledrejection, onunload |
-|  | `header` | Introductory or navigational aids for a page or section |  |
-|  | `nav` | Section with navigational links |  |
-|  | `main` | Container for the dominant contents of the document |  |
-|  | `footer` | Footer for a page or section |  |
-|  | `section` | Generic document or application section |  |
-|  | `article` | Self-contained syndicatable or reusable composition |  |
-|  | `aside` | Sidebar for tangentially related content |  |
-|  | `address` | Contact information for a page or article element |  |
+| ✓ | `html` | Root element |  |
+| ✓ | `head` | Container for document metadata |  |
+| ✓ | `title` | Document title |  |
+| ✓ | `body` | Document body | onafterprint, onbeforeprint, onbeforeunload, onhashchange, onlanguagechange, onmessage, onmessageerror, onoffline, ononline, onpageswap, onpagehide, onpagereveal, onpageshow, onpopstate, onrejectionhandled, onstorage, onunhandledrejection, onunload |
+| ✓ | `header` | Introductory or navigational aids for a page or section |  |
+| ✓ | `nav` | Section with navigational links |  |
+| ✓ | `main` | Container for the dominant contents of the document |  |
+| ✓ | `footer` | Footer for a page or section |  |
+| ✓ | `section` | Generic document or application section |  |
+| ✓ | `article` | Self-contained syndicatable or reusable composition |  |
+| ✓ | `aside` | Sidebar for tangentially related content |  |
+| ✓ | `address` | Contact information for a page or article element |  |
 |  | `search` | Container for search controls |  |
 |  | `hgroup` | Heading container |  |
-|  | `h1` | Heading level 1 |  |
-|  | `h2` | Heading level 2 |  |
-|  | `h3` | Heading level 3 |  |
+| ✓ | `h1` | Heading level 1 |  |
+| ✓ | `h2` | Heading level 2 |  |
+| ✓ | `h3` | Heading level 3 |  |
 |  | `h4` | Heading level 4 |  |
 |  | `h5` | Heading level 5 |  |
 |  | `h6` | Heading level 6 |  |
@@ -34,31 +34,31 @@ All HTML elements can use global attributes The table below lists only element-s
 
 | Done | Element | What it does | Available attributes |
 | --- | --- | --- | --- |
-|  | `p` | Paragraph |  |
+| ✓ | `p` | Paragraph |  |
 |  | `div` | Generic flow container, or container for name-value groups in dl elements |  |
 |  | `span` | Generic phrasing container |  |
 |  | `br` | Line break, eg in poem or postal address |  |
 |  | `wbr` | Line breaking opportunity |  |
 |  | `hr` | Thematic break |  |
-|  | `strong` | Importance |  |
-|  | `em` | Stress emphasis |  |
-|  | `b` | Keywords |  |
-|  | `i` | Alternate voice |  |
+| ✓ | `strong` | Importance |  |
+| ✓ | `em` | Stress emphasis |  |
+| ✓ | `b` | Keywords |  |
+| ✓ | `i` | Alternate voice |  |
 |  | `u` | Unarticulated annotation |  |
 |  | `s` | Inaccurate text |  |
-|  | `small` | Side comment |  |
-|  | `mark` | Highlight |  |
-|  | `blockquote` | A section quoted from another source | cite |
-|  | `q` | Quotation | cite |
-|  | `cite` | Title of a work |  |
-|  | `abbr` | Abbreviation |  |
+| ✓ | `small` | Side comment |  |
+| ✓ | `mark` | Highlight |  |
+| ✓ | `blockquote` | A section quoted from another source | cite |
+| ✓ | `q` | Quotation | cite |
+| ✓ | `cite` | Title of a work |  |
+| ✓ | `abbr` | Abbreviation |  |
 |  | `dfn` | Defining instance |  |
-|  | `time` | Machine-readable equivalent of date- or time-related data | datetime |
+| ✓ | `time` | Machine-readable equivalent of date- or time-related data | datetime |
 |  | `data` | Machine-readable equivalent | value |
 |  | `del` | A removal from the document | cite, datetime |
 |  | `ins` | An addition to the document | cite, datetime |
-|  | `code` | Computer code |  |
-|  | `pre` | Block of preformatted text |  |
+| ✓ | `code` | Computer code |  |
+| ✓ | `pre` | Block of preformatted text |  |
 |  | `kbd` | User input |  |
 |  | `samp` | Computer output |  |
 |  | `var` | Variable |  |
@@ -69,21 +69,21 @@ All HTML elements can use global attributes The table below lists only element-s
 |  | `ruby` | Ruby annotation(s) |  |
 |  | `rt` | Ruby annotation text |  |
 |  | `rp` | Parenthesis for ruby annotation text |  |
-|  | `ul` | List |  |
-|  | `ol` | Ordered list | reversed, start, type |
-|  | `li` | List item | value* |
+| ✓ | `ul` | List |  |
+| ✓ | `ol` | Ordered list | reversed, start, type |
+| ✓ | `li` | List item | value* |
 |  | `menu` | Menu of commands |  |
-|  | `dl` | Association list consisting of zero or more name-value groups |  |
-|  | `dt` | Legend for corresponding dd element(s) |  |
-|  | `dd` | Content for corresponding dt element(s) |  |
-|  | `figure` | Figure with optional caption |  |
-|  | `figcaption` | Caption for figure |  |
+| ✓ | `dl` | Association list consisting of zero or more name-value groups |  |
+| ✓ | `dt` | Legend for corresponding dd element(s) |  |
+| ✓ | `dd` | Content for corresponding dt element(s) |  |
+| ✓ | `figure` | Figure with optional caption |  |
+| ✓ | `figcaption` | Caption for figure |  |
 
 ## Media and embedded content
 
 | Done | Element | What it does | Available attributes |
 | --- | --- | --- | --- |
-|  | `a` | Hyperlink | href, target, download, ping, rel, hreflang, type, referrerpolicy |
+| ✓ | `a` | Hyperlink | href, target, download, ping, rel, hreflang, type, referrerpolicy |
 |  | `img` | Image | alt, src, srcset, sizes, crossorigin, usemap, ismap, controls, width, height, referrerpolicy, decoding, loading, fetchpriority |
 |  | `picture` | Image |  |
 |  | `source` | Image source for img or media source for video or audio | type, media, src, srcset, sizes, width, height |
@@ -135,8 +135,8 @@ All HTML elements can use global attributes The table below lists only element-s
 
 | Done | Element | What it does | Available attributes |
 | --- | --- | --- | --- |
-|  | `meta` | Stores machine-readable information about the page, such as its character encoding, viewport settings, or search description | name, http-equiv, content, charset, media |
-|  | `link` | Link metadata | href, crossorigin, rel, as, media, hreflang, type, sizes, imagesrcset, imagesizes, referrerpolicy, integrity, blocking, color, disabled, fetchpriority |
+| ✓ | `meta` | Stores machine-readable information about the page, such as its character encoding, viewport settings, or search description | name, http-equiv, content, charset, media |
+| ✓ | `link` | Link metadata | href, crossorigin, rel, as, media, hreflang, type, sizes, imagesrcset, imagesizes, referrerpolicy, integrity, blocking, color, disabled, fetchpriority |
 |  | `base` | Base URL and default target navigable for hyperlinks and forms | href, target |
 |  | `style` | Embedded styling information | media, blocking |
 |  | `script` | Embedded script | src, type, nomodule, async, defer, crossorigin, integrity, referrerpolicy, blocking, fetchpriority |

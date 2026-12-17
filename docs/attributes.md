@@ -12,7 +12,7 @@
 |  | `autocapitalize` | HTML elements | Recommended autocapitalization behavior (for supported input methods) |
 |  | `autocorrect` | HTML elements | Recommended autocorrection behavior (for supported input methods) |
 |  | `autofocus` | HTML elements | Automatically focus the element when the page is loaded |
-|  | `class` | HTML elements | Classes to which the element belongs |
+| ✓ | `class` | HTML elements | Classes to which the element belongs |
 |  | `contenteditable` | HTML elements | Whether the element is editable |
 |  | `customelementregistry` | HTML elements | Whether the parser should leave the element's custom element registry null |
 |  | `dir` | HTML elements | The text directionality of the element |
@@ -31,7 +31,7 @@
 |  | `itemref` | HTML elements | Referenced elements |
 |  | `itemscope` | HTML elements | Introduces a microdata item |
 |  | `itemtype` | HTML elements | Item types of a microdata item |
-|  | `lang` | HTML elements | Language of the element |
+| ✓ | `lang` | HTML elements | Language of the element |
 |  | `nonce` | HTML elements | Cryptographic nonce used in Content Security Policy checks [CSP] |
 |  | `popover` | HTML elements | Makes the element a popover element |
 |  | `slot` | HTML elements | The element's desired slot |
@@ -39,7 +39,7 @@
 |  | `style` | HTML elements | Presentational and formatting instructions |
 |  | `tabindex` | HTML elements | Whether the element is focusable and sequentially focusable, and the relative order of the element for the purposes of sequential focus navigation |
 |  | `title` | HTML elements | Advisory information for the element |
-|  | `title` | abbr, dfn | Full term or expansion of abbreviation |
+| ✓ | `title` | abbr, dfn | Full term or expansion of abbreviation |
 |  | `title` | input | Description of pattern (when used with pattern attribute) |
 |  | `title` | link | Title of the link |
 |  | `title` | link, style | CSS style sheet set name |
@@ -52,19 +52,19 @@
 |  | `as` | link | Destination for a preload request (for rel="preload" and rel="modulepreload") |
 |  | `async` | script | Execute script when available, without blocking while fetching |
 |  | `blocking` | link, script, style | Whether the element is potentially render-blocking |
-|  | `charset` | meta | Character encoding declaration |
+| ✓ | `charset` | meta | Character encoding declaration |
 |  | `color` | link | Color to use when customizing a site's icon (for rel="mask-icon") |
-|  | `content` | meta | Value of the element |
+| ✓ | `content` | meta | Value of the element |
 |  | `defer` | script | Defer script execution |
 |  | `disabled` | link | Whether the link is disabled |
-|  | `href` | link | Address of the hyperlink |
+| ✓ | `href` | link | Address of the hyperlink |
 |  | `href` | base | Document base URL |
 |  | `hreflang` | a, link | Language of the linked resource |
 |  | `http-equiv` | meta | Pragma directive |
 |  | `imagesizes` | link | Image sizes for different page layouts (for rel="preload") |
 |  | `imagesrcset` | link | Images to use in different situations, eg, high-resolution displays, small monitors, etc (for rel="preload") |
 |  | `integrity` | link, script | Integrity metadata used in Subresource Integrity checks [SRI] |
-|  | `name` | meta | Metadata name |
+| ✓ | `name` | meta | Metadata name |
 |  | `nomodule` | script | Prevents execution in user agents that support module scripts |
 |  | `rel` | link | Relationship between the document containing the hyperlink and the destination resource |
 |  | `sizes` | link | Sizes of the icons (for rel="icon") |
@@ -87,7 +87,7 @@
 |  | `default` | track | Enable the track if no other text track is more suitable |
 |  | `download` | a, area | Whether to download the resource instead of navigating to it, and its filename if so |
 |  | `fetchpriority` | img, link, script | Sets the priority for fetches initiated by the element |
-|  | `href` | a, area | Address of the hyperlink |
+| ✓ | `href` | a, area | Address of the hyperlink |
 |  | `ismap` | img | Whether the image is a server-side image map |
 |  | `kind` | track | The type of text track |
 |  | `loading` | iframe, img, audio, video | Used when determining loading deferral |
@@ -194,10 +194,10 @@
 
 | Done | Attribute | Where it applies | What it does |
 | --- | --- | --- | --- |
-|  | `cite` | blockquote, del, ins, q | Link to the source of the quotation or more information about the edit |
+| ✓ | `cite` | blockquote, del, ins, q | Link to the source of the quotation or more information about the edit |
 |  | `closedby` | dialog | Which user actions will close the dialog |
 |  | `datetime` | del, ins | Date and (optionally) time of the change |
-|  | `datetime` | time | Machine-readable value |
+| ✓ | `datetime` | time | Machine-readable value |
 |  | `for` | template | Updates existing content |
 |  | `name` | details | Name of group of mutually-exclusive details elements |
 |  | `name` | slot | Name of shadow tree slot |
