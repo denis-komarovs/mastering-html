@@ -66,7 +66,7 @@
 |  | `integrity` | link, script | Integrity metadata used in Subresource Integrity checks [SRI] |
 | ✓ | `name` | meta | Metadata name |
 |  | `nomodule` | script | Prevents execution in user agents that support module scripts |
-|  | `rel` | link | Relationship between the document containing the hyperlink and the destination resource |
+| ✓ | `rel` | link | Relationship between the document containing the hyperlink and the destination resource |
 |  | `sizes` | link | Sizes of the icons (for rel="icon") |
 |  | `target` | base | Default navigable for hyperlink navigation and form submission |
 |  | `type` | a, link | Hint for the type of the referenced resource |
