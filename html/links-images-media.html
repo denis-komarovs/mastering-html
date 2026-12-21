@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Examples of links, images, and media HTML elements." />
+    <title>Links, Images, and Media</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Links, images, and media</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="document-structure.html">Document Structure</a></li>
+                <li><a href="text-and-lists.html">Text and Lists</a></li>
+                <li><a href="links-images-media.html">Links, Images, and Media</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Links</h2>
+            <p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">Read the HTML reference on MDN</a></p>
+            <p><a href="https://www.w3.org/WAI/" target="_blank" rel="noopener">Open the W3C accessibility introduction
+                    in a new tab</a></p>
+            <p><a href="mailto:hello@example.com">Send an email</a></p>
+            <aside class="tip"><strong>Tip:</strong> Link text should explain where the link goes without relying on
+                surrounding text.</aside>
+            <pre><code>&lt;a href="https://example.com"&gt;
+    Visit the example website
+&lt;/a&gt;</code></pre>
+        </section>
+
+        <section>
+            <h2>Images</h2>
+            <figure>
+                <img class="content-image" src="../assets/small.png" alt="A close-up of a brown tabby cat" width="3000"
+                    height="4500" loading="lazy" />
+                <figcaption>A local image with meaningful alternative text</figcaption>
+            </figure>
+            <aside class="tip"><strong>Tip:</strong> Use alt text to describe useful image information. Decorative
+                images use <code>alt=""</code>.</aside>
+            <pre><code>&lt;img
+    src="small.jpg"
+    alt="A close-up of a brown tabby cat"
+    width="3000"
+    height="4500" /&gt;</code></pre>
+        </section>
+
+        <section>
+            <h2>Responsive images</h2>
+            <picture class="responsive-image">
+                <source media="(min-width: 64rem)" srcset="../assets/large.png" />
+                <source media="(min-width: 40rem)" srcset="../assets/medium.png" />
+                <img src="../assets/small.png" alt="" width="3000" height="4500" loading="lazy" />
+            </picture>
+            <p>Small screens use the cat, medium screens use the forest, and large screens use the mountain</p>
+            <aside class="tip"><strong>Tip:</strong> Use picture when you need different image files for different
+                screen conditions.</aside>
+            <aside class="tip"><strong>Tip:</strong> Make sure you reduce the pixel size of the images before importing
+                to make sure
+                it loads quickly.</aside>
+            <pre><code>&lt;picture&gt;
+    &lt;source media="(min-width: 64rem)" srcset="large.png" /&gt;
+    &lt;source media="(min-width: 40rem)" srcset="medium.png" /&gt;
+    &lt;img src="small.png" alt="" /&gt;
+&lt;/picture&gt;</code></pre>
+        </section>
+
+        <section>
+            <h2>Audio and video</h2>
+            <h3>Audio</h3>
+            <audio controls preload="metadata">
+                <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
+                Your browser does not support the audio element.
+            </audio>
+
+            <h3>Video</h3>
+            <video controls width="480" preload="metadata">
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm"
+                    type="video/webm" />
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                    type="video/mp4" />
+                Your browser does not support the video element.
+            </video>
+            <aside class="tip"><strong>Tip:</strong> Use controls so people can pause, seek, and change the volume. Add
+                captions with track when a video includes speech.</aside>
+            <pre><code>&lt;video controls&gt;
+    &lt;source src="video.webm" type="video/webm" /&gt;
+    &lt;source src="video.mp4" type="video/mp4" /&gt;
+&lt;/video&gt;</code></pre>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built as a hands-on semantic HTML learning project</p>
+    </footer>
+</body>
+
+</html>

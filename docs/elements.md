@@ -84,11 +84,11 @@ All HTML elements can use global attributes The table below lists only element-s
 | Done | Element | What it does | Available attributes |
 | --- | --- | --- | --- |
 | ✓ | `a` | Hyperlink | href, target, download, ping, rel, hreflang, type, referrerpolicy |
-|  | `img` | Image | alt, src, srcset, sizes, crossorigin, usemap, ismap, controls, width, height, referrerpolicy, decoding, loading, fetchpriority |
-|  | `picture` | Image |  |
-|  | `source` | Image source for img or media source for video or audio | type, media, src, srcset, sizes, width, height |
-|  | `audio` | Audio player | src, crossorigin, preload, autoplay, loading, loop, muted, controls |
-|  | `video` | Video player | src, crossorigin, poster, preload, autoplay, playsinline, loading, loop, muted, controls, width, height |
+| ✓ | `img` | Image | alt, src, srcset, sizes, crossorigin, usemap, ismap, controls, width, height, referrerpolicy, decoding, loading, fetchpriority |
+| ✓ | `picture` | Image |  |
+| ✓ | `source` | Image source for img or media source for video or audio | type, media, src, srcset, sizes, width, height |
+| ✓ | `audio` | Audio player | src, crossorigin, preload, autoplay, loading, loop, muted, controls |
+| ✓ | `video` | Video player | src, crossorigin, poster, preload, autoplay, playsinline, loading, loop, muted, controls, width, height |
 |  | `track` | Timed text track | default, kind, label, src, srclang |
 |  | `iframe` | Child navigable | src, srcdoc, name, sandbox, allow, allowfullscreen, width, height, referrerpolicy, loading |
 |  | `embed` | Plugin | src, type, width, height, any* |

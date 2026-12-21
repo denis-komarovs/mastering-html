@@ -187,6 +187,25 @@ figcaption {
     font-style: italic;
 }
 
+figure,
+.responsive-image {
+    display: block;
+    inline-size: 100%;
+    max-inline-size: 48rem;
+    margin-inline: auto;
+}
+
+.content-image,
+.responsive-image img {
+    inline-size: 100%;
+    block-size: clamp(12rem, 55vw, 24rem);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 1.5rem rgb(18 58 99 / 14%);
+    object-fit: cover;
+    object-position: center;
+}
+
 @media (max-width: 40rem) {
     body {
         width: 100%;

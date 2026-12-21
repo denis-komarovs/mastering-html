@@ -79,7 +79,7 @@
 |  | `allow` | iframe | Permissions policy to be applied to the iframe's contents |
 |  | `allowfullscreen` | iframe | Whether to allow the iframe's contents to use requestFullscreen() |
 |  | `autoplay` | audio, video | Hint that the media resource can be started automatically when the page is loaded |
-|  | `controls` | audio, video img, | Show user agent controls |
+| ✓ | `controls` | audio, video img, | Show user agent controls |
 |  | `coords` | area | Coordinates for the shape to be created in an image map |
 |  | `crossorigin` | audio, img, link, script, video | How the element handles crossorigin requests |
 |  | `data` | object | Address of the resource |
@@ -90,26 +90,26 @@
 | ✓ | `href` | a, area | Address of the hyperlink |
 |  | `ismap` | img | Whether the image is a server-side image map |
 |  | `kind` | track | The type of text track |
-|  | `loading` | iframe, img, audio, video | Used when determining loading deferral |
+| ✓ | `loading` | iframe, img, audio, video | Used when determining loading deferral |
 |  | `loop` | audio, video | Whether to loop the media resource |
-|  | `media` | link, meta, source, style | Applicable media |
+| ✓ | `media` | link, meta, source, style | Applicable media |
 |  | `muted` | audio, video | Whether to mute the media resource by default |
 |  | `name` | iframe, object | Name of content navigable |
 |  | `name` | map | Name of image map to reference from the usemap attribute |
 |  | `ping` | a, area | URLs to ping |
 |  | `playsinline` | video | Encourage the user agent to display video content within the element's playback area |
 |  | `poster` | video | Poster frame to show prior to video playback |
-|  | `preload` | audio, video | Hints how much buffering the media resource will likely need |
+| ✓ | `preload` | audio, video | Hints how much buffering the media resource will likely need |
 |  | `referrerpolicy` | a, area, iframe, img, link, script | Referrer policy for fetches initiated by the element |
-|  | `rel` | a, area | Relationship between the location in the document containing the hyperlink and the destination resource |
+| ✓ | `rel` | a, area | Relationship between the location in the document containing the hyperlink and the destination resource |
 |  | `sandbox` | iframe | Security rules for nested content |
 |  | `shape` | area | The kind of shape to be created in an image map |
 |  | `sizes` | img, source | Image sizes for different page layouts |
 |  | `srcdoc` | iframe | A document to render in the iframe |
 |  | `srclang` | track | Language of the text track |
-|  | `srcset` | img, source | Images to use in different situations, eg, high-resolution displays, small monitors, etc |
-|  | `target` | a, area | Navigable for hyperlink navigation |
-|  | `type` | embed, object, source | Type of embedded resource |
+| ✓ | `srcset` | img, source | Images to use in different situations, eg, high-resolution displays, small monitors, etc |
+| ✓ | `target` | a, area | Navigable for hyperlink navigation |
+| ✓ | `type` | embed, object, source | Type of embedded resource |
 |  | `usemap` | img | Name of image map to use |
 
 ## Tables
@@ -131,7 +131,7 @@
 |  | `accept-charset` | form | Character encodings to use for form submission |
 |  | `action` | form | URL to use for form submission |
 |  | `alpha` | input | Allow the color's alpha component to be set |
-|  | `alt` | area, img, input | Replacement text for use when images are not available |
+| ✓ | `alt` | area, img, input | Replacement text for use when images are not available |
 |  | `autocomplete` | form | Default setting for autofill feature for controls in the form |
 |  | `autocomplete` | input, select, textarea | Hint for form autofill feature |
 |  | `checked` | input | Whether the control is checked |
@@ -151,7 +151,7 @@
 |  | `formmethod` | button, input | Variant to use for form submission |
 |  | `formnovalidate` | button, input | Bypass form control validation for form submission |
 |  | `formtarget` | button, input | Navigable for form submission |
-|  | `height` | canvas, embed, iframe, img, input, object, source (in picture), video | Vertical dimension |
+| ✓ | `height` | canvas, embed, iframe, img, input, object, source (in picture), video | Vertical dimension |
 |  | `high` | meter | Low limit of high range |
 |  | `label` | optgroup, option, track | User-visible label |
 |  | `list` | input | List of autocomplete options |
@@ -178,7 +178,7 @@
 |  | `rows` | textarea | Number of lines to show |
 |  | `selected` | option | Whether the option is selected by default |
 |  | `size` | input, select | Size of the control |
-|  | `src` | audio, embed, iframe, img, input, script, source (in video or audio), track, video | Address of the resource |
+| ✓ | `src` | audio, embed, iframe, img, input, script, source (in video or audio), track, video | Address of the resource |
 |  | `step` | input | Granularity to be matched by the form control's value |
 |  | `switch` | input | Whether the control is a switch |
 |  | `target` | form | Navigable for form submission |
