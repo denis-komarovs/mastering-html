@@ -286,6 +286,36 @@ button[type="reset"]:hover {
     background: var(--blue-50);
 }
 
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    inline-size: 100%;
+    min-inline-size: 36rem;
+    border-collapse: collapse;
+}
+
+caption {
+    margin-bottom: var(--space-2);
+    color: var(--blue-900);
+    font-weight: 700;
+    text-align: left;
+}
+
+th,
+td {
+    padding: var(--space-3);
+    border: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+}
+
+thead,
+tfoot {
+    background: var(--blue-50);
+}
+
 @media (max-width: 40rem) {
     body {
         width: 100%;

@@ -35,7 +35,7 @@ All HTML elements can use global attributes The table below lists only element-s
 | Done | Element | What it does | Available attributes |
 | --- | --- | --- | --- |
 | ✓ | `p` | Paragraph |  |
-|  | `div` | Generic flow container, or container for name-value groups in dl elements |  |
+| ✓ | `div` | Generic flow container, or container for name-value groups in dl elements |  |
 |  | `span` | Generic phrasing container |  |
 |  | `br` | Line break, eg in poem or postal address |  |
 |  | `wbr` | Line breaking opportunity |  |
@@ -101,16 +101,16 @@ All HTML elements can use global attributes The table below lists only element-s
 
 | Done | Element | What it does | Available attributes |
 | --- | --- | --- | --- |
-|  | `table` | Table |  |
-|  | `caption` | Table caption |  |
-|  | `colgroup` | Group of columns in a table | span |
-|  | `col` | Table column | span |
-|  | `thead` | Group of heading rows in a table |  |
-|  | `tbody` | Group of rows in a table |  |
-|  | `tfoot` | Group of footer rows in a table |  |
-|  | `tr` | Table row |  |
-|  | `th` | Table header cell | colspan, rowspan, headers, scope, abbr |
-|  | `td` | Table cell | colspan, rowspan, headers |
+| ✓ | `table` | Table |  |
+| ✓ | `caption` | Table caption |  |
+| ✓ | `colgroup` | Group of columns in a table | span |
+| ✓ | `col` | Table column | span |
+| ✓ | `thead` | Group of heading rows in a table |  |
+| ✓ | `tbody` | Group of rows in a table |  |
+| ✓ | `tfoot` | Group of footer rows in a table |  |
+| ✓ | `tr` | Table row |  |
+| ✓ | `th` | Table header cell | colspan, rowspan, headers, scope, abbr |
+| ✓ | `td` | Table cell | colspan, rowspan, headers |
 
 ## Forms
 

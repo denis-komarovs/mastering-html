@@ -120,7 +120,7 @@
 |  | `colspan` | td, th | Number of columns that the cell is to span |
 |  | `headers` | td, th | The header cells for this cell |
 |  | `rowspan` | td, th | Number of rows that the cell is to span |
-|  | `scope` | th | Specifies which cells the header cell applies to |
+| ✓ | `scope` | th | Specifies which cells the header cell applies to |
 |  | `span` | col, colgroup | Number of columns spanned by the element |
 
 ## Forms

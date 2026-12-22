@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Examples of accessible HTML table elements." />
+    <title>Tables</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Tables</h1>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="document-structure.html">Document Structure</a></li>
+                <li><a href="text-and-lists.html">Text and Lists</a></li>
+                <li><a href="links-images-media.html">Links, Images, and Media</a></li>
+                <li><a href="forms.html">Forms</a></li>
+                <li><a href="tables.html">Tables</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Learning progress table</h2>
+            <div class="table-wrapper">
+                <table>
+                    <caption>HTML learning progress</caption>
+                    <colgroup>
+                        <col />
+                        <col />
+                        <col />
+                    </colgroup>
+                    <thead>
+                        <tr>
+                            <th scope="col">Topic</th>
+                            <th scope="col">Elements practised</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Document structure</th>
+                            <td>header, main, section, article, footer</td>
+                            <td>Complete</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Text and lists</th>
+                            <td>p, strong, em, ul, ol, dl</td>
+                            <td>Complete</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Forms</th>
+                            <td>form, label, input, select, button</td>
+                            <td>Complete</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th scope="row">Total</th>
+                            <td>Three topics</td>
+                            <td>In progress</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+            <aside class="tip"><strong>Tip:</strong> Use a table only for data that has rows and columns, not for page
+                layout</aside>
+        </section>
+
+        <section>
+            <h2>Table code example</h2>
+            <pre><code>&lt;table&gt;
+    &lt;caption&gt;HTML learning progress&lt;/caption&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th scope="col"&gt;Topic&lt;/th&gt;
+            &lt;th scope="col"&gt;Status&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;th scope="row"&gt;Forms&lt;/th&gt;
+            &lt;td&gt;Complete&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+            <aside class="tip"><strong>Tip:</strong> Use th for headings and scope to show whether a heading belongs
+                to a row or a column</aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built as a hands-on semantic HTML learning project</p>
+    </footer>
+</body>
+
+</html>
