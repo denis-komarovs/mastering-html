@@ -129,21 +129,21 @@
 | --- | --- | --- | --- |
 |  | `accept` | input | Hint for expected file type in file upload controls |
 |  | `accept-charset` | form | Character encodings to use for form submission |
-|  | `action` | form | URL to use for form submission |
+| ✓ | `action` | form | URL to use for form submission |
 |  | `alpha` | input | Allow the color's alpha component to be set |
 | ✓ | `alt` | area, img, input | Replacement text for use when images are not available |
-|  | `autocomplete` | form | Default setting for autofill feature for controls in the form |
-|  | `autocomplete` | input, select, textarea | Hint for form autofill feature |
-|  | `checked` | input | Whether the control is checked |
+| ✓ | `autocomplete` | form | Default setting for autofill feature for controls in the form |
+| ✓ | `autocomplete` | input, select, textarea | Hint for form autofill feature |
+| ✓ | `checked` | input | Whether the control is checked |
 |  | `colorspace` | input | The color space of the serialized color |
 |  | `cols` | textarea | Maximum number of characters per line |
 |  | `command` | button | Indicates to the targeted element which action to take |
 |  | `commandfor` | button | Targets another element to be invoked |
 |  | `dirname` | input, textarea | Name of form control to use for sending the element's directionality in form submission |
-|  | `disabled` | button, input, optgroup, option, select, textarea, form-associated custom elements | Whether the form control is disabled |
+| ✓ | `disabled` | button, input, optgroup, option, select, textarea, form-associated custom elements | Whether the form control is disabled |
 |  | `disabled` | fieldset | Whether the descendant form controls, except any inside legend, are disabled |
 |  | `enctype` | form | Entry list encoding type to use for form submission |
-|  | `for` | label | Associate the label with form control |
+| ✓ | `for` | label | Associate the label with form control |
 |  | `for` | output | Specifies controls from which the output was calculated |
 |  | `form` | button, fieldset, input, object, output, select, textarea, form-associated custom elements | Associates the element with a form element |
 |  | `formaction` | button, input | URL to use for form submission |
@@ -154,38 +154,38 @@
 | ✓ | `height` | canvas, embed, iframe, img, input, object, source (in picture), video | Vertical dimension |
 |  | `high` | meter | Low limit of high range |
 |  | `label` | optgroup, option, track | User-visible label |
-|  | `list` | input | List of autocomplete options |
+| ✓ | `list` | input | List of autocomplete options |
 |  | `low` | meter | High limit of low range |
 |  | `max` | input | Maximum value |
 |  | `max` | meter, progress | Upper bound of range |
-|  | `maxlength` | input, textarea | Maximum length of value |
-|  | `method` | form | Variant to use for form submission |
+| ✓ | `maxlength` | input, textarea | Maximum length of value |
+| ✓ | `method` | form | Variant to use for form submission |
 |  | `min` | input | Minimum value |
 |  | `min` | meter | Lower bound of range |
-|  | `minlength` | input, textarea | Minimum length of value |
+| ✓ | `minlength` | input, textarea | Minimum length of value |
 |  | `multiple` | input, select | Whether to allow multiple values |
-|  | `name` | button, fieldset, input, output, select, textarea, form-associated custom elements | Name of the element to use for form submission and in the formelements API |
+| ✓ | `name` | button, fieldset, input, output, select, textarea, form-associated custom elements | Name of the element to use for form submission and in the formelements API |
 |  | `name` | form | Name of form to use in the documentforms API |
 |  | `novalidate` | form | Bypass form control validation for form submission |
 |  | `optimum` | meter | Optimum value in gauge |
 |  | `pattern` | input | Pattern to be matched by the form control's value |
-|  | `placeholder` | input, textarea | User-visible label to be placed within the form control |
+| ✓ | `placeholder` | input, textarea | User-visible label to be placed within the form control |
 |  | `popovertarget` | button, input | Targets a popover element to toggle, show, or hide |
 |  | `popovertargetaction` | button, input | Indicates whether a targeted popover element is to be toggled, shown, or hidden |
 |  | `readonly` | input, textarea | Whether to allow the value to be edited by the user |
 |  | `readonly` | form-associated custom elements | Affects willValidate, plus any behavior added by the custom element author |
-|  | `required` | input, select, textarea | Whether the control is required for form submission |
-|  | `rows` | textarea | Number of lines to show |
-|  | `selected` | option | Whether the option is selected by default |
+| ✓ | `required` | input, select, textarea | Whether the control is required for form submission |
+| ✓ | `rows` | textarea | Number of lines to show |
+| ✓ | `selected` | option | Whether the option is selected by default |
 |  | `size` | input, select | Size of the control |
 | ✓ | `src` | audio, embed, iframe, img, input, script, source (in video or audio), track, video | Address of the resource |
 |  | `step` | input | Granularity to be matched by the form control's value |
 |  | `switch` | input | Whether the control is a switch |
 |  | `target` | form | Navigable for form submission |
-|  | `type` | button | Type of button |
-|  | `type` | input | Type of form control |
-|  | `value` | button, option | Value to be used for form submission |
-|  | `value` | input | Value of the form control |
+| ✓ | `type` | button | Type of button |
+| ✓ | `type` | input | Type of form control |
+| ✓ | `value` | button, option | Value to be used for form submission |
+| ✓ | `value` | input | Value of the form control |
 |  | `value` | meter, progress | Current value of the element |
 |  | `width` | canvas, embed, iframe, img, input, object, source (in picture), video | Horizontal dimension |
 |  | `wrap` | textarea | How the value of the form control is to be wrapped for form submission |

@@ -116,17 +116,17 @@ All HTML elements can use global attributes The table below lists only element-s
 
 | Done | Element | What it does | Available attributes |
 | --- | --- | --- | --- |
-|  | `form` | User-submittable form | accept-charset, action, autocomplete, enctype, method, name, novalidate, rel, target |
-|  | `label` | Caption for a form control | for |
-|  | `input` | Form control | accept, alpha, alt, autocomplete, checked, colorspace, dirname, disabled, form, formaction, formenctype, formmethod, formnovalidate, formtarget, height, list, max, maxlength, min, minlength, multiple, name, pattern, placeholder, popovertarget, popovertargetaction, readonly, required, size, src, step, switch, type, value, width |
-|  | `textarea` | Multiline text controls | autocomplete, cols, dirname, disabled, form, maxlength, minlength, name, placeholder, readonly, required, rows, wrap |
-|  | `button` | Button control | command, commandfor, disabled, form, formaction, formenctype, formmethod, formnovalidate, formtarget, name, popovertarget, popovertargetaction, type, value |
-|  | `select` | List box control | autocomplete, disabled, form, multiple, name, required, size |
-|  | `option` | Option in a list box or combo box control | disabled, label, selected, value |
+| ✓ | `form` | User-submittable form | accept-charset, action, autocomplete, enctype, method, name, novalidate, rel, target |
+| ✓ | `label` | Caption for a form control | for |
+| ✓ | `input` | Form control | accept, alpha, alt, autocomplete, checked, colorspace, dirname, disabled, form, formaction, formenctype, formmethod, formnovalidate, formtarget, height, list, max, maxlength, min, minlength, multiple, name, pattern, placeholder, popovertarget, popovertargetaction, readonly, required, size, src, step, switch, type, value, width |
+| ✓ | `textarea` | Multiline text controls | autocomplete, cols, dirname, disabled, form, maxlength, minlength, name, placeholder, readonly, required, rows, wrap |
+| ✓ | `button` | Button control | command, commandfor, disabled, form, formaction, formenctype, formmethod, formnovalidate, formtarget, name, popovertarget, popovertargetaction, type, value |
+| ✓ | `select` | List box control | autocomplete, disabled, form, multiple, name, required, size |
+| ✓ | `option` | Option in a list box or combo box control | disabled, label, selected, value |
 |  | `optgroup` | Group of options in a list box | disabled, label |
-|  | `datalist` | Container for options for combo box control |  |
-|  | `fieldset` | Group of form controls | disabled, form, name |
-|  | `legend` | Caption for fieldset |  |
+| ✓ | `datalist` | Container for options for combo box control |  |
+| ✓ | `fieldset` | Group of form controls | disabled, form, name |
+| ✓ | `legend` | Caption for fieldset |  |
 |  | `output` | Calculated output value | for, form, name |
 |  | `progress` | Progress bar | value, max |
 |  | `meter` | Gauge | value, min, max, low, high, optimum |

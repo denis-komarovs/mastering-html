@@ -206,6 +206,86 @@ figure,
     object-position: center;
 }
 
+form {
+    display: grid;
+    gap: var(--space-5);
+    max-inline-size: 40rem;
+}
+
+fieldset {
+    display: grid;
+    gap: var(--space-3);
+    padding: var(--space-4);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+}
+
+legend,
+label {
+    color: var(--blue-900);
+    font-weight: 700;
+}
+
+legend {
+    padding-inline: var(--space-2);
+}
+
+.choice {
+    color: var(--ink);
+    font-weight: 400;
+}
+
+input:not([type="checkbox"]):not([type="radio"]),
+textarea,
+select {
+    inline-size: 100%;
+    padding: var(--space-3);
+    border: 1px solid var(--border);
+    border-radius: 0.25rem;
+    background: var(--paper);
+    color: var(--ink);
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--blue-700);
+    outline-offset: 2px;
+}
+
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+}
+
+button {
+    padding: var(--space-3) var(--space-4);
+    border: 1px solid var(--blue-700);
+    border-radius: 0.25rem;
+    background: var(--blue-700);
+    color: var(--paper);
+    font-weight: 700;
+}
+
+button[type="reset"] {
+    background: var(--paper);
+    color: var(--blue-700);
+}
+
+button:hover {
+    background: var(--blue-900);
+}
+
+button[type="reset"]:hover {
+    background: var(--blue-50);
+}
+
 @media (max-width: 40rem) {
     body {
         width: 100%;

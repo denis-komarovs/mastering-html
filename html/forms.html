@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Examples of accessible HTML form elements." />
+    <title>Forms</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Forms</h1>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="document-structure.html">Document Structure</a></li>
+                <li><a href="text-and-lists.html">Text and Lists</a></li>
+                <li><a href="links-images-media.html">Links, Images, and Media</a></li>
+                <li><a href="forms.html">Forms</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Contact form</h2>
+            <p>Try moving through this form with the Tab key</p>
+
+            <form action="#" method="get" autocomplete="on">
+                <fieldset>
+                    <legend>Your details</legend>
+
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" autocomplete="name" required minlength="2"
+                        placeholder="Your name" />
+
+                    <label for="email">Email address</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required
+                        placeholder="you@example.com" />
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your message</legend>
+
+                    <label for="topic">Topic</label>
+                    <select id="topic" name="topic" required>
+                        <option value="" selected disabled>Choose a topic</option>
+                        <option value="html">HTML</option>
+                        <option value="accessibility">Accessibility</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" maxlength="500" required
+                        placeholder="Write your message"></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Contact preference</legend>
+
+                    <label class="choice"><input type="radio" name="contact-method" value="email" checked />
+                        Email</label>
+                    <label class="choice"><input type="radio" name="contact-method" value="phone" /> Phone</label>
+                    <label class="choice"><input type="checkbox" name="updates" value="yes" /> Send me learning
+                        updates</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Suggested topic</legend>
+
+                    <label for="suggestion">What would you like to learn next?</label>
+                    <input id="suggestion" name="suggestion" list="topics" placeholder="Start typing" />
+                    <datalist id="topics">
+                        <option value="Tables"></option>
+                        <option value="Interactive elements"></option>
+                        <option value="Web components"></option>
+                    </datalist>
+                </fieldset>
+
+                <div class="form-actions">
+                    <button type="submit">Send message</button>
+                    <button type="reset">Clear form</button>
+                </div>
+            </form>
+
+            <aside class="tip"><strong>Tip:</strong> Every form control needs a visible label that tells people what to
+                enter or choose</aside>
+        </section>
+
+        <section>
+            <h2>Form code example</h2>
+            <pre><code>&lt;label for="email"&gt;Email address&lt;/label&gt;
+&lt;input
+    id="email"
+    name="email"
+    type="email"
+    autocomplete="email"
+    required /&gt;</code></pre>
+            <aside class="tip"><strong>Tip:</strong> The label for value must match the input id value</aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built as a hands-on semantic HTML learning project</p>
+    </footer>
+</body>
+
+</html>
