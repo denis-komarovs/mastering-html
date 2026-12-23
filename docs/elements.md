@@ -127,9 +127,9 @@ All HTML elements can use global attributes The table below lists only element-s
 | ✓ | `datalist` | Container for options for combo box control |  |
 | ✓ | `fieldset` | Group of form controls | disabled, form, name |
 | ✓ | `legend` | Caption for fieldset |  |
-|  | `output` | Calculated output value | for, form, name |
-|  | `progress` | Progress bar | value, max |
-|  | `meter` | Gauge | value, min, max, low, high, optimum |
+| ✓ | `output` | Calculated output value | for, form, name |
+| ✓ | `progress` | Progress bar | value, max |
+| ✓ | `meter` | Gauge | value, min, max, low, high, optimum |
 
 ## Metadata, scripts, and components
 

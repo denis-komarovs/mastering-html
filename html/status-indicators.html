@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Examples of HTML progress, meter, and output elements." />
+    <title>Status Indicators</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Status indicators</h1>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="document-structure.html">Document Structure</a></li>
+                <li><a href="text-and-lists.html">Text and Lists</a></li>
+                <li><a href="links-images-media.html">Links, Images, and Media</a></li>
+                <li><a href="forms.html">Forms</a></li>
+                <li><a href="tables.html">Tables</a></li>
+                <li><a href="interactive-elements.html">Interactive Elements</a></li>
+                <li><a href="metadata.html">Metadata</a></li>
+                <li><a href="advanced-text.html">Advanced Text</a></li>
+                <li><a href="status-indicators.html">Status Indicators</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Progress</h2>
+            <label for="checklist-progress">Checklist progress</label>
+            <progress id="checklist-progress" value="6" max="10">6 out of 10</progress>
+            <p>Six out of ten sections are complete</p>
+            <aside class="tip"><strong>Tip:</strong> Use progress for a task that is moving towards completion</aside>
+        </section>
+
+        <section>
+            <h2>Meter</h2>
+            <label for="accessibility-score">Accessibility score</label>
+            <meter id="accessibility-score" value="0.8" min="0" max="1" low="0.4" high="0.75" optimum="1">80%</meter>
+            <p>A meter shows a measurement within a known range</p>
+            <aside class="tip"><strong>Tip:</strong> Use meter for a measurement, not the progress of a task</aside>
+        </section>
+
+        <section>
+            <h2>Output</h2>
+            <p>Your practice score is <output name="practice-score">7 out of 10</output></p>
+            <p>Output is usually updated by a calculation, but this example uses a fixed result</p>
+            <aside class="tip"><strong>Tip:</strong> Use output when an interface calculates and displays a result
+            </aside>
+        </section>
+
+        <section>
+            <h2>Status code example</h2>
+            <pre><code>&lt;label for="checklist-progress"&gt;Checklist progress&lt;/label&gt;
+&lt;progress id="checklist-progress" value="6" max="10"&gt;
+    6 out of 10
+&lt;/progress&gt;
+
+&lt;meter value="0.8" min="0" max="1" low="0.4" high="0.75" optimum="1"&gt;
+    80%
+&lt;/meter&gt;</code></pre>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built as a hands-on semantic HTML learning project</p>
+    </footer>
+</body>
+
+</html>

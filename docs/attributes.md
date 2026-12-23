@@ -152,22 +152,22 @@
 |  | `formnovalidate` | button, input | Bypass form control validation for form submission |
 |  | `formtarget` | button, input | Navigable for form submission |
 | ✓ | `height` | canvas, embed, iframe, img, input, object, source (in picture), video | Vertical dimension |
-|  | `high` | meter | Low limit of high range |
+| ✓ | `high` | meter | Low limit of high range |
 |  | `label` | optgroup, option, track | User-visible label |
 | ✓ | `list` | input | List of autocomplete options |
-|  | `low` | meter | High limit of low range |
+| ✓ | `low` | meter | High limit of low range |
 |  | `max` | input | Maximum value |
-|  | `max` | meter, progress | Upper bound of range |
+| ✓ | `max` | meter, progress | Upper bound of range |
 | ✓ | `maxlength` | input, textarea | Maximum length of value |
 | ✓ | `method` | form | Variant to use for form submission |
 |  | `min` | input | Minimum value |
-|  | `min` | meter | Lower bound of range |
+| ✓ | `min` | meter | Lower bound of range |
 | ✓ | `minlength` | input, textarea | Minimum length of value |
 |  | `multiple` | input, select | Whether to allow multiple values |
 | ✓ | `name` | button, fieldset, input, output, select, textarea, form-associated custom elements | Name of the element to use for form submission and in the formelements API |
 |  | `name` | form | Name of form to use in the documentforms API |
 |  | `novalidate` | form | Bypass form control validation for form submission |
-|  | `optimum` | meter | Optimum value in gauge |
+| ✓ | `optimum` | meter | Optimum value in gauge |
 |  | `pattern` | input | Pattern to be matched by the form control's value |
 | ✓ | `placeholder` | input, textarea | User-visible label to be placed within the form control |
 | ✓ | `popovertarget` | button, input | Targets a popover element to toggle, show, or hide |
@@ -186,7 +186,7 @@
 | ✓ | `type` | input | Type of form control |
 | ✓ | `value` | button, option | Value to be used for form submission |
 | ✓ | `value` | input | Value of the form control |
-|  | `value` | meter, progress | Current value of the element |
+| ✓ | `value` | meter, progress | Current value of the element |
 |  | `width` | canvas, embed, iframe, img, input, object, source (in picture), video | Horizontal dimension |
 |  | `wrap` | textarea | How the value of the form control is to be wrapped for form submission |
 

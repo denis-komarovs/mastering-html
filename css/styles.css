@@ -377,6 +377,22 @@ kbd {
     box-shadow: 0 1px 0 var(--border);
 }
 
+progress,
+meter {
+    display: block;
+    inline-size: min(100%, 36rem);
+    block-size: 1.5rem;
+    accent-color: var(--blue-700);
+}
+
+output {
+    padding: var(--space-1) var(--space-2);
+    border-radius: 0.25rem;
+    background: var(--blue-100);
+    color: var(--blue-900);
+    font-weight: 700;
+}
+
 .inline-example {
     padding: var(--space-1) var(--space-2);
     border: 1px dashed var(--blue-700);
