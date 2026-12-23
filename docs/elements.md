@@ -139,8 +139,8 @@ All HTML elements can use global attributes The table below lists only element-s
 | ✓ | `link` | Link metadata | href, crossorigin, rel, as, media, hreflang, type, sizes, imagesrcset, imagesizes, referrerpolicy, integrity, blocking, color, disabled, fetchpriority |
 |  | `base` | Base URL and default target navigable for hyperlinks and forms | href, target |
 |  | `style` | Embedded styling information | media, blocking |
-|  | `script` | Embedded script | src, type, nomodule, async, defer, crossorigin, integrity, referrerpolicy, blocking, fetchpriority |
-|  | `noscript` | Fallback content for script |  |
+| ✓ | `script` | Embedded script | src, type, nomodule, async, defer, crossorigin, integrity, referrerpolicy, blocking, fetchpriority |
+| ✓ | `noscript` | Fallback content for script |  |
 | ✓ | `details` | Disclosure control for hiding details | name, open |
 | ✓ | `summary` | Caption for details |  |
 |  | `dialog` | Dialog box or window | open |

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Examples of HTML document metadata and head elements." />
+    <title>Metadata</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script src="../js/checklist.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Metadata</h1>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="document-structure.html">Document Structure</a></li>
+                <li><a href="text-and-lists.html">Text and Lists</a></li>
+                <li><a href="links-images-media.html">Links, Images, and Media</a></li>
+                <li><a href="forms.html">Forms</a></li>
+                <li><a href="tables.html">Tables</a></li>
+                <li><a href="interactive-elements.html">Interactive Elements</a></li>
+                <li><a href="metadata.html">Metadata</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <noscript>
+            <span class="no-script-message">JavaScript is disabled, but this page still works without it</span>
+        </noscript>
+
+        <section>
+            <h2>What is metadata?</h2>
+            <p>Metadata describes the page for browsers, search engines, and other software. It lives inside the head
+                element, so it is not displayed as page content</p>
+            <aside class="tip"><strong>Tip:</strong> The head contains page information, while the body contains the
+                content people read and use</aside>
+        </section>
+
+        <section>
+            <h2>Head code example</h2>
+            <pre><code>&lt;head&gt;
+    &lt;meta charset="UTF-8" /&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+    &lt;meta name="description" content="A short page summary" /&gt;
+    &lt;title&gt;Metadata&lt;/title&gt;
+    &lt;link rel="stylesheet" href="../css/styles.css" /&gt;
+&lt;/head&gt;</code></pre>
+            <aside class="tip"><strong>Tip:</strong> Write a clear title and description for every page</aside>
+        </section>
+
+        <section>
+            <h2>Scripts</h2>
+            <p>This page loads the future checklist script using defer. The browser downloads it while parsing the page,
+                then runs it after the HTML is ready</p>
+            <pre><code>&lt;script src="../js/checklist.js" defer&gt;&lt;/script&gt;
+
+&lt;noscript&gt;
+    This message only appears when JavaScript is disabled
+&lt;/noscript&gt;</code></pre>
+            <aside class="tip"><strong>Tip:</strong> Use defer for a normal script that needs the page HTML to exist
+                before it runs</aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built as a hands-on semantic HTML learning project</p>
+    </footer>
+</body>
+
+</html>

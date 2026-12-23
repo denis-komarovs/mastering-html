@@ -169,6 +169,15 @@ blockquote {
     color: var(--blue-700);
 }
 
+.no-script-message {
+    display: block;
+    padding: var(--space-4);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background: var(--blue-50);
+    color: var(--blue-900);
+}
+
 pre {
     overflow-x: auto;
     padding: var(--space-6);

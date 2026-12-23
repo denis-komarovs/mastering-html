@@ -55,7 +55,7 @@
 | ✓ | `charset` | meta | Character encoding declaration |
 |  | `color` | link | Color to use when customizing a site's icon (for rel="mask-icon") |
 | ✓ | `content` | meta | Value of the element |
-|  | `defer` | script | Defer script execution |
+| ✓ | `defer` | script | Defer script execution |
 |  | `disabled` | link | Whether the link is disabled |
 | ✓ | `href` | link | Address of the hyperlink |
 |  | `href` | base | Document base URL |
