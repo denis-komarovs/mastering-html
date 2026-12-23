@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Examples of advanced HTML text elements." />
+    <title>Advanced Text</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Advanced text</h1>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="document-structure.html">Document Structure</a></li>
+                <li><a href="text-and-lists.html">Text and Lists</a></li>
+                <li><a href="links-images-media.html">Links, Images, and Media</a></li>
+                <li><a href="forms.html">Forms</a></li>
+                <li><a href="tables.html">Tables</a></li>
+                <li><a href="interactive-elements.html">Interactive Elements</a></li>
+                <li><a href="metadata.html">Metadata</a></li>
+                <li><a href="advanced-text.html">Advanced Text</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Generic text and punctuation</h2>
+            <p>A <span class="inline-example">span element</span> groups inline text when no semantic element is more
+                suitable</p>
+            <p>Line one<br />Line two</p>
+            <p>Thisverylongwordhasawbr<wbr />breakopportunitywhenneeded</p>
+            <hr />
+            <p>The word <u>recieve</u> is marked as misspelt</p>
+            <p><s>£20</s> £15 is the current price</p>
+            <aside class="tip"><strong>Tip:</strong> Use span only when another element does not describe the text
+                better</aside>
+        </section>
+
+        <section>
+            <h2>Definitions and edits</h2>
+            <p><dfn>Semantic HTML</dfn> means using elements for their intended meaning</p>
+            <p>The item code is <data value="CAT-001">CAT-001</data></p>
+            <p>The price changed from <del cite="https://example.com/prices" datetime="2026-12-23">£20</del> to
+                <ins cite="https://example.com/prices" datetime="2026-12-23">£15</ins>
+            </p>
+            <aside class="tip"><strong>Tip:</strong> Use del and ins when showing a meaningful change to content
+            </aside>
+        </section>
+
+        <section>
+            <h2>Keyboard, output, and notation</h2>
+            <p>Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to copy</p>
+            <p>The application displays <samp>Copied to clipboard</samp></p>
+            <p>The area of a circle is π × <var>r</var><sup>2</sup></p>
+            <p>Water is H<sub>2</sub>O</p>
+            <aside class="tip"><strong>Tip:</strong> Use kbd for a key someone presses and samp for computer output
+            </aside>
+        </section>
+
+        <section>
+            <h2>Text direction and pronunciation</h2>
+            <p>Visitor name: <bdi>إيان</bdi></p>
+            <p><bdo dir="rtl">This text is displayed from right to left</bdo></p>
+            <p><ruby>漢<rp>(</rp>
+                    <rt>kan</rt>
+                    <rp>)</rp>
+                </ruby> is shown with a pronunciation annotation</p>
+            <aside class="tip"><strong>Tip:</strong> Use bdi when user content could use a different writing direction
+            </aside>
+        </section>
+
+        <section>
+            <h2>Text code example</h2>
+            <pre><code>&lt;p&gt;Press &lt;kbd&gt;Ctrl&lt;/kbd&gt; + &lt;kbd&gt;C&lt;/kbd&gt; to copy&lt;/p&gt;
+
+&lt;p&gt;Water is H&lt;sub&gt;2&lt;/sub&gt;O&lt;/p&gt;
+
+&lt;p&gt;The price changed from
+    &lt;del datetime="2026-12-23"&gt;£20&lt;/del&gt; to
+    &lt;ins datetime="2026-12-23"&gt;£15&lt;/ins&gt;
+&lt;/p&gt;</code></pre>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built as a hands-on semantic HTML learning project</p>
+    </footer>
+</body>
+
+</html>

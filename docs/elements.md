@@ -36,39 +36,39 @@ All HTML elements can use global attributes The table below lists only element-s
 | --- | --- | --- | --- |
 | ✓ | `p` | Paragraph |  |
 | ✓ | `div` | Generic flow container, or container for name-value groups in dl elements |  |
-|  | `span` | Generic phrasing container |  |
-|  | `br` | Line break, eg in poem or postal address |  |
-|  | `wbr` | Line breaking opportunity |  |
-|  | `hr` | Thematic break |  |
+| ✓ | `span` | Generic phrasing container |  |
+| ✓ | `br` | Line break, eg in poem or postal address |  |
+| ✓ | `wbr` | Line breaking opportunity |  |
+| ✓ | `hr` | Thematic break |  |
 | ✓ | `strong` | Importance |  |
 | ✓ | `em` | Stress emphasis |  |
 | ✓ | `b` | Keywords |  |
 | ✓ | `i` | Alternate voice |  |
-|  | `u` | Unarticulated annotation |  |
-|  | `s` | Inaccurate text |  |
+| ✓ | `u` | Unarticulated annotation |  |
+| ✓ | `s` | Inaccurate text |  |
 | ✓ | `small` | Side comment |  |
 | ✓ | `mark` | Highlight |  |
 | ✓ | `blockquote` | A section quoted from another source | cite |
 | ✓ | `q` | Quotation | cite |
 | ✓ | `cite` | Title of a work |  |
 | ✓ | `abbr` | Abbreviation |  |
-|  | `dfn` | Defining instance |  |
+| ✓ | `dfn` | Defining instance |  |
 | ✓ | `time` | Machine-readable equivalent of date- or time-related data | datetime |
-|  | `data` | Machine-readable equivalent | value |
-|  | `del` | A removal from the document | cite, datetime |
-|  | `ins` | An addition to the document | cite, datetime |
+| ✓ | `data` | Machine-readable equivalent | value |
+| ✓ | `del` | A removal from the document | cite, datetime |
+| ✓ | `ins` | An addition to the document | cite, datetime |
 | ✓ | `code` | Computer code |  |
 | ✓ | `pre` | Block of preformatted text |  |
-|  | `kbd` | User input |  |
-|  | `samp` | Computer output |  |
-|  | `var` | Variable |  |
-|  | `sub` | Subscript |  |
-|  | `sup` | Superscript |  |
-|  | `bdi` | Text directionality isolation |  |
-|  | `bdo` | Text directionality formatting |  |
-|  | `ruby` | Ruby annotation(s) |  |
-|  | `rt` | Ruby annotation text |  |
-|  | `rp` | Parenthesis for ruby annotation text |  |
+| ✓ | `kbd` | User input |  |
+| ✓ | `samp` | Computer output |  |
+| ✓ | `var` | Variable |  |
+| ✓ | `sub` | Subscript |  |
+| ✓ | `sup` | Superscript |  |
+| ✓ | `bdi` | Text directionality isolation |  |
+| ✓ | `bdo` | Text directionality formatting |  |
+| ✓ | `ruby` | Ruby annotation(s) |  |
+| ✓ | `rt` | Ruby annotation text |  |
+| ✓ | `rp` | Parenthesis for ruby annotation text |  |
 | ✓ | `ul` | List |  |
 | ✓ | `ol` | Ordered list | reversed, start, type |
 | ✓ | `li` | List item | value* |

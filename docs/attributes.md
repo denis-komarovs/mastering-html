@@ -15,8 +15,8 @@
 | ✓ | `class` | HTML elements | Classes to which the element belongs |
 |  | `contenteditable` | HTML elements | Whether the element is editable |
 |  | `customelementregistry` | HTML elements | Whether the parser should leave the element's custom element registry null |
-|  | `dir` | HTML elements | The text directionality of the element |
-|  | `dir` | bdo | The text directionality of the element |
+| ✓ | `dir` | HTML elements | The text directionality of the element |
+| ✓ | `dir` | bdo | The text directionality of the element |
 |  | `draggable` | HTML elements | Whether the element is draggable |
 |  | `enterkeyhint` | HTML elements | Hint for selecting an enter key action |
 |  | `headingoffset` | HTML elements | Offsets heading levels for descendants |
@@ -196,7 +196,7 @@
 | --- | --- | --- | --- |
 | ✓ | `cite` | blockquote, del, ins, q | Link to the source of the quotation or more information about the edit |
 |  | `closedby` | dialog | Which user actions will close the dialog |
-|  | `datetime` | del, ins | Date and (optionally) time of the change |
+| ✓ | `datetime` | del, ins | Date and (optionally) time of the change |
 | ✓ | `datetime` | time | Machine-readable value |
 |  | `for` | template | Updates existing content |
 |  | `name` | details | Name of group of mutually-exclusive details elements |
@@ -212,7 +212,7 @@
 |  | `shadowrootslotassignment` | template | Sets slot assignment on a declarative shadow root |
 |  | `start` | ol | Starting value of the list |
 |  | `type` | ol | Kind of list marker |
-|  | `value` | data | Machine-readable value |
+| ✓ | `value` | data | Machine-readable value |
 |  | `value` | li | Ordinal value of the list item |
 Source: WHATWG HTML indices
 ## Obsolete attributes - recognise, do not use
