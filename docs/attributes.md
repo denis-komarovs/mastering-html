@@ -33,7 +33,7 @@
 |  | `itemtype` | HTML elements | Item types of a microdata item |
 | ✓ | `lang` | HTML elements | Language of the element |
 |  | `nonce` | HTML elements | Cryptographic nonce used in Content Security Policy checks [CSP] |
-|  | `popover` | HTML elements | Makes the element a popover element |
+| ✓ | `popover` | HTML elements | Makes the element a popover element |
 |  | `slot` | HTML elements | The element's desired slot |
 |  | `spellcheck` | HTML elements | Whether the element is to have its spelling and grammar checked |
 |  | `style` | HTML elements | Presentational and formatting instructions |
@@ -170,8 +170,8 @@
 |  | `optimum` | meter | Optimum value in gauge |
 |  | `pattern` | input | Pattern to be matched by the form control's value |
 | ✓ | `placeholder` | input, textarea | User-visible label to be placed within the form control |
-|  | `popovertarget` | button, input | Targets a popover element to toggle, show, or hide |
-|  | `popovertargetaction` | button, input | Indicates whether a targeted popover element is to be toggled, shown, or hidden |
+| ✓ | `popovertarget` | button, input | Targets a popover element to toggle, show, or hide |
+| ✓ | `popovertargetaction` | button, input | Indicates whether a targeted element is to be toggled, shown, or hidden |
 |  | `readonly` | input, textarea | Whether to allow the value to be edited by the user |
 |  | `readonly` | form-associated custom elements | Affects willValidate, plus any behavior added by the custom element author |
 | ✓ | `required` | input, select, textarea | Whether the control is required for form submission |
@@ -201,7 +201,7 @@
 |  | `for` | template | Updates existing content |
 |  | `name` | details | Name of group of mutually-exclusive details elements |
 |  | `name` | slot | Name of shadow tree slot |
-|  | `open` | details | Whether the details are visible |
+| ✓ | `open` | details | Whether the details are visible |
 |  | `open` | dialog | Whether the dialog box is showing |
 |  | `reversed` | ol | Number the list backwards |
 |  | `shadowrootclonable` | template | Sets clonable on a declarative shadow root |

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Examples of interactive HTML elements that work without JavaScript." />
+    <title>Interactive Elements</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Interactive elements</h1>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="document-structure.html">Document Structure</a></li>
+                <li><a href="text-and-lists.html">Text and Lists</a></li>
+                <li><a href="links-images-media.html">Links, Images, and Media</a></li>
+                <li><a href="forms.html">Forms</a></li>
+                <li><a href="tables.html">Tables</a></li>
+                <li><a href="interactive-elements.html">Interactive Elements</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Details and summary</h2>
+
+            <details>
+                <summary>What is semantic HTML?</summary>
+                <p>Semantic HTML uses elements that describe the meaning of their content, such as article, nav, and
+                    button</p>
+            </details>
+
+            <details open>
+                <summary>Why use a summary?</summary>
+                <p>The summary is the visible control that opens and closes a details section</p>
+            </details>
+
+            <aside class="tip"><strong>Tip:</strong> Use details and summary for optional information that people can
+                show when they want it</aside>
+        </section>
+
+        <section>
+            <h2>Popover</h2>
+            <p>A popover can be shown and hidden with HTML alone in modern browsers</p>
+
+            <button type="button" popovertarget="html-popover">Show HTML tip</button>
+
+            <div id="html-popover" popover>
+                <h3>HTML tip</h3>
+                <p>Use a button for an action and a link for navigation</p>
+                <button type="button" popovertarget="html-popover" popovertargetaction="hide">Close tip</button>
+            </div>
+
+            <aside class="tip"><strong>Tip:</strong> Popovers work well for short extra information, not essential
+                content</aside>
+        </section>
+
+        <section>
+            <h2>Interactive code example</h2>
+            <pre><code>&lt;details&gt;
+    &lt;summary&gt;What is semantic HTML?&lt;/summary&gt;
+    &lt;p&gt;HTML that describes content meaning&lt;/p&gt;
+&lt;/details&gt;
+
+&lt;button type="button" popovertarget="html-tip"&gt;
+    Show tip
+&lt;/button&gt;
+
+&lt;div id="html-tip" popover&gt;
+    A short HTML tip
+&lt;/div&gt;</code></pre>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built as a hands-on semantic HTML learning project</p>
+    </footer>
+</body>
+
+</html>

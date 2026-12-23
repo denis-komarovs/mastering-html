@@ -141,8 +141,8 @@ All HTML elements can use global attributes The table below lists only element-s
 |  | `style` | Embedded styling information | media, blocking |
 |  | `script` | Embedded script | src, type, nomodule, async, defer, crossorigin, integrity, referrerpolicy, blocking, fetchpriority |
 |  | `noscript` | Fallback content for script |  |
-|  | `details` | Disclosure control for hiding details | name, open |
-|  | `summary` | Caption for details |  |
+| ✓ | `details` | Disclosure control for hiding details | name, open |
+| ✓ | `summary` | Caption for details |  |
 |  | `dialog` | Dialog box or window | open |
 |  | `template` | Template | for, shadowrootmode, shadowrootdelegatesfocus, shadowrootserializable, shadowrootslotassignment, shadowrootclonable, shadowrootcustomelementregistry |
 |  | `slot` | Shadow tree slot | name |
