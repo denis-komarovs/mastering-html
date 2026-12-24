@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Examples of HTML elements for embedded and interactive content." />
+    <title>Embedded Content</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script src="../js/canvas-example.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Embedded content</h1>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="document-structure.html">Document Structure</a></li>
+                <li><a href="text-and-lists.html">Text and Lists</a></li>
+                <li><a href="links-images-media.html">Links, Images, and Media</a></li>
+                <li><a href="forms.html">Forms</a></li>
+                <li><a href="tables.html">Tables</a></li>
+                <li><a href="interactive-elements.html">Interactive Elements</a></li>
+                <li><a href="metadata.html">Metadata</a></li>
+                <li><a href="advanced-text.html">Advanced Text</a></li>
+                <li><a href="status-indicators.html">Status Indicators</a></li>
+                <li><a href="embedded-content.html">Embedded Content</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Embedded document</h2>
+            <iframe class="embedded-example" title="The status indicators page" loading="lazy"
+                src="status-indicators.html">
+                Your browser does not support inline frames.
+            </iframe>
+            <aside class="tip"><strong>Tip:</strong> An iframe embeds another document. Give it a descriptive title
+                and keep its viewport small when you want the embedded page to scroll.</aside>
+        </section>
+
+        <section>
+            <h2>Embedded resource</h2>
+            <object class="embedded-example" data="../assets/medium.png" type="image/png" width="600" height="300">
+                <p>The image could not be embedded. <a href="../assets/medium.png">Open it directly</a>.</p>
+            </object>
+            <p><embed src="../assets/small.png" type="image/png" width="180" height="120" /></p>
+            <aside class="tip"><strong>Tip:</strong> Prefer a purpose-built element such as img, audio, or video when
+                one exists. Object provides fallback content. embed does not.</aside>
+        </section>
+
+        <section>
+            <h2>Canvas</h2>
+            <canvas class="embedded-example" id="landscape-canvas" width="600" height="180">
+                Your browser does not support canvas. The canvas normally receives graphics from JavaScript.
+            </canvas>
+            <p>The script draws a simple mountain, sun, and field. The canvas still includes fallback text for
+                unsupported browsers.</p>
+        </section>
+
+        <section>
+            <h2>Image map</h2>
+            <img class="content-image" src="../assets/large.png"
+                alt="A mountain landscape. selecting the image opens the source file" usemap="#landscape-map"
+                width="3000" height="4500" />
+            <map name="landscape-map">
+                <area shape="rect" coords="0,0,3000,4500" href="../assets/large.png"
+                    alt="Open the full mountain image" />
+            </map>
+            <p>The whole image is a linked region in this simple image-map example.</p>
+        </section>
+
+        <section>
+            <h2>Captions track</h2>
+            <video controls width="480" preload="metadata">
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm"
+                    type="video/webm" />
+                <track default kind="captions" label="English" src="../assets/captions.vtt" srclang="en" />
+                Your browser does not support the video element.
+            </video>
+            <aside class="tip"><strong>Tip:</strong> Use a track element to provide captions, descriptions, or chapter
+                markers for media.</aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built as a hands-on semantic HTML learning project</p>
+    </footer>
+</body>
+
+</html>

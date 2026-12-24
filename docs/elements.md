@@ -89,13 +89,13 @@ All HTML elements can use global attributes The table below lists only element-s
 | ✓ | `source` | Image source for img or media source for video or audio | type, media, src, srcset, sizes, width, height |
 | ✓ | `audio` | Audio player | src, crossorigin, preload, autoplay, loading, loop, muted, controls |
 | ✓ | `video` | Video player | src, crossorigin, poster, preload, autoplay, playsinline, loading, loop, muted, controls, width, height |
-|  | `track` | Timed text track | default, kind, label, src, srclang |
-|  | `iframe` | Child navigable | src, srcdoc, name, sandbox, allow, allowfullscreen, width, height, referrerpolicy, loading |
-|  | `embed` | Plugin | src, type, width, height, any* |
-|  | `object` | Image, child navigable, or plugin | data, type, name, form, width, height |
-|  | `canvas` | Scriptable bitmap canvas | width, height |
-|  | `map` | Image map | name |
-|  | `area` | Hyperlink or dead area on an image map | alt, coords, shape, href, target, download, ping, rel, referrerpolicy |
+| ✓ | `track` | Timed text track | default, kind, label, src, srclang |
+| ✓ | `iframe` | Child navigable | src, srcdoc, name, sandbox, allow, allowfullscreen, width, height, referrerpolicy, loading |
+| ✓ | `embed` | Plugin | src, type, width, height, any* |
+| ✓ | `object` | Image, child navigable, or plugin | data, type, name, form, width, height |
+| ✓ | `canvas` | Scriptable bitmap canvas | width, height |
+| ✓ | `map` | Image map | name |
+| ✓ | `area` | Hyperlink or dead area on an image map | alt, coords, shape, href, target, download, ping, rel, referrerpolicy |
 
 ## Tables
 

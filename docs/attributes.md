@@ -80,33 +80,33 @@
 |  | `allowfullscreen` | iframe | Whether to allow the iframe's contents to use requestFullscreen() |
 |  | `autoplay` | audio, video | Hint that the media resource can be started automatically when the page is loaded |
 | ✓ | `controls` | audio, video img, | Show user agent controls |
-|  | `coords` | area | Coordinates for the shape to be created in an image map |
+| ✓ | `coords` | area | Coordinates for the shape to be created in an image map |
 |  | `crossorigin` | audio, img, link, script, video | How the element handles crossorigin requests |
-|  | `data` | object | Address of the resource |
+| ✓ | `data` | object | Address of the resource |
 |  | `decoding` | img | Decoding hint to use when processing this image for presentation |
-|  | `default` | track | Enable the track if no other text track is more suitable |
+| ✓ | `default` | track | Enable the track if no other text track is more suitable |
 |  | `download` | a, area | Whether to download the resource instead of navigating to it, and its filename if so |
 |  | `fetchpriority` | img, link, script | Sets the priority for fetches initiated by the element |
 | ✓ | `href` | a, area | Address of the hyperlink |
 |  | `ismap` | img | Whether the image is a server-side image map |
-|  | `kind` | track | The type of text track |
+| ✓ | `kind` | track | The type of text track |
 | ✓ | `loading` | iframe, img, audio, video | Used when determining loading deferral |
 |  | `loop` | audio, video | Whether to loop the media resource |
 | ✓ | `media` | link, meta, source, style | Applicable media |
 |  | `muted` | audio, video | Whether to mute the media resource by default |
 |  | `name` | iframe, object | Name of content navigable |
-|  | `name` | map | Name of image map to reference from the usemap attribute |
+| ✓ | `name` | map | Name of image map to reference from the usemap attribute |
 |  | `ping` | a, area | URLs to ping |
 |  | `playsinline` | video | Encourage the user agent to display video content within the element's playback area |
 |  | `poster` | video | Poster frame to show prior to video playback |
 | ✓ | `preload` | audio, video | Hints how much buffering the media resource will likely need |
 |  | `referrerpolicy` | a, area, iframe, img, link, script | Referrer policy for fetches initiated by the element |
 | ✓ | `rel` | a, area | Relationship between the location in the document containing the hyperlink and the destination resource |
-|  | `sandbox` | iframe | Security rules for nested content |
-|  | `shape` | area | The kind of shape to be created in an image map |
+| ✓ | `sandbox` | iframe | Security rules for nested content |
+| ✓ | `shape` | area | The kind of shape to be created in an image map |
 |  | `sizes` | img, source | Image sizes for different page layouts |
 |  | `srcdoc` | iframe | A document to render in the iframe |
-|  | `srclang` | track | Language of the text track |
+| ✓ | `srclang` | track | Language of the text track |
 | ✓ | `srcset` | img, source | Images to use in different situations, eg, high-resolution displays, small monitors, etc |
 | ✓ | `target` | a, area | Navigable for hyperlink navigation |
 | ✓ | `type` | embed, object, source | Type of embedded resource |
@@ -153,7 +153,7 @@
 |  | `formtarget` | button, input | Navigable for form submission |
 | ✓ | `height` | canvas, embed, iframe, img, input, object, source (in picture), video | Vertical dimension |
 | ✓ | `high` | meter | Low limit of high range |
-|  | `label` | optgroup, option, track | User-visible label |
+| ✓ | `label` | optgroup, option, track | User-visible label |
 | ✓ | `list` | input | List of autocomplete options |
 | ✓ | `low` | meter | High limit of low range |
 |  | `max` | input | Maximum value |
@@ -187,7 +187,7 @@
 | ✓ | `value` | button, option | Value to be used for form submission |
 | ✓ | `value` | input | Value of the form control |
 | ✓ | `value` | meter, progress | Current value of the element |
-|  | `width` | canvas, embed, iframe, img, input, object, source (in picture), video | Horizontal dimension |
+| ✓ | `width` | canvas, embed, iframe, img, input, object, source (in picture), video | Horizontal dimension |
 |  | `wrap` | textarea | How the value of the form control is to be wrapped for form submission |
 
 ## Interactive and advanced
