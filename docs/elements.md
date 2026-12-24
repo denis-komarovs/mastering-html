@@ -21,14 +21,14 @@ All HTML elements can use global attributes The table below lists only element-s
 | ✓ | `article` | Self-contained syndicatable or reusable composition |  |
 | ✓ | `aside` | Sidebar for tangentially related content |  |
 | ✓ | `address` | Contact information for a page or article element |  |
-|  | `search` | Container for search controls |  |
-|  | `hgroup` | Heading container |  |
+| ✓ | `search` | Container for search controls |  |
+| ✓ | `hgroup` | Heading container |  |
 | ✓ | `h1` | Heading level 1 |  |
 | ✓ | `h2` | Heading level 2 |  |
 | ✓ | `h3` | Heading level 3 |  |
-|  | `h4` | Heading level 4 |  |
-|  | `h5` | Heading level 5 |  |
-|  | `h6` | Heading level 6 |  |
+| ✓ | `h4` | Heading level 4 |  |
+| ✓ | `h5` | Heading level 5 |  |
+| ✓ | `h6` | Heading level 6 |  |
 
 ## Text and lists
 
@@ -72,7 +72,7 @@ All HTML elements can use global attributes The table below lists only element-s
 | ✓ | `ul` | List |  |
 | ✓ | `ol` | Ordered list | reversed, start, type |
 | ✓ | `li` | List item | value* |
-|  | `menu` | Menu of commands |  |
+| ✓ | `menu` | Menu of commands |  |
 | ✓ | `dl` | Association list consisting of zero or more name-value groups |  |
 | ✓ | `dt` | Legend for corresponding dd element(s) |  |
 | ✓ | `dd` | Content for corresponding dt element(s) |  |
@@ -123,7 +123,7 @@ All HTML elements can use global attributes The table below lists only element-s
 | ✓ | `button` | Button control | command, commandfor, disabled, form, formaction, formenctype, formmethod, formnovalidate, formtarget, name, popovertarget, popovertargetaction, type, value |
 | ✓ | `select` | List box control | autocomplete, disabled, form, multiple, name, required, size |
 | ✓ | `option` | Option in a list box or combo box control | disabled, label, selected, value |
-|  | `optgroup` | Group of options in a list box | disabled, label |
+| ✓ | `optgroup` | Group of options in a list box | disabled, label |
 | ✓ | `datalist` | Container for options for combo box control |  |
 | ✓ | `fieldset` | Group of form controls | disabled, form, name |
 | ✓ | `legend` | Caption for fieldset |  |
@@ -137,16 +137,16 @@ All HTML elements can use global attributes The table below lists only element-s
 | --- | --- | --- | --- |
 | ✓ | `meta` | Stores machine-readable information about the page, such as its character encoding, viewport settings, or search description | name, http-equiv, content, charset, media |
 | ✓ | `link` | Link metadata | href, crossorigin, rel, as, media, hreflang, type, sizes, imagesrcset, imagesizes, referrerpolicy, integrity, blocking, color, disabled, fetchpriority |
-|  | `base` | Base URL and default target navigable for hyperlinks and forms | href, target |
-|  | `style` | Embedded styling information | media, blocking |
+| ✓ | `base` | Base URL and default target navigable for hyperlinks and forms | href, target |
+| ✓ | `style` | Embedded styling information | media, blocking |
 | ✓ | `script` | Embedded script | src, type, nomodule, async, defer, crossorigin, integrity, referrerpolicy, blocking, fetchpriority |
 | ✓ | `noscript` | Fallback content for script |  |
 | ✓ | `details` | Disclosure control for hiding details | name, open |
 | ✓ | `summary` | Caption for details |  |
-|  | `dialog` | Dialog box or window | open |
-|  | `template` | Template | for, shadowrootmode, shadowrootdelegatesfocus, shadowrootserializable, shadowrootslotassignment, shadowrootclonable, shadowrootcustomelementregistry |
-|  | `slot` | Shadow tree slot | name |
-|  | `selectedcontent` | Mirrors content from an option |  |
+| ✓ | `dialog` | Dialog box or window | open |
+| ✓ | `template` | Template | for, shadowrootmode, shadowrootdelegatesfocus, shadowrootserializable, shadowrootslotassignment, shadowrootclonable, shadowrootcustomelementregistry |
+| ✓ | `slot` | Shadow tree slot | name |
+| ✓ | `selectedcontent` | Mirrors content from an option |  |
 
 ## Obsolete - recognise, do not use
 

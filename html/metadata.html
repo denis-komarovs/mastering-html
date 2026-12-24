@@ -6,8 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Examples of HTML document metadata and head elements." />
     <title>Metadata</title>
+    <base href="./" />
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/styles.css" />
+    <style>
+        .metadata-example {
+            border-inline-start: 4px solid var(--blue-700);
+        }
+    </style>
     <script src="../js/checklist.js" defer></script>
 </head>
 
@@ -37,7 +43,7 @@
             <span class="no-script-message">JavaScript is disabled, but this page still works without it</span>
         </noscript>
 
-        <section>
+        <section class="metadata-example">
             <h2>What is metadata?</h2>
             <p>Metadata describes the page for browsers, search engines, and other software. It lives inside the head
                 element, so it is not displayed as page content</p>
@@ -55,6 +61,14 @@
     &lt;link rel="stylesheet" href="../css/styles.css" /&gt;
 &lt;/head&gt;</code></pre>
             <aside class="tip"><strong>Tip:</strong> Write a clear title and description for every page</aside>
+        </section>
+
+        <section>
+            <h2>Base and style</h2>
+            <p>This page uses a base element to set its relative-link base to its own folder. Its first section has a
+                small page-specific style from the style element in the head.</p>
+            <aside class="tip"><strong>Tip:</strong> Base affects every relative link on a page, so use it carefully.
+                Prefer a linked stylesheet when styles are shared by multiple pages.</aside>
         </section>
 
         <section>

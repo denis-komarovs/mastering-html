@@ -58,7 +58,7 @@
 | ✓ | `defer` | script | Defer script execution |
 |  | `disabled` | link | Whether the link is disabled |
 | ✓ | `href` | link | Address of the hyperlink |
-|  | `href` | base | Document base URL |
+| ✓ | `href` | base | Document base URL |
 |  | `hreflang` | a, link | Language of the linked resource |
 |  | `http-equiv` | meta | Pragma directive |
 |  | `imagesizes` | link | Image sizes for different page layouts (for rel="preload") |
@@ -200,7 +200,7 @@
 | ✓ | `datetime` | time | Machine-readable value |
 |  | `for` | template | Updates existing content |
 |  | `name` | details | Name of group of mutually-exclusive details elements |
-|  | `name` | slot | Name of shadow tree slot |
+| ✓ | `name` | slot | Name of shadow tree slot |
 | ✓ | `open` | details | Whether the details are visible |
 |  | `open` | dialog | Whether the dialog box is showing |
 |  | `reversed` | ol | Number the list backwards |

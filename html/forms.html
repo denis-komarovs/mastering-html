@@ -55,10 +55,17 @@
                     <label for="topic">Topic</label>
                     <select id="topic" name="topic" required>
                         <option value="" selected disabled>Choose a topic</option>
-                        <option value="html">HTML</option>
-                        <option value="accessibility">Accessibility</option>
-                        <option value="other">Other</option>
+                        <optgroup label="Core topics">
+                            <option value="html">HTML</option>
+                            <option value="accessibility">Accessibility</option>
+                        </optgroup>
+                        <optgroup label="Other">
+                            <option value="other">Other</option>
+                        </optgroup>
                     </select>
+
+                    <aside class="tip"><strong>Tip:</strong> Use optgroup to organise related options in a long list.
+                    </aside>
 
                     <label for="message">Message</label>
                     <textarea id="message" name="message" rows="5" maxlength="500" required

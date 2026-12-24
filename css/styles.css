@@ -225,6 +225,15 @@ form {
     max-inline-size: 40rem;
 }
 
+.search-form {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+}
+
+.search-form label {
+    grid-column: 1 / -1;
+}
+
 fieldset {
     display: grid;
     gap: var(--space-3);
@@ -348,6 +357,26 @@ summary {
 
 details p {
     margin-top: var(--space-3);
+}
+
+dialog {
+    max-inline-size: min(100% - 2rem, 32rem);
+    padding: var(--space-5);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    color: var(--ink);
+}
+
+dialog::backdrop {
+    background: var(--popover-backdrop);
+}
+
+menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    padding: 0;
+    list-style: none;
 }
 
 [popover] {
