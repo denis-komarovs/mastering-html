@@ -15,6 +15,8 @@ The goal is to master HTML by building and testing a website from scratch.
 
 Open `index.html` in your browser.
 
+For the attribute examples that need a server, run `node server.js` from the project folder and open [http://localhost:8000/](http://localhost:8000/). The example server listens only on your computer, limits uploads to 1 MB, and does not save them. Stop it with Ctrl+C.
+
 ## Use of AI
 
 I’ll write the HTML and implement the accessibility features myself to master HTML and learn how to make the site easy to navigate with a keyboard or screen reader.
