@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Recognise obsolete HTML attributes and their modern alternatives." />
+    <title>Obsolete HTML Attributes</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Obsolete HTML attributes</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="document-structure.html">Document Structure</a></li>
+                <li><a href="text-and-lists.html">Text and Lists</a></li>
+                <li><a href="links-images-media.html">Links, Images, and Media</a></li>
+                <li><a href="forms.html">Forms</a></li>
+                <li><a href="tables.html">Tables</a></li>
+                <li><a href="interactive-elements.html">Interactive Elements</a></li>
+                <li><a href="metadata.html">Metadata</a></li>
+                <li><a href="advanced-text.html">Advanced Text</a></li>
+                <li><a href="status-indicators.html">Status Indicators</a></li>
+                <li><a href="embedded-content.html">Embedded Content</a></li>
+                <li><a href="attributes.html">HTML Attributes</a></li>
+                <li><a href="obsolete-elements.html">Obsolete Elements</a></li>
+                <li><a href="obsolete-attributes.html">Obsolete Attributes</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Recognising old attributes</h2>
+            <p>Older HTML used attributes to control presentation, embed plugins, and connect to browser-specific
+                features. The examples below are displayed as text so they can be studied without using the obsolete
+                markup.</p>
+            <aside class="tip"><strong>Tip:</strong> An attribute can be obsolete on one element but still valid on
+                another. For example, <code>for</code> is valid on <code>label</code> and <code>output</code>.</aside>
+        </section>
+        <section>
+            <h2>Presentation and tables</h2>
+            <div class="table-wrapper">
+                <table>
+                    <caption>Old presentation and table attributes</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Attribute</th>
+                            <th scope="col">Old purpose</th>
+                            <th scope="col">Modern approach</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row"><code>align</code>, <code>valign</code></th>
+                            <td>Aligned content</td>
+                            <td>Use CSS alignment properties</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>bgcolor</code></th>
+                            <td>Set a background colour</td>
+                            <td>Use CSS <code>background-color</code></td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>border</code></th>
+                            <td>Set a visual border in older markup</td>
+                            <td>Use CSS <code>border</code></td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>cellpadding</code>, <code>cellspacing</code></th>
+                            <td>Controlled spacing inside and between table cells</td>
+                            <td>Use CSS <code>padding</code>, <code>border-spacing</code>, or
+                                <code>border-collapse</code></td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>hspace</code>, <code>vspace</code></th>
+                            <td>Added space around embedded content</td>
+                            <td>Use CSS margins</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>summary</code> on <code>table</code></th>
+                            <td>Described a table's structure</td>
+                            <td>Use a caption and nearby explanation when needed</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>axis</code>, <code>datapagesize</code></th>
+                            <td>Supplied old table categorisation or data-binding behaviour</td>
+                            <td>Use clear headings and appropriate application code</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <pre><code>&lt;!-- Old --&gt;
+&lt;table bgcolor="lightblue" cellpadding="8"&gt;...&lt;/table&gt;
+
+&lt;!-- Modern --&gt;
+&lt;table class="example-table"&gt;...&lt;/table&gt;</code></pre>
+            <p>Use a stylesheet to set the modern table's background and cell padding.</p>
+        </section>
+        <section>
+            <h2>Links, scripts, and images</h2>
+            <div class="table-wrapper">
+                <table>
+                    <caption>Old link, script, and image attributes</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Attribute and context</th>
+                            <th scope="col">Old purpose</th>
+                            <th scope="col">Modern approach</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row"><code>charset</code> on <code>a</code>, <code>link</code>, or
+                                <code>script</code></th>
+                            <td>Described a linked resource's character encoding</td>
+                            <td>Use UTF-8 and appropriate HTTP headers</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>methods</code>, <code>urn</code></th>
+                            <td>Described link methods or a resource name</td>
+                            <td>Use a normal URL and applicable HTTP behaviour</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>rev</code> on a link</th>
+                            <td>Described a reverse relationship</td>
+                            <td>Use an appropriate <code>rel</code> value</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>language</code>, <code>event</code>, <code>for</code> on
+                                <code>script</code></th>
+                            <td>Specified old scripting language or event-binding behaviour</td>
+                            <td>Use JavaScript and event listeners</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>coords</code>, <code>shape</code> on <code>a</code></th>
+                            <td>Defined an image-map region on a link</td>
+                            <td>Use <code>area</code> within <code>map</code></td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>nohref</code> on <code>area</code></th>
+                            <td>Indicated an inactive image-map region</td>
+                            <td>Omit <code>href</code> for an inactive area</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>longdesc</code></th>
+                            <td>Linked to a longer image description</td>
+                            <td>Provide a normal link to a detailed description when needed</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>lowsrc</code></th>
+                            <td>Supplied a low-resolution image</td>
+                            <td>Use responsive images with <code>srcset</code> and <code>sizes</code></td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>usemap</code> on <code>input</code></th>
+                            <td>Associated an image input with a map</td>
+                            <td>Use an <code>img</code> with <code>usemap</code> and accessible links</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section>
+            <h2>Plugins, frames, and data binding</h2>
+            <div class="table-wrapper">
+                <table>
+                    <caption>Other obsolete attributes</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Attribute</th>
+                            <th scope="col">Old purpose</th>
+                            <th scope="col">Modern approach</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row"><code>archive</code>, <code>classid</code>, <code>codebase</code></th>
+                            <td>Configured legacy embedded objects or plugins</td>
+                            <td>Use supported web technologies appropriate to the resource</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>frameborder</code>, <code>scrolling</code></th>
+                            <td>Controlled frame borders and scrolling</td>
+                            <td>Use CSS and the embedded document's layout</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>datasrc</code>, <code>datafld</code>, <code>dataformatas</code></th>
+                            <td>Connected content to legacy data sources</td>
+                            <td>Use JavaScript and current data APIs</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>dropzone</code></th>
+                            <td>Described an old drag-and-drop target</td>
+                            <td>Use the HTML Drag and Drop API when appropriate</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>contextmenu</code>, <code>onshow</code></th>
+                            <td>Supported a legacy context-menu model</td>
+                            <td>Use appropriate controls and JavaScript events</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Built as a hands-on semantic HTML learning project</p>
+    </footer>
+</body>
+
+</html>

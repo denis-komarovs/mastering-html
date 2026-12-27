@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Recognise obsolete HTML elements and learn their modern alternatives." />
+    <title>Obsolete HTML Elements</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Obsolete HTML elements</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="document-structure.html">Document Structure</a></li>
+                <li><a href="text-and-lists.html">Text and Lists</a></li>
+                <li><a href="links-images-media.html">Links, Images, and Media</a></li>
+                <li><a href="forms.html">Forms</a></li>
+                <li><a href="tables.html">Tables</a></li>
+                <li><a href="interactive-elements.html">Interactive Elements</a></li>
+                <li><a href="metadata.html">Metadata</a></li>
+                <li><a href="advanced-text.html">Advanced Text</a></li>
+                <li><a href="status-indicators.html">Status Indicators</a></li>
+                <li><a href="embedded-content.html">Embedded Content</a></li>
+                <li><a href="attributes.html">HTML Attributes</a></li>
+                <li><a href="obsolete-elements.html">Obsolete Elements</a></li>
+                <li><a href="obsolete-attributes.html">Obsolete Attributes</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Recognise old markup</h2>
+            <p>These elements appeared in older HTML. They should not be used in new pages. Examples are shown as text
+                so they do not affect this document.</p>
+            <aside class="tip"><strong>Tip:</strong> Choose a modern element for meaning and use CSS for presentation.
+            </aside>
+        </section>
+        <section>
+            <h2>Text and presentation</h2>
+            <div class="table-wrapper">
+                <table>
+                    <caption>Obsolete text and presentation elements</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Element</th>
+                            <th scope="col">Old purpose</th>
+                            <th scope="col">Modern approach</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row"><code>acronym</code></th>
+                            <td>Marked an acronym</td>
+                            <td>Use <code>abbr</code></td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>listing</code>, <code>xmp</code>, <code>plaintext</code></th>
+                            <td>Displayed text as literal or preformatted content</td>
+                            <td>Use <code>pre</code> and <code>code</code> with escaped HTML</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>tt</code></th>
+                            <td>Displayed teletype-style text</td>
+                            <td>Use an appropriate element such as <code>code</code>, or CSS for appearance</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>rb</code>, <code>rtc</code></th>
+                            <td>Grouped ruby base text and annotations</td>
+                            <td>Use modern <code>ruby</code> and <code>rt</code> markup</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>strike</code></th>
+                            <td>Displayed struck-through text</td>
+                            <td>Use <code>s</code> for inaccurate content or <code>del</code> for a deletion</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>basefont</code>, <code>font</code>, <code>big</code></th>
+                            <td>Controlled font appearance or size</td>
+                            <td>Use CSS font properties</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>center</code></th>
+                            <td>Centred content</td>
+                            <td>Use CSS alignment</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>blink</code>, <code>marquee</code></th>
+                            <td>Made content blink or scroll</td>
+                            <td>Avoid distracting motion and use CSS animation only when appropriate</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>nobr</code></th>
+                            <td>Prevented line breaks</td>
+                            <td>Use CSS <code>white-space</code> when needed</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>spacer</code>, <code>multicol</code></th>
+                            <td>Added spacing or columns</td>
+                            <td>Use CSS spacing, grid, flexbox, or columns</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <pre><code>&lt;!-- Old --&gt;
+&lt;center&gt;&lt;font color="blue"&gt;Hello&lt;/font&gt;&lt;/center&gt;
+
+&lt;!-- Modern --&gt;
+&lt;p class="greeting"&gt;Hello&lt;/p&gt;</code></pre>
+        </section>
+        <section>
+            <h2>Forms, lists, and embedded content</h2>
+            <div class="table-wrapper">
+                <table>
+                    <caption>Other obsolete elements</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Element</th>
+                            <th scope="col">Old purpose</th>
+                            <th scope="col">Modern approach</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row"><code>dir</code></th>
+                            <td>Listed directory entries</td>
+                            <td>Use <code>ul</code></td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>isindex</code></th>
+                            <td>Provided a single search input</td>
+                            <td>Use <code>search</code> with a form and a labelled input</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>keygen</code></th>
+                            <td>Generated a key pair for forms</td>
+                            <td>Use appropriate modern browser and server APIs for the use case</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>applet</code></th>
+                            <td>Embedded a Java applet</td>
+                            <td>Use supported web technologies appropriate to the task</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>bgsound</code></th>
+                            <td>Played background audio</td>
+                            <td>Use <code>audio</code> with controls</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>frame</code>, <code>frameset</code>, <code>noframes</code></th>
+                            <td>Divided a window into separate documents and provided fallback content</td>
+                            <td>Use normal page structure and CSS layout</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>noembed</code></th>
+                            <td>Provided fallback for embedded content</td>
+                            <td>Use fallback content appropriate to the chosen element</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>param</code></th>
+                            <td>Supplied parameters to an object</td>
+                            <td>Use modern embedding and APIs appropriate to the resource</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>menuitem</code></th>
+                            <td>Represented a command in an old menu model</td>
+                            <td>Use a <code>button</code> or link inside a list or <code>menu</code></td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>nextid</code></th>
+                            <td>Recorded an identifier counter in early HTML tools</td>
+                            <td>Use meaningful, unique <code>id</code> values</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Built as a hands-on semantic HTML learning project</p>
+    </footer>
+</body>
+
+</html>
