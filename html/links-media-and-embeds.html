@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Examples of links, images, and media HTML elements." />
+    <title>Links, Media, & Embedded Content</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script src="../js/canvas-example.js" defer></script>
+    <script src="../js/page-navigation.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Links, Media &amp; Embeds</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="document-structure.html">Document Structure</a></li>
+                <li><a href="text-and-lists.html">Text and Lists</a></li>
+                <li><a href="links-media-and-embeds.html">Links, Media, and Embeds</a></li>
+                <li><a href="forms-and-status-indicators.html">Forms and Status</a></li>
+                <li><a href="tables.html">Tables</a></li>
+                <li><a href="interactive-elements.html">Interactive Elements</a></li>
+                <li><a href="metadata.html">Metadata</a></li>
+                <li><a href="attributes.html">HTML Attributes</a></li>
+                <li><a href="obsolete-elements.html">Obsolete Elements</a></li>
+                <li><a href="obsolete-attributes.html">Obsolete Attributes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="links">
+            <h2 id="section-links">Links</h2>
+            <p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">Read the HTML reference on MDN</a></p>
+            <p><a href="https://www.w3.org/WAI/" target="_blank" rel="noopener">Open the W3C accessibility introduction
+                    in a new tab</a></p>
+            <p><a href="mailto:hello@example.com">Send an email</a></p>
+            <aside class="tip"><strong>Tip:</strong> Link text should explain where the link goes without relying on
+                surrounding text.</aside>
+        </section>
+
+        <section>
+            <h2 id="section-images">Images</h2>
+            <figure>
+                <img class="content-image" src="../assets/small.png" alt="A close-up of a brown tabby cat" width="320"
+                    height="480" loading="lazy" />
+                <figcaption>A local image with meaningful alternative text</figcaption>
+            </figure>
+            <aside class="tip"><strong>Tip:</strong> Use alt text to describe useful image information. Decorative
+                images use <code>alt=""</code>.</aside>
+            <pre><code>&lt;img
+    src="small.png"
+    alt="A close-up of a brown tabby cat"
+    width="320"
+    height="480" /&gt;</code></pre>
+        </section>
+
+        <section>
+            <h2 id="section-responsive-images">Responsive images</h2>
+            <picture class="responsive-image">
+                <source media="(min-width: 64rem)" srcset="../assets/large.png" width="1600" height="1067" />
+                <source media="(min-width: 40rem)" srcset="../assets/medium.png" width="800" height="1200" />
+                <img src="../assets/small.png" alt="" width="320" height="480" loading="lazy" />
+            </picture>
+            <p>Small screens use the cat, medium screens use the forest, and large screens use the mountain. These
+                images
+                are decorative examples, so the image uses an empty alt attribute.</p>
+            <aside class="tip"><strong>Tip:</strong> Use picture when you need different image files for different
+                screen conditions.</aside>
+            <aside class="tip"><strong>Tip:</strong> Make sure you reduce the pixel size of the images before importing
+                to make sure
+                it loads quickly.</aside>
+            <pre><code>&lt;picture&gt;
+    &lt;source media="(min-width: 64rem)" srcset="large.png" /&gt;
+    &lt;source media="(min-width: 40rem)" srcset="medium.png" /&gt;
+    &lt;img src="small.png" alt="" /&gt;
+&lt;/picture&gt;</code></pre>
+        </section>
+
+        <section id="audio-video">
+            <h2 id="section-audio-and-video">Audio and video</h2>
+            <h3>Audio</h3>
+            <audio controls preload="metadata">
+                <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
+                Your browser does not support the audio element.
+            </audio>
+
+            <h3>Video</h3>
+            <video controls width="480" preload="metadata">
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm"
+                    type="video/webm" />
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                    type="video/mp4" />
+                <track default kind="descriptions" label="English visual description" src="../assets/captions.vtt"
+                    srclang="en" />
+                Your browser does not support the video element.
+            </video>
+            <aside class="tip"><strong>Tip:</strong> Use controls so people can pause, seek, and change the volume. Add
+                captions with track when a video includes speech or meaningful sounds. This silent clip uses a text
+                description track for its visual content. Browser support for description tracks varies.</aside>
+            <pre><code>&lt;video controls&gt;
+    &lt;source src="video.webm" type="video/webm" /&gt;
+    &lt;source src="video.mp4" type="video/mp4" /&gt;
+    &lt;track kind="descriptions" src="description.vtt" srclang="en" label="English" /&gt;
+&lt;/video&gt;</code></pre>
+        </section>
+
+        <section id="embedded-document">
+            <h2 id="section-embedded-document">Embedded document</h2>
+            <iframe class="embedded-example" title="The forms and status indicators page" loading="lazy"
+                src="forms-and-status-indicators.html#status-progress">
+                Your browser does not support inline frames.
+            </iframe>
+            <aside class="tip"><strong>Tip:</strong> An iframe embeds another document.</aside>
+        </section>
+
+        <section>
+            <h2 id="section-embedded-resource">Embedded resource</h2>
+            <object class="embedded-example" data="../assets/medium.png" type="image/png" width="600" height="300">
+                <p>The image could not be embedded. <a href="../assets/medium.png">Open it directly</a>.</p>
+            </object>
+            <p><embed src="../assets/small.png" type="image/png" width="180" height="120" /></p>
+            <aside class="tip"><strong>Tip:</strong> Object and embed can display a resource inside a page. Object can
+                also provide fallback content, such as a link to a PDF if it cannot be displayed.
+            </aside>
+        </section>
+
+        <section>
+            <h2 id="section-canvas">Canvas</h2>
+            <canvas class="embedded-example" id="landscape-canvas" width="600" height="180" role="img"
+                aria-label="A blue mountain beneath a yellow sun, with a green field and pale blue sky">
+                A blue mountain beneath a yellow sun, with a green field and pale blue sky.
+            </canvas>
+            <p>The script draws a simple mountain, sun, and field. The canvas still includes fallback text for
+                unsupported browsers.</p>
+        </section>
+
+        <section>
+            <h2 id="section-image-map">Image map</h2>
+            <div class="horizontal-scroll">
+                <img class="fixed-size-image" src="../assets/small.png" alt="A brown tabby cat" usemap="#cat-map"
+                    width="160" height="240" />
+            </div>
+            <map name="cat-map">
+                <area shape="rect" coords="0,0,160,240" href="../assets/small.png" alt="Open the full cat image" />
+            </map>
+            <p>The coordinates describe a rectangle from the top-left corner (0, 0) to the bottom-right corner
+                (160, 240). The image stays at that size so the coordinates match it.</p>
+            <p><a href="../assets/small.png">Open the full cat image</a></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Built as a hands-on semantic HTML learning project</p>
+    </footer>
+</body>
+
+</html>

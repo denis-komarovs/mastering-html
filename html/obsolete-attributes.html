@@ -8,24 +8,22 @@
     <title>Obsolete HTML Attributes</title>
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/styles.css" />
+    <script src="../js/page-navigation.js" defer></script>
 </head>
 
 <body>
     <header>
-        <h1>Obsolete HTML attributes</h1>
+        <h1>Obsolete HTML Attributes</h1>
         <nav>
             <ul>
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="document-structure.html">Document Structure</a></li>
                 <li><a href="text-and-lists.html">Text and Lists</a></li>
-                <li><a href="links-images-media.html">Links, Images, and Media</a></li>
-                <li><a href="forms.html">Forms</a></li>
+                <li><a href="links-media-and-embeds.html">Links, Media, and Embeds</a></li>
+                <li><a href="forms-and-status-indicators.html">Forms and Status</a></li>
                 <li><a href="tables.html">Tables</a></li>
                 <li><a href="interactive-elements.html">Interactive Elements</a></li>
                 <li><a href="metadata.html">Metadata</a></li>
-                <li><a href="advanced-text.html">Advanced Text</a></li>
-                <li><a href="status-indicators.html">Status Indicators</a></li>
-                <li><a href="embedded-content.html">Embedded Content</a></li>
                 <li><a href="attributes.html">HTML Attributes</a></li>
                 <li><a href="obsolete-elements.html">Obsolete Elements</a></li>
                 <li><a href="obsolete-attributes.html">Obsolete Attributes</a></li>
@@ -34,7 +32,7 @@
     </header>
     <main>
         <section>
-            <h2>Recognising old attributes</h2>
+            <h2 id="section-recognising-old-attributes">Recognising old attributes</h2>
             <p>Older HTML used attributes to control presentation, embed plugins, and connect to browser-specific
                 features. The examples below are displayed as text so they can be studied without using the obsolete
                 markup.</p>
@@ -42,7 +40,7 @@
                 another. For example, <code>for</code> is valid on <code>label</code> and <code>output</code>.</aside>
         </section>
         <section>
-            <h2>Presentation and tables</h2>
+            <h2 id="section-presentation-and-tables">Presentation and tables</h2>
             <div class="table-wrapper">
                 <table>
                     <caption>Old presentation and table attributes</caption>
@@ -73,7 +71,8 @@
                             <th scope="row"><code>cellpadding</code>, <code>cellspacing</code></th>
                             <td>Controlled spacing inside and between table cells</td>
                             <td>Use CSS <code>padding</code>, <code>border-spacing</code>, or
-                                <code>border-collapse</code></td>
+                                <code>border-collapse</code>
+                            </td>
                         </tr>
                         <tr>
                             <th scope="row"><code>hspace</code>, <code>vspace</code></th>
@@ -101,7 +100,7 @@
             <p>Use a stylesheet to set the modern table's background and cell padding.</p>
         </section>
         <section>
-            <h2>Links, scripts, and images</h2>
+            <h2 id="section-links-scripts-and-images">Links, scripts, and images</h2>
             <div class="table-wrapper">
                 <table>
                     <caption>Old link, script, and image attributes</caption>
@@ -115,7 +114,8 @@
                     <tbody>
                         <tr>
                             <th scope="row"><code>charset</code> on <code>a</code>, <code>link</code>, or
-                                <code>script</code></th>
+                                <code>script</code>
+                            </th>
                             <td>Described a linked resource's character encoding</td>
                             <td>Use UTF-8 and appropriate HTTP headers</td>
                         </tr>
@@ -131,7 +131,8 @@
                         </tr>
                         <tr>
                             <th scope="row"><code>language</code>, <code>event</code>, <code>for</code> on
-                                <code>script</code></th>
+                                <code>script</code>
+                            </th>
                             <td>Specified old scripting language or event-binding behaviour</td>
                             <td>Use JavaScript and event listeners</td>
                         </tr>
@@ -165,7 +166,7 @@
             </div>
         </section>
         <section>
-            <h2>Plugins, frames, and data binding</h2>
+            <h2 id="section-plugins-frames-and-data-binding">Plugins, frames, and data binding</h2>
             <div class="table-wrapper">
                 <table>
                     <caption>Other obsolete attributes</caption>

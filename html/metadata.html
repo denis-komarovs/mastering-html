@@ -15,6 +15,7 @@
         }
     </style>
     <script src="../js/checklist.js" defer></script>
+    <script src="../js/page-navigation.js" defer></script>
 </head>
 
 <body>
@@ -26,14 +27,11 @@
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="document-structure.html">Document Structure</a></li>
                 <li><a href="text-and-lists.html">Text and Lists</a></li>
-                <li><a href="links-images-media.html">Links, Images, and Media</a></li>
-                <li><a href="forms.html">Forms</a></li>
+                <li><a href="links-media-and-embeds.html">Links, Media, and Embeds</a></li>
+                <li><a href="forms-and-status-indicators.html">Forms and Status</a></li>
                 <li><a href="tables.html">Tables</a></li>
                 <li><a href="interactive-elements.html">Interactive Elements</a></li>
                 <li><a href="metadata.html">Metadata</a></li>
-                <li><a href="advanced-text.html">Advanced Text</a></li>
-                <li><a href="status-indicators.html">Status Indicators</a></li>
-                <li><a href="embedded-content.html">Embedded Content</a></li>
                 <li><a href="attributes.html">HTML Attributes</a></li>
                 <li><a href="obsolete-elements.html">Obsolete Elements</a></li>
                 <li><a href="obsolete-attributes.html">Obsolete Attributes</a></li>
@@ -46,8 +44,8 @@
             <span class="no-script-message">JavaScript is disabled, but this page still works without it</span>
         </noscript>
 
-        <section class="metadata-example">
-            <h2>What is metadata?</h2>
+        <section>
+            <h2 id="section-what-is-metadata">What is metadata?</h2>
             <p>Metadata describes the page for browsers, search engines, and other software. It lives inside the head
                 element, so it is not displayed as page content</p>
             <aside class="tip"><strong>Tip:</strong> The head contains page information, while the body contains the
@@ -55,7 +53,7 @@
         </section>
 
         <section>
-            <h2>Head code example</h2>
+            <h2 id="section-head-code-example">Head code example</h2>
             <pre><code>&lt;head&gt;
     &lt;meta charset="UTF-8" /&gt;
     &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
@@ -67,7 +65,7 @@
         </section>
 
         <section>
-            <h2>Base and style</h2>
+            <h2 id="section-base-and-style">Base and style</h2>
             <p>This page uses a base element to set its relative-link base to its own folder. Its first section has a
                 small page-specific style from the style element in the head.</p>
             <aside class="tip"><strong>Tip:</strong> Base affects every relative link on a page, so use it carefully.
@@ -75,7 +73,7 @@
         </section>
 
         <section>
-            <h2>Scripts</h2>
+            <h2 id="section-scripts">Scripts</h2>
             <p>This page loads the future checklist script using defer. The browser downloads it while parsing the page,
                 then runs it after the HTML is ready</p>
             <pre><code>&lt;script src="../js/checklist.js" defer&gt;&lt;/script&gt;

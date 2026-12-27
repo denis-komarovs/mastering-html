@@ -9,25 +9,23 @@
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/styles.css" />
     <script src="../js/interactive-elements.js" defer></script>
+    <script src="../js/page-navigation.js" defer></script>
 </head>
 
 <body>
     <header>
-        <h1>Interactive elements</h1>
+        <h1>Interactive Elements</h1>
 
         <nav>
             <ul>
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="document-structure.html">Document Structure</a></li>
                 <li><a href="text-and-lists.html">Text and Lists</a></li>
-                <li><a href="links-images-media.html">Links, Images, and Media</a></li>
-                <li><a href="forms.html">Forms</a></li>
+                <li><a href="links-media-and-embeds.html">Links, Media, and Embeds</a></li>
+                <li><a href="forms-and-status-indicators.html">Forms and Status</a></li>
                 <li><a href="tables.html">Tables</a></li>
                 <li><a href="interactive-elements.html">Interactive Elements</a></li>
                 <li><a href="metadata.html">Metadata</a></li>
-                <li><a href="advanced-text.html">Advanced Text</a></li>
-                <li><a href="status-indicators.html">Status Indicators</a></li>
-                <li><a href="embedded-content.html">Embedded Content</a></li>
                 <li><a href="attributes.html">HTML Attributes</a></li>
                 <li><a href="obsolete-elements.html">Obsolete Elements</a></li>
                 <li><a href="obsolete-attributes.html">Obsolete Attributes</a></li>
@@ -37,7 +35,7 @@
 
     <main>
         <section>
-            <h2>Details and summary</h2>
+            <h2 id="section-details-and-summary">Details and summary</h2>
 
             <details>
                 <summary>What is semantic HTML?</summary>
@@ -55,7 +53,7 @@
         </section>
 
         <section>
-            <h2>Popover</h2>
+            <h2 id="section-popover">Popover</h2>
             <p>A popover can be shown and hidden with HTML alone in modern browsers</p>
 
             <button type="button" popovertarget="html-popover">Show HTML tip</button>
@@ -71,7 +69,7 @@
         </section>
 
         <section>
-            <h2>Dialog</h2>
+            <h2 id="section-dialog">Dialog</h2>
             <button id="open-dialog" type="button">Open dialog</button>
             <dialog id="html-dialog" aria-labelledby="dialog-title">
                 <h3 id="dialog-title">A native dialog</h3>
@@ -82,7 +80,7 @@
         </section>
 
         <section>
-            <h2>Template and slot</h2>
+            <h2 id="section-template-and-slot">Template and slot</h2>
             <lesson-card>
                 <span slot="title">Reusable lesson card</span>
                 <span slot="content">The template creates this card, and slots place these two pieces of content.</span>
@@ -116,7 +114,7 @@
         </template>
 
         <section>
-            <h2>Selected content</h2>
+            <h2 id="section-selected-content">Selected content</h2>
             <select class="selected-content-example" aria-label="Choose a learning topic">
                 <button type="button">
                     <selectedcontent></selectedcontent>
@@ -130,7 +128,7 @@
         </section>
 
         <section>
-            <h2>Interactive code example</h2>
+            <h2 id="section-interactive-code-example">Interactive code example</h2>
             <pre><code>&lt;details&gt;
     &lt;summary&gt;What is semantic HTML?&lt;/summary&gt;
     &lt;p&gt;HTML that describes content meaning&lt;/p&gt;

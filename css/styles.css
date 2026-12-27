@@ -1,3 +1,4 @@
+/* Colours and spacing */
 :root {
     --blue-900: #123a63;
     --blue-700: #005ea8;
@@ -9,8 +10,6 @@
     --page: #eaf1f8;
     --border: #c9d8e6;
     --code: #132235;
-    --page-shadow: rgb(18 58 99 / 12%);
-    --image-shadow: rgb(18 58 99 / 14%);
     --popover-shadow: rgb(18 58 99 / 25%);
     --popover-backdrop: rgb(18 58 99 / 20%);
     --space-1: 0.25rem;
@@ -21,16 +20,18 @@
     --space-6: 1.5rem;
     --space-7: 2rem;
     --space-8: 2.5rem;
-    --space-9: 3rem;
 
     color: var(--ink);
     background: var(--page);
     line-height: 1.65;
 }
 
+/* Page layout and scrolling */
 html {
     scrollbar-width: thin;
     scrollbar-color: var(--blue-700) var(--blue-50);
+    /* Keep anchor targets below the sticky header, whose height is measured by JavaScript */
+    scroll-padding-top: calc(var(--header-height, 0px) + var(--space-4));
 }
 
 ::-webkit-scrollbar {
@@ -57,7 +58,6 @@ body {
     margin: 0 auto;
     padding: var(--space-4);
     background: var(--paper);
-    box-shadow: 0 0 2rem var(--page-shadow);
 }
 
 header,
@@ -68,8 +68,17 @@ footer {
 }
 
 body>header {
+    position: sticky;
+    top: var(--space-4);
+    z-index: 20;
+    /* Let the navigation scroll internally if the header is tall on a small screen */
+    max-height: 35vh;
+    overflow-y: auto;
     padding-bottom: var(--space-4);
     border-bottom: 3px solid var(--blue-700);
+    background: var(--paper);
+    /* Cover the gap above the header so page content cannot show through it */
+    box-shadow: 0 calc(-1 * var(--space-4)) 0 var(--paper);
 }
 
 main {
@@ -82,9 +91,13 @@ body>footer {
     color: var(--muted-ink);
 }
 
+/* Typography and content spacing */
 h1,
 h2,
-h3 {
+h3,
+h4,
+h5,
+h6 {
     color: var(--blue-900);
     line-height: 1.2;
 }
@@ -103,30 +116,107 @@ h3 {
     font-size: 1.2rem;
 }
 
+h4 {
+    font-size: 1.15rem;
+}
+
+h5 {
+    font-size: 1.1rem;
+}
+
+h6 {
+    font-size: 1.05rem;
+}
+
 main li+li,
 dd+dt {
     margin-top: var(--space-1);
+}
+
+main section ul,
+main section ol,
+main article ul,
+main article ol {
+    /* Restore room for list markers after the reset removes list padding */
+    padding-inline-start: var(--space-6);
 }
 
 dd {
     margin-left: var(--space-6);
 }
 
+dt {
+    overflow-wrap: anywhere;
+}
+
+.definition-list {
+    display: grid;
+    gap: var(--space-3);
+}
+
+.definition-list>div {
+    padding: var(--space-4);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background: var(--blue-50);
+}
+
+.definition-list dt {
+    color: var(--blue-900);
+    font-weight: 700;
+}
+
+.definition-list dd {
+    margin: var(--space-2) 0 0;
+}
+
 main>*+* {
     margin-top: var(--space-8);
 }
 
+main>section,
+main>article,
+main>aside,
+main>search {
+    min-width: 0;
+    padding: clamp(var(--space-4), 4vw, var(--space-7));
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+}
+
+/* Space sibling elements, then keep headings closer to the content they introduce */
 section>*+*,
-article>*+*,
-article section>*+* {
+article>*+* {
     margin-top: var(--space-5);
 }
 
-main>section:first-child>h2,
-main>article:first-child>h2 {
+section> :is(h3, h4, h5, h6):not(:first-child) {
+    margin-top: var(--space-6);
+}
+
+section> :is(h2, h3, h4, h5, h6)+* {
+    margin-top: var(--space-2);
+}
+
+/* The container already has padding, so its first heading needs no extra top margin
+   Include headings inside an hgroup or an article header as well */
+main>section>h2:first-child,
+main>article>h2:first-child,
+main>aside>h2:first-child,
+main>search>h2:first-child,
+main>section>hgroup:first-child>h2,
+main>article>header:first-child>h2 {
     margin-top: 0;
 }
 
+main>search>*+*,
+main>aside>*+*,
+main>article>header>*+*,
+main>article>footer>*+* {
+    margin-top: var(--space-4);
+}
+
+/* Links and navigation */
 a {
     color: var(--blue-700);
     text-decoration-thickness: 0.12em;
@@ -150,6 +240,12 @@ nav ul {
     list-style: none;
 }
 
+/* Undo the normal list-item margin so menu buttons align in a row */
+main menu li+li {
+    margin-top: 0;
+}
+
+/* Text examples and callouts */
 blockquote {
     padding: var(--space-4) var(--space-6);
     border-left: 4px solid var(--blue-700);
@@ -157,28 +253,29 @@ blockquote {
     font-size: 1.1rem;
 }
 
-.tip {
+.tip,
+.no-script-message {
     padding: var(--space-4);
     border: 1px solid var(--border);
     border-radius: 0.5rem;
     background: var(--blue-50);
     color: var(--blue-900);
+}
+
+.no-script-message {
+    display: block;
+}
+
+*+.tip {
+    margin-top: var(--space-4);
 }
 
 .tip strong {
     color: var(--blue-700);
 }
 
-.no-script-message {
-    display: block;
-    padding: var(--space-4);
-    border: 1px solid var(--border);
-    border-radius: 0.5rem;
-    background: var(--blue-50);
-    color: var(--blue-900);
-}
-
 pre {
+    /* Keep long code lines readable without widening the page */
     overflow-x: auto;
     padding: var(--space-6);
     border-radius: 0.5rem;
@@ -194,6 +291,7 @@ p code {
     color: var(--blue-900);
 }
 
+/* Images and embedded content */
 figcaption {
     margin-top: var(--space-2);
     color: var(--muted-ink);
@@ -214,23 +312,48 @@ figure,
     block-size: clamp(12rem, 55vw, 24rem);
     border: 1px solid var(--border);
     border-radius: 0.5rem;
-    box-shadow: 0 0.5rem 1.5rem var(--image-shadow);
     object-fit: cover;
-    object-position: center;
 }
 
+/* Keep fixed-size content reachable on narrow screens */
+.horizontal-scroll {
+    overflow-x: auto;
+}
+
+.fixed-size-image {
+    max-width: none;
+}
+
+/* Forms and controls */
 form {
     display: grid;
     gap: var(--space-5);
     max-inline-size: 40rem;
 }
 
+.form-field {
+    display: grid;
+    gap: var(--space-2);
+    min-inline-size: 0;
+    max-inline-size: 40rem;
+}
+
+.compact-form {
+    gap: var(--space-4);
+}
+
+.compact-form>button {
+    justify-self: start;
+}
+
 .search-form {
+    /* Put the input and button side by side while allowing the input to shrink */
     grid-template-columns: minmax(0, 1fr) auto;
     align-items: end;
 }
 
 .search-form label {
+    /* The label belongs above both columns */
     grid-column: 1 / -1;
 }
 
@@ -268,6 +391,12 @@ select {
     color: var(--ink);
 }
 
+.form-field input[type="color"] {
+    inline-size: 5rem;
+    min-block-size: 3rem;
+    padding: var(--space-1);
+}
+
 textarea {
     resize: vertical;
 }
@@ -287,6 +416,9 @@ button:focus-visible {
 }
 
 button {
+    cursor: pointer;
+    max-inline-size: 100%;
+    overflow-wrap: anywhere;
     padding: var(--space-3) var(--space-4);
     border: 1px solid var(--blue-700);
     border-radius: 0.25rem;
@@ -308,6 +440,7 @@ button[type="reset"]:hover {
     background: var(--blue-50);
 }
 
+/* Tables */
 .table-wrapper {
     overflow-x: auto;
 }
@@ -338,6 +471,7 @@ tfoot {
     background: var(--blue-50);
 }
 
+/* Interactive elements */
 details {
     padding: var(--space-4);
     border: 1px solid var(--border);
@@ -403,7 +537,6 @@ samp {
 
 kbd {
     border: 1px solid var(--border);
-    box-shadow: 0 1px 0 var(--border);
 }
 
 progress,
@@ -422,6 +555,17 @@ output {
     font-weight: 700;
 }
 
+/* Reusable example styles */
+.responsive-frame {
+    display: block;
+    inline-size: 100%;
+    max-inline-size: 40rem;
+    block-size: 12rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background: var(--paper);
+}
+
 .embedded-example {
     display: block;
     inline-size: 100%;
@@ -432,14 +576,14 @@ output {
 }
 
 iframe.embedded-example {
-    block-size: 18rem;
+    block-size: 32rem;
 }
 
 canvas.embedded-example {
     background: var(--blue-100);
 }
 
-.inline-example {
+.inline-highlight {
     padding: var(--space-1) var(--space-2);
     border: 1px dashed var(--blue-700);
     border-radius: 999px;
@@ -448,11 +592,33 @@ canvas.embedded-example {
     font-weight: 700;
 }
 
+.narrow-example {
+    /* The restricted width makes the wbr line-break opportunity visible */
+    inline-size: min(100%, 18rem);
+    overflow-wrap: break-word;
+    padding: var(--space-3);
+    border: 1px solid var(--border);
+    border-radius: 0.25rem;
+    background: var(--blue-50);
+}
+
+/* Small screens and printing */
 @media (max-width: 40rem) {
     body {
         width: 100%;
         padding: var(--space-2);
-        box-shadow: none;
+    }
+
+    body>header {
+        top: var(--space-2);
+    }
+}
+
+@media (max-width: 24rem) {
+
+    /* Stack the search input and button when there is not enough horizontal space */
+    .search-form {
+        grid-template-columns: minmax(0, 1fr);
     }
 }
 
@@ -460,10 +626,15 @@ canvas.embedded-example {
     body {
         width: auto;
         padding: 0;
-        box-shadow: none;
     }
 
     nav {
         display: none;
+    }
+
+    body>header {
+        position: static;
+        max-height: none;
+        overflow: visible;
     }
 }

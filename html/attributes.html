@@ -5,7 +5,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>HTML Attributes</title>
-    <link rel="preload" href="../assets/small.png" as="image" imagesrcset="../assets/small.png 3000w"
+    <link rel="preload" href="../assets/small.png" as="image" imagesrcset="../assets/small.png 320w"
         imagesizes="300px" />
     <link rel="icon" href="../assets/small.png" sizes="any" />
     <link rel="mask-icon" href="../assets/mask-icon.svg" color="#005ea8" />
@@ -23,24 +23,22 @@
             color: var(--blue-900);
         }
     </style>
+    <script src="../js/page-navigation.js" defer></script>
 </head>
 
 <body>
     <header>
-        <h1>HTML attributes</h1>
+        <h1>HTML Attributes</h1>
         <nav>
             <ul>
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="document-structure.html">Document Structure</a></li>
                 <li><a href="text-and-lists.html">Text and Lists</a></li>
-                <li><a href="links-images-media.html">Links, Images, and Media</a></li>
-                <li><a href="forms.html">Forms</a></li>
+                <li><a href="links-media-and-embeds.html">Links, Media, and Embeds</a></li>
+                <li><a href="forms-and-status-indicators.html">Forms and Status</a></li>
                 <li><a href="tables.html">Tables</a></li>
                 <li><a href="interactive-elements.html">Interactive Elements</a></li>
                 <li><a href="metadata.html">Metadata</a></li>
-                <li><a href="advanced-text.html">Advanced Text</a></li>
-                <li><a href="status-indicators.html">Status Indicators</a></li>
-                <li><a href="embedded-content.html">Embedded Content</a></li>
                 <li><a href="attributes.html">HTML Attributes</a></li>
                 <li><a href="obsolete-elements.html">Obsolete Elements</a></li>
                 <li><a href="obsolete-attributes.html">Obsolete Attributes</a></li>
@@ -49,33 +47,45 @@
     </header>
     <main>
         <section>
-            <h2>Editing and input hints</h2>
+            <h2 id="section-editing-and-input-hints">Editing and input hints</h2>
             <p contenteditable="true" spellcheck="true" title="Click to edit this text" tabindex="0">Edit this sentence
                 and try the spell checker.</p>
             <p draggable="true">This sentence can be dragged.</p>
             <p translate="no">Semantic HTML</p>
-            <form>
-                <label for="attribute-code">Four-digit code</label>
-                <input id="attribute-code" name="code" type="text" inputmode="numeric" enterkeyhint="done"
-                    pattern="[0-9]{4}" title="Enter four digits" maxlength="4" size="4" />
-                <label for="attribute-name">Name</label>
-                <input id="attribute-name" name="name" autocapitalize="words" autocorrect="on" />
-                <label for="attribute-number">Number from 0 to 10, in steps of 2</label>
-                <input id="attribute-number" name="number" type="number" min="0" max="10" step="2" />
-                <label for="attribute-file">Choose images</label>
-                <input id="attribute-file" name="images" type="file" accept="image/*" multiple />
-                <label for="attribute-readonly">Read-only value</label>
-                <input id="attribute-readonly" value="This can be selected but not edited" readonly />
-                <label for="attribute-notes">Notes</label>
-                <textarea id="attribute-notes" name="notes" cols="30" rows="3" wrap="soft"
-                    dirname="notes-direction"></textarea>
+            <form class="compact-form">
+                <div class="form-field">
+                    <label for="attribute-code">Four-digit code</label>
+                    <input id="attribute-code" name="code" type="text" inputmode="numeric" enterkeyhint="done"
+                        pattern="[0-9]{4}" title="Enter four digits" maxlength="4" size="4" />
+                </div>
+                <div class="form-field">
+                    <label for="attribute-name">Name</label>
+                    <input id="attribute-name" name="name" autocapitalize="words" autocorrect="on" />
+                </div>
+                <div class="form-field">
+                    <label for="attribute-number">Number from 0 to 10, in steps of 2</label>
+                    <input id="attribute-number" name="number" type="number" min="0" max="10" step="2" />
+                </div>
+                <div class="form-field">
+                    <label for="attribute-file">Choose images</label>
+                    <input id="attribute-file" name="images" type="file" accept="image/*" multiple />
+                </div>
+                <div class="form-field">
+                    <label for="attribute-readonly">Read-only value</label>
+                    <input id="attribute-readonly" value="This can be selected but not edited" readonly />
+                </div>
+                <div class="form-field">
+                    <label for="attribute-notes">Notes</label>
+                    <textarea id="attribute-notes" name="notes" cols="30" rows="3" wrap="soft"
+                        dirname="notes-direction"></textarea>
+                </div>
                 <button type="submit">Validate example</button>
             </form>
             <aside class="tip"><strong>Tip:</strong> Input hints depend on the browser and device. The pattern is
                 checked when the form is submitted.</aside>
         </section>
         <section>
-            <h2>Lists and disclosures</h2>
+            <h2 id="section-lists-and-disclosures">Lists and disclosures</h2>
             <ol reversed start="5" type="A">
                 <li>First item</li>
                 <li value="3">A different list value</li>
@@ -91,7 +101,7 @@
             </details>
         </section>
         <section>
-            <h2>Disabled and hidden content</h2>
+            <h2 id="section-disabled-and-hidden-content">Disabled and hidden content</h2>
             <fieldset disabled>
                 <legend>Unavailable options</legend><label><input type="checkbox" /> Example option</label>
             </fieldset>
@@ -101,29 +111,36 @@
                 cannot be interacted with.</aside>
         </section>
         <section>
-            <h2>Links and images</h2>
+            <h2 id="section-links-and-images">Links and images</h2>
             <p><a href="../assets/small.png" download="cat.png" hreflang="en" type="image/png">Download the cat
                     image</a></p>
             <img src="../assets/small.png" alt="A brown tabby cat" width="300" height="450" loading="lazy"
                 decoding="async" />
         </section>
         <section>
-            <h2>Form submission options</h2>
-            <p>This demonstration submits to the same page. Choose a file to see the upload control. No file is uploaded
-                by this example.</p>
-            <form id="submission-example" name="submission-example" action="attributes.html" method="get"
-                accept-charset="UTF-8" target="_self">
-                <label for="submission-text">Example text</label>
-                <input id="submission-text" name="text" required />
-                <button type="submit">Submit with validation</button>
-                <button type="submit" formaction="attributes.html" formmethod="get" formtarget="_blank"
-                    formnovalidate>Submit without validation in a new tab</button>
+            <h2 id="section-form-submission-options">Form submission options</h2>
+            <p>These forms submit to the same page to demonstrate validation and submission options.</p>
+            <form class="compact-form" id="submission-example" name="submission-example" action="attributes.html"
+                method="get" accept-charset="UTF-8" target="_self">
+                <div class="form-field">
+                    <label for="submission-text">Example text</label>
+                    <input id="submission-text" name="text" required />
+                </div>
+                <div class="form-actions">
+                    <button type="submit">Submit with validation</button>
+                    <button type="submit" formaction="attributes.html" formmethod="get" formtarget="_blank"
+                        formnovalidate>Submit without validation in a new tab</button>
+                </div>
             </form>
-            <label for="outside-control">Control associated from outside the form</label>
-            <input id="outside-control" form="submission-example" name="outside" />
-            <form action="attributes.html" method="get" novalidate>
-                <label for="no-validation">This form skips validation</label>
-                <input id="no-validation" name="example" required />
+            <div class="form-field">
+                <label for="outside-control">Control associated from outside the form</label>
+                <input id="outside-control" form="submission-example" name="outside" />
+            </div>
+            <form class="compact-form" action="attributes.html" method="get" novalidate>
+                <div class="form-field">
+                    <label for="no-validation">This form skips validation</label>
+                    <input id="no-validation" name="example" required />
+                </div>
                 <button type="submit">Submit</button>
             </form>
             <p>For a real file upload, a server must accept a POST request with
@@ -131,8 +148,8 @@
             </p>
         </section>
         <section>
-            <h2>Table relationships</h2>
-            <div class="table-wrapper">
+            <h2 id="section-table-relationships">Table relationships</h2>
+            <div class="table-wrapper" role="region" aria-label="Learning schedule table" tabindex="0">
                 <table>
                     <caption>Learning schedule</caption>
                     <colgroup span="2"></colgroup>
@@ -162,9 +179,9 @@
                 complex data cells with their headings.</aside>
         </section>
         <section>
-            <h2>Media and embedded pages</h2>
-            <iframe title="A small example document" name="attribute-frame" sandbox allow="fullscreen" allowfullscreen
-                referrerpolicy="no-referrer"
+            <h2 id="section-media-and-embedded-pages">Media and embedded pages</h2>
+            <iframe class="responsive-frame" title="A small example document" name="attribute-frame" sandbox
+                allow="fullscreen" allowfullscreen referrerpolicy="no-referrer"
                 srcdoc="&lt;p&gt;This document is written in the srcdoc attribute.&lt;/p&gt;"></iframe>
             <video controls muted loop autoplay playsinline preload="none" poster="../assets/medium.png" width="480">
                 <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm"
@@ -173,38 +190,44 @@
             </video>
             <p>The muted video requests autoplay and loops. Browsers may block autoplay, so use the controls if needed.
             </p>
-            <img src="../assets/small.png" srcset="../assets/small.png 3000w" sizes="(max-width: 40rem) 100vw, 300px"
-                alt="A brown tabby cat" width="300" height="450" fetchpriority="low" />
+            <img src="../assets/small.png" srcset="../assets/small.png 320w" sizes="(max-width: 40rem) 100vw, 300px"
+                alt="A brown tabby cat" width="320" height="480" fetchpriority="low" />
         </section>
-        <section itemscope itemtype="https://schema.org/Book" itemid="https://example.com/books/html-guide"
-            itemref="book-author">
-            <h2>Microdata</h2>
-            <p>Title: <span itemprop="name">A guide to HTML</span></p>
+        <section>
+            <h2 id="section-microdata">Microdata</h2>
+            <div itemscope itemtype="https://schema.org/Book" itemid="https://example.com/books/html-guide"
+                itemref="book-author">
+                <p>Title: <span itemprop="name">A guide to HTML</span></p>
+            </div>
+            <p id="book-author">Author: <span itemprop="author">Example author</span></p>
             <p>Microdata adds machine-readable properties to visible content.</p>
         </section>
-        <p id="book-author">Author: <span itemprop="author">Example author</span></p>
         <section>
-            <h2>Dialog and modern controls</h2>
+            <h2 id="section-dialog-and-modern-controls">Dialog and modern controls</h2>
             <button type="button" commandfor="attribute-dialog" command="show-modal">Open dialog</button>
             <dialog id="attribute-dialog" closedby="any">
                 <h3>Dialog example</h3>
                 <p>Close with the button or Escape.</p>
                 <form method="dialog"><button autofocus>Close</button></form>
             </dialog>
-            <label for="colour-example">Colour (alpha and colour space support varies)</label>
-            <input id="colour-example" type="color" alpha colorspace="limited-srgb" />
-            <label class="choice"><input type="checkbox" switch /> Example switch</label>
+            <div class="form-field">
+                <label for="colour-example">Colour (alpha and colour space support varies)</label>
+                <input id="colour-example" type="color" alpha colorspace="limited-srgb" />
+            </div>
+            <p><label class="choice"><input type="checkbox" switch /> Example switch</label></p>
             <aside class="tip"><strong>Tip:</strong> Some newer attributes depend on browser support.</aside>
         </section>
         <section>
-            <h2>More attribute examples</h2>
+            <h2 id="section-more-attribute-examples">More attribute examples</h2>
             <p class="attribute-example-note">The page head contains examples of async, nomodule, blocking and icon
                 attributes.</p>
             <p style="color: #005ea8">An inline style applies to this paragraph.</p>
             <p><a href="../index.html" accesskey="h">Home (access key H)</a></p>
             <p>The modifier keys used with an access key vary by browser and operating system.</p>
-            <label for="quantity-example">Quantity</label>
-            <input id="quantity-example" type="number" value="2" min="0" />
+            <div class="form-field">
+                <label for="quantity-example">Quantity</label>
+                <input id="quantity-example" type="number" value="2" min="0" />
+            </div>
             <p>Total at £5 each: £<output id="total-example" for="quantity-example">10</output></p>
             <dialog open style="position: static; margin: 0">
                 <p>This is a non-modal dialog shown with the open attribute.</p>
@@ -219,12 +242,14 @@
             <p>Declarative shadow root options depend on browser support.</p>
         </section>
         <section>
-            <h2>Advanced and server examples</h2>
+            <h2 id="section-advanced-and-server-examples">Advanced and server examples</h2>
             <p>Run the local server described in the README before trying the upload, image map, ping, and nonce
                 examples.</p>
-            <form action="/upload" method="post" enctype="multipart/form-data">
-                <label for="upload-example">Choose a small file</label>
-                <input id="upload-example" name="file" type="file" />
+            <form class="compact-form" action="/upload" method="post" enctype="multipart/form-data">
+                <div class="form-field">
+                    <label for="upload-example">Choose a small file</label>
+                    <input id="upload-example" name="file" type="file" />
+                </div>
                 <button type="submit" formenctype="multipart/form-data">Send example upload</button>
             </form>
             <p><a href="/map-result"><img src="../assets/small.png" alt="Click the cat to send image coordinates"
@@ -232,7 +257,7 @@
             <p><a href="/ping-result" ping="/ping">Send an example ping</a> · <a href="/nonce-example">Open the nonce
                     example</a></p>
             <p>Neither the uploaded file nor the ping is saved.</p>
-            <iframe title="Base target example"
+            <iframe class="responsive-frame" title="Base target example"
                 srcdoc="&lt;!doctype html&gt;&lt;html lang='en'&gt;&lt;head&gt;&lt;base target='_blank'&gt;&lt;title&gt;Base target example&lt;/title&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;The base target opens this &lt;a href='../index.html'&gt;home link&lt;/a&gt; in a new tab.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
             <button type="button" is="learning-button">Customised button</button>
             <form><label>Custom read-only field <learning-field name="example" readonly></learning-field></label></form>
@@ -253,7 +278,7 @@
             <p>These component features are experimental. Unsupported browsers may ignore them.</p>
         </section>
         <section>
-            <h2>Attributes that need more setup</h2>
+            <h2 id="section-attributes-that-need-more-setup">Attributes that need more setup</h2>
             <p>Some attributes depend on a server, a security policy, a custom element, or a particular browser. The
                 following examples show their syntax. They are not active on this page.</p>
             <h3>Loading and security</h3>
@@ -288,31 +313,56 @@
                 browser
                 support. They control how a component's isolated content is created and accessed.</p>
             <h3>Other specialised attributes</h3>
-            <dl>
-                <dt>autofocus</dt>
-                <dd>Moves focus to a control on load. Use carefully because it can interrupt keyboard and screen-reader
-                    users.</dd>
-                <dt>customelementregistry and shadowrootcustomelementregistry</dt>
-                <dd>Control custom element registry behaviour in advanced component setups. Support varies.</dd>
-                <dt>headingoffset and headingreset</dt>
-                <dd>Control heading level offsets in supporting browsers.</dd>
-                <dt>is</dt>
-                <dd>Identifies a customised built-in element registered with JavaScript.</dd>
-                <dt>color, sizes, disabled and title on link</dt>
-                <dd>Configure certain icon links or stylesheet links. A stylesheet title can identify a style sheet set.
-                </dd>
-                <dt>target on base</dt>
-                <dd>Sets the default browsing target for links and forms in the document.</dd>
-                <dt>autoplay</dt>
-                <dd>Requests automatic media playback, which browsers may block.</dd>
-                <dt>ping</dt>
-                <dd>Sends a request to an endpoint when a link is followed. It requires an appropriate endpoint.</dd>
-                <dt>readonly on a form-associated custom element</dt>
-                <dd>Affects validation. The custom element must implement its own read-only behaviour.</dd>
-                <dt>for on template</dt>
-                <dd>Relates to a newer template feature whose support varies.</dd>
-                <dt>shadowrootslotassignment</dt>
-                <dd>Controls how slots are assigned within a declarative shadow root in supporting browsers.</dd>
+            <p>These attributes are used in specific situations. Some newer features depend on browser support.</p>
+            <dl class="definition-list">
+                <div>
+                    <dt><code>autofocus</code></dt>
+                    <dd>Moves focus to a control when the page loads or a dialog opens. Use it carefully because it can
+                        interrupt keyboard and screen-reader users.</dd>
+                </div>
+                <div>
+                    <dt><code>customelementregistry</code> and <code>shadowrootcustomelementregistry</code></dt>
+                    <dd>Control registry behaviour in advanced custom element and shadow-root setups.</dd>
+                </div>
+                <div>
+                    <dt><code>headingoffset</code> and <code>headingreset</code></dt>
+                    <dd>Control heading level offsets in supporting browsers.</dd>
+                </div>
+                <div>
+                    <dt><code>is</code></dt>
+                    <dd>Identifies a customised built-in element registered with JavaScript.</dd>
+                </div>
+                <div>
+                    <dt><code>color</code>, <code>sizes</code>, <code>disabled</code> and <code>title</code> on
+                        <code>link</code></dt>
+                    <dd>Configure certain icon links or stylesheet links. A stylesheet title can identify a stylesheet
+                        set.</dd>
+                </div>
+                <div>
+                    <dt><code>target</code> on <code>base</code></dt>
+                    <dd>Sets the default browsing target for links and forms in the document.</dd>
+                </div>
+                <div>
+                    <dt><code>autoplay</code></dt>
+                    <dd>Requests automatic media playback, which browsers may block.</dd>
+                </div>
+                <div>
+                    <dt><code>ping</code></dt>
+                    <dd>Sends a request to an endpoint when a link is followed. It requires an appropriate endpoint.
+                    </dd>
+                </div>
+                <div>
+                    <dt><code>readonly</code> on a form-associated custom element</dt>
+                    <dd>Affects validation. The custom element must implement its own read-only behaviour.</dd>
+                </div>
+                <div>
+                    <dt><code>for</code> on <code>template</code></dt>
+                    <dd>Targets a named marker or region for a streaming template in supporting browsers.</dd>
+                </div>
+                <div>
+                    <dt><code>shadowrootslotassignment</code></dt>
+                    <dd>Controls how slots are assigned within a declarative shadow root in supporting browsers.</dd>
+                </div>
             </dl>
         </section>
     </main>
