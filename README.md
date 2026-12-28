@@ -21,6 +21,16 @@ For the attribute examples that need a server, run `node server.js` from the pro
 
 Press Tab when a page opens to reveal the skip link, then press Enter to move to the main content. Use Tab and Shift+Tab to move through controls, Enter to follow links, and Space or Enter to activate buttons. Use the arrow keys to explore controls such as radio groups and scrollable examples. Press Escape to close a modal dialog.
 
+## HTML discovery
+
+Select **Discover HTML** (or **Discovery** on smaller screens) in the top-right corner and turn discovery mode on. Point at an element to see its opening tag and attributes. Long attribute values are shortened in the label. Click the element or rest the mouse over it briefly to mark its element and attributes as found. Hovering over a code example also counts the HTML shown in it. Supporting elements without a visible box, such as a video's track, count when you discover their parent.
+
+Found items are shown in green. Hovering over a new discovery or clicking an element plays a short sound, which can be turned off in the discovery panel. Your browser may require a click on the discovery controls before sound can play. The animations respect your device's reduced-motion setting.
+
+The two progress bars count unique names from this project's element and non-event attribute checklists, plus obsolete examples. Other attributes, such as ARIA attributes, are shown in tags but do not contribute to the count. Current event-handler attributes remain reference material in `docs/event-attributes.md`.
+
+Your discoveries and the mode setting are saved in your browser on this device when storage is available. For consistent progress across pages, use the local server at `http://localhost:8000/`. Select **Reset progress** in the discovery panel to clear both counts. Closing the discovery panel does not turn the mode off. Select the mode button again to hide the outlines.
+
 ## Screen reader on Ubuntu
 
 Ubuntu's GNOME desktop uses the Orca screen reader. Press **Super + Alt + S** to turn it on or off. The Super key usually has a Windows logo. You can also open **Settings → Accessibility → Seeing** and turn on **Screen Reader**. Orca may need to be installed first.
@@ -49,4 +59,4 @@ I have not tested this site or these instructions on Windows or macOS, so I cann
 
 - AI helped me debug JavaScript, which supports the examples but is not the main focus of the project
 - AI helped in fixing some of my CSS due to it not being the main focus of the project
-- AI will help make the checklist interactive so users can mark elements and attributes as found and track their progress.
+- AI helped make the checklist interactive so users can mark elements and attributes as found and track their progress.

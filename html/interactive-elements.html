@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="../css/styles.css" />
     <script src="../js/interactive-elements.js" defer></script>
     <script src="../js/page-navigation.js" defer></script>
+    <script src="../js/checklist.js" defer></script>
 </head>
 
 <body>
@@ -139,7 +140,7 @@
 
         <section>
             <h2 id="section-interactive-code-example">Interactive code example</h2>
-            <p>The code below shows a disclosure with a summary, followed by a button that opens a popover.</p>
+            <p>The code below shows a disclosure, a button that opens a popover, and a customisable select.</p>
             <a class="visually-hidden-focusable" href="#after-interactive-code">Skip past the interactive code
                 example</a>
             <pre tabindex="0" data-scroll-focus><code>&lt;details&gt;
@@ -153,7 +154,13 @@
 
 &lt;div id="html-tip" popover&gt;
     A short HTML tip
-&lt;/div&gt;</code></pre>
+&lt;/div&gt;
+
+&lt;select&gt;
+    &lt;button&gt;&lt;selectedcontent&gt;&lt;/selectedcontent&gt;&lt;/button&gt;
+    &lt;option&gt;HTML&lt;/option&gt;
+    &lt;option&gt;CSS&lt;/option&gt;
+&lt;/select&gt;</code></pre>
             <p id="after-interactive-code" tabindex="-1">Use details for information readers can expand and a popover
                 for brief additional content.</p>
         </section>

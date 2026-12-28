@@ -56,15 +56,19 @@
 
         <section>
             <h2 id="section-head-code-example">Head code example</h2>
-            <p>The code below shows a page's character encoding, viewport, description, title, and stylesheet link.</p>
+            <p>The code below shows a page's HTML structure, character encoding, viewport, description, title, and
+                stylesheet link.</p>
             <a class="visually-hidden-focusable" href="#after-head-code">Skip past the head code example</a>
-            <pre tabindex="0" data-scroll-focus><code>&lt;head&gt;
+            <pre tabindex="0" data-scroll-focus><code>&lt;html lang="en"&gt;
+&lt;head&gt;
     &lt;meta charset="UTF-8" /&gt;
     &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
     &lt;meta name="description" content="A short page summary" /&gt;
     &lt;title&gt;Metadata&lt;/title&gt;
     &lt;link rel="stylesheet" href="../css/styles.css" /&gt;
-&lt;/head&gt;</code></pre>
+&lt;/head&gt;
+&lt;body&gt;Page content&lt;/body&gt;
+&lt;/html&gt;</code></pre>
             <div class="tip" id="after-head-code" tabindex="-1"><strong>Tip:</strong> Write a clear title and
                 description for every page</div>
         </section>
@@ -79,9 +83,8 @@
 
         <section>
             <h2 id="section-scripts">Scripts</h2>
-            <p>This page loads a placeholder for the future checklist script using defer. The browser downloads it while
-                parsing the page, then runs it after the HTML has been parsed. The placeholder does not add behaviour
-                yet.</p>
+            <p>This page loads the discovery checklist script using defer. The browser downloads it while
+                parsing the page, then runs it after the HTML has been parsed.</p>
             <p>The code below shows a deferred script and a message for when JavaScript is disabled.</p>
             <a class="visually-hidden-focusable" href="#after-scripts-code">Skip past the scripts code example</a>
             <pre tabindex="0" data-scroll-focus><code>&lt;script src="../js/checklist.js" defer&gt;&lt;/script&gt;
