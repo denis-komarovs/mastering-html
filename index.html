@@ -38,17 +38,96 @@
         <section>
             <h2 id="section-welcome">Welcome</h2>
             <p>
-                This site is a practical reference for semantic HTML. Each page gives
-                examples to inspect, use with a keyboard, and try with a screen reader.
+                This is a hands-on learning project about semantic HTML and web accessibility. It brings together
+                practical examples of HTML elements and attributes, with tips about when and why to use them.
             </p>
+            <p>Explore the examples, inspect their source code, and try navigating the site with a keyboard or screen
+                reader.</p>
         </section>
 
         <section>
             <h2 id="section-learning-goals">Learning goals</h2>
             <ul>
-                <li>Use HTML elements for their intended meaning.</li>
-                <li>Build controls that work with a keyboard.</li>
-                <li>Understand how structure is announced by screen readers.</li>
+                <li>Explore EVERY HTML elements and attributes through practical examples</li>
+                <li>Use HTML elements for their intended meaning</li>
+                <li>Build controls that work with a keyboard</li>
+                <li>Understand how structure is announced by screen readers</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>What you can explore</h2>
+            <ul>
+                <li><a href="html/document-structure.html">Document Structure</a> and <a
+                        href="html/metadata.html">Metadata</a> explain how a page and its head are organised</li>
+                <li><a href="html/text-and-lists.html">Text and Lists</a> explores the meaning of text, quotations,
+                    lists, and more</li>
+                <li><a href="html/links-media-and-embeds.html">Links, Media, and Embeds</a> covers links, images, audio,
+                    video, and embedded content</li>
+                <li><a href="html/forms-and-status-indicators.html">Forms and Status</a>, <a
+                        href="html/tables.html">Tables</a>, and <a href="html/interactive-elements.html">Interactive
+                        Elements</a> show controls, data, and native interactions</li>
+                <li><a href="html/attributes.html">HTML Attributes</a> explores additional attributes. The <a
+                        href="html/obsolete-elements.html">Obsolete Elements</a> and <a
+                        href="html/obsolete-attributes.html">Obsolete Attributes</a> guides explain older markup and
+                    modern alternatives</li>
+            </ul>
+            <p>The project also has element, attribute, and event-attribute checklists in its docs folder.</p>
+        </section>
+
+        <section>
+            <h2>How to try the examples</h2>
+            <p>Open the site in a browser and use the navigation links to choose a topic. You can inspect the page
+                source to see how each example is built.</p>
+            <p>Some attribute examples need the local server. Run <code>node server.js</code> in the project folder and
+                open <a href="http://localhost:8000/">localhost:8000</a>. Upload examples do not save files and are
+                limited to 1 MB. Press <kbd>Ctrl</kbd> + <kbd>C</kbd> in the terminal to stop the server.</p>
+        </section>
+
+        <section>
+            <h2>Keyboard and screen reader</h2>
+            <p>Press <kbd>Tab</kbd> to reveal the skip link and move between controls. Use <kbd>Shift</kbd> +
+                <kbd>Tab</kbd> to move backwards, and <kbd>Enter</kbd> or <kbd>Space</kbd> to activate controls as
+                appropriate.
+            </p>
+            <h3>Windows</h3>
+            <p>Press <kbd>Windows</kbd> + <kbd>Ctrl</kbd> + <kbd>Enter</kbd> to turn Narrator on or off. You can also
+                press <kbd>Windows</kbd> + <kbd>Ctrl</kbd> + <kbd>N</kbd> to open Narrator settings.</p>
+            <p>I have not tested this site or these instructions on Windows, so I cannot be fully sure how well they
+                work
+                there.</p>
+
+            <h3>Linux</h3>
+            <p>On Ubuntu with GNOME, press <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd> to turn the Orca screen
+                reader on or off. You can also enable it in Accessibility settings. Orca may need to be installed first.
+            </p>
+            <p>In Orca's browse mode, use <kbd>H</kbd> to move between headings and <kbd>K</kbd> to move between links.
+                The shortcut and settings may vary on other Linux desktops.</p>
+
+            <h3>macOS</h3>
+            <p>Press <kbd>Command</kbd> + <kbd>F5</kbd> to turn VoiceOver on or off. You may also need <kbd>Fn</kbd>,
+                depending on your keyboard settings. You can also enable VoiceOver in Accessibility settings.</p>
+            <p>I have not tested this site or these instructions on macOS or Windows, so I cannot be fully sure how well
+                they work
+                there. This information was found by googling not by testing.</p>
+        </section>
+
+        <section>
+            <h2>Use of AI</h2>
+            <h3>No AI</h3>
+            <ul>
+                <li>Writing HTML</li>
+                <li>Most of CSS</li>
+                <li>Accessibility by exploring the site and testing it with a keyboard and screen reader finding issues
+                    and imporving on them</li>
+            </ul>
+            <h3>AI</h3>
+            <ul>
+                <li>AI helped me debug JavaScript, which supports the examples but is not the main focus of the project
+                </li>
+                <li>AI helped in fixing some of my CSS due to it not being the main focus of the project</li>
+                <li>AI help in making the checklist interactive so users can mark elements and attributes as found and
+                    track their progress. This is just to make the website more interactive :)</li>
             </ul>
         </section>
     </main>
