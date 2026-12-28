@@ -1,19 +1,26 @@
 /* Colours and spacing */
 :root {
     --blue-900: #123a63;
-    --blue-700: #005ea8;
+    --blue-700: #00518b;
     --blue-100: #e8f3ff;
     --blue-50: #f5f9ff;
-    --green-700: #146b40;
+    --green-700: #0e5a34;
     --green-500: #29925b;
     --ink: #1f2937;
-    --muted-ink: #526274;
+    --muted-ink: #3c4e61;
     --paper: #ffffff;
     --page: #eaf1f8;
     --border: #c9d8e6;
     --code: #132235;
+    --code-text: #f8fbff;
     --popover-shadow: rgb(18 58 99 / 25%);
     --popover-backdrop: rgb(18 58 99 / 20%);
+    --discovery-highlight: rgb(0 81 139 / 8%);
+    --discovery-found-highlight: rgb(14 90 52 / 8%);
+    --discovery-glow-strong: rgb(41 146 91 / 40%);
+    --discovery-glow-soft: rgb(41 146 91 / 30%);
+    --discovery-glow-clear: rgb(41 146 91 / 0%);
+    --system-focus: Highlight;
     --space-1: 0.25rem;
     --space-2: 0.5rem;
     --space-3: 0.75rem;
@@ -324,7 +331,7 @@ pre {
     padding: var(--space-6);
     border-radius: 0.5rem;
     background: var(--code);
-    color: #f8fbff;
+    color: var(--code-text);
     line-height: 1.5;
 }
 
@@ -741,7 +748,7 @@ canvas.embedded-example {
 
 @media (forced-colors: active) {
     :focus-visible {
-        outline-color: Highlight;
+        outline-color: var(--system-focus);
     }
 }
 
@@ -931,11 +938,11 @@ canvas.embedded-example {
 
 @keyframes discovery-progress-glow {
     0% {
-        box-shadow: 0 0 0 0 rgb(41 146 91 / 40%);
+        box-shadow: 0 0 0 0 var(--discovery-glow-strong);
     }
 
     100% {
-        box-shadow: 0 0 0 0.5rem rgb(41 146 91 / 0%);
+        box-shadow: 0 0 0 0.5rem var(--discovery-glow-clear);
     }
 }
 
@@ -969,12 +976,12 @@ canvas.embedded-example {
     position: absolute;
     border: 2px dashed var(--blue-700);
     border-radius: 0.3rem;
-    background: rgb(0 94 168 / 8%);
+    background: var(--discovery-highlight);
 }
 
 .discovery-outline.is-found {
     border-color: var(--green-700);
-    background: rgb(20 107 64 / 8%);
+    background: var(--discovery-found-highlight);
 }
 
 .discovery-outline.is-celebrating {
@@ -1010,14 +1017,14 @@ canvas.embedded-example {
 @keyframes discovery-outline-glow {
     0% {
         border-color: var(--blue-700);
-        background: rgb(0 94 168 / 8%);
-        box-shadow: 0 0 0 0.2rem rgb(41 146 91 / 30%);
+        background: var(--discovery-highlight);
+        box-shadow: 0 0 0 0.2rem var(--discovery-glow-soft);
     }
 
     100% {
         border-color: var(--green-700);
-        background: rgb(20 107 64 / 8%);
-        box-shadow: 0 0 0 0.8rem rgb(41 146 91 / 0%);
+        background: var(--discovery-found-highlight);
+        box-shadow: 0 0 0 0.8rem var(--discovery-glow-clear);
     }
 }
 
