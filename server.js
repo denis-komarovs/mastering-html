@@ -4,7 +4,7 @@ const path = require("node:path");
 const { randomBytes } = require("node:crypto");
 
 const root = __dirname;
-const mime = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".png": "image/png", ".svg": "image/svg+xml", ".vtt": "text/vtt; charset=utf-8" };
+const mime = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".png": "image/png", ".svg": "image/svg+xml", ".ico": "image/vnd.microsoft.icon", ".vtt": "text/vtt; charset=utf-8" };
 
 http.createServer((req, res) => {
     const url = new URL(req.url, "http://localhost");
@@ -23,8 +23,8 @@ http.createServer((req, res) => {
     }
     if (url.pathname === "/nonce-example") {
         const nonce = randomBytes(16).toString("base64");
-        res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Content-Security-Policy": `default-src 'none'; script-src 'nonce-${nonce}'; base-uri 'none'`, "Cache-Control": "no-store" });
-        return res.end(`<!doctype html><html lang="en"><meta charset="utf-8"><title>Nonce example</title><p id="result">JavaScript has not run.</p><script nonce="${nonce}">document.querySelector('#result').textContent = 'The script ran because its nonce matched the policy.';</script></html>`);
+        res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Content-Security-Policy": `default-src 'none'; script-src 'nonce-${nonce}'; img-src 'self'; base-uri 'none'`, "Cache-Control": "no-store" });
+        return res.end(`<!doctype html><html lang="en"><meta charset="utf-8"><title>Nonce example</title><link rel="icon" href="/favicon.ico"><p id="result">JavaScript has not run.</p><script nonce="${nonce}">document.querySelector('#result').textContent = 'The script ran because its nonce matched the policy.';</script></html>`);
     }
     const filename = path.resolve(root, "." + (url.pathname === "/" ? "/index.html" : url.pathname));
     if (!filename.startsWith(root + path.sep)) { res.writeHead(403); return res.end(); }

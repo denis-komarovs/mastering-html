@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Examples of text and list HTML elements." />
     <title>Text and Lists</title>
+    <link rel="icon" href="../favicon.ico" sizes="32x32" />
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/styles.css" />
     <script src="../js/page-navigation.js" defer></script>
@@ -13,14 +14,15 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
         <h1>Text and Lists</h1>
 
-        <nav>
+        <nav aria-label="Main">
             <ul>
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="document-structure.html">Document Structure</a></li>
-                <li><a href="text-and-lists.html">Text and Lists</a></li>
+                <li><a href="text-and-lists.html" aria-current="page">Text and Lists</a></li>
                 <li><a href="links-media-and-embeds.html">Links, Media, and Embeds</a></li>
                 <li><a href="forms-and-status-indicators.html">Forms and Status</a></li>
                 <li><a href="tables.html">Tables</a></li>
@@ -33,7 +35,7 @@
         </nav>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
         <section id="text-meaning">
             <h2 id="section-text-meaning">Text meaning</h2>
             <p><code>strong</code> marks content of strong importance, seriousness, or urgency. For example, <strong>do
@@ -51,21 +53,25 @@
                     apply</small>.</p>
             <p><code>abbr</code> marks an abbreviation. For example, <abbr title="HyperText Markup Language">HTML</abbr>
                 is the language used to structure this page.</p>
-            <aside class="tip"><strong>Tip:</strong> Choose an element based on its meaning, not just how you want it to
-                look.</aside>
+            <div class="tip"><strong>Tip:</strong> Choose an element based on its meaning, not just how you want it to
+                look.</div>
         </section>
 
         <section>
             <h2 id="section-quotations-and-code">Quotations and code</h2>
+            <p>This block quotation is an example of a longer quote.</p>
             <blockquote cite="https://example.com/cat-quote">
                 A cat needs a warm place to sleep, a toy to chase, and a person to feed it.
             </blockquote>
-            <p><cite>A cat owner</cite> said, <q cite="https://example.com/cat-quote">A cat needs a warm place to sleep,
-                    a toy to chase, and a person to feed it.</q></p>
-            <p>Use <code>&lt;code&gt;</code> for a short piece of code.</p>
-            <pre><code>&lt;p&gt;This is a paragraph&lt;/p&gt;</code></pre>
-            <aside class="tip"><strong>Tip:</strong> Use blockquote for a longer quotation and q for a short quotation
-                in a sentence.</aside>
+            <p>An example passage from the fictional <cite>Cat Care Notes</cite> uses an inline quotation: <q
+                    cite="https://example.com/cat-quote">Cats enjoy a quiet place to rest.</q></p>
+            <p>Use <code>&lt;code&gt;</code> for a short piece of code. The example below puts a sentence inside a
+                paragraph element.</p>
+            <a class="visually-hidden-focusable" href="#after-paragraph-code">Skip past the paragraph code example</a>
+            <pre tabindex="0" data-scroll-focus><code>&lt;p&gt;This is a paragraph&lt;/p&gt;</code></pre>
+            <div class="tip" id="after-paragraph-code" tabindex="-1"><strong>Tip:</strong> Use blockquote for a longer
+                quotation and q for a short quotation
+                in a sentence.</div>
         </section>
 
         <section id="lists">
@@ -98,20 +104,23 @@
                 <li><button type="button" id="example-preview">Preview page</button></li>
             </menu>
             <p id="menu-feedback" role="status">These buttons demonstrate menu actions.</p>
-            <aside class="tip"><strong>Tip:</strong> Use ul when order does not matter, ol when it does, and dl for
-                terms with descriptions. Use menu for a list of commands or actions.</aside>
+            <div class="tip"><strong>Tip:</strong> Use ul when order does not matter, ol when it does, and dl for
+                terms with descriptions. Use menu for a list of commands or actions.</div>
         </section>
 
         <section>
             <h2 id="section-figures">Figures</h2>
+            <p>The code below shows a figure containing a caption.</p>
+            <a class="visually-hidden-focusable" href="#after-figure-code">Skip past the figure code example</a>
             <figure>
-                <pre><code>&lt;figure&gt;
+                <pre tabindex="0" data-scroll-focus><code>&lt;figure&gt;
     &lt;figcaption&gt;A caption explains the figure&lt;/figcaption&gt;
 &lt;/figure&gt;</code></pre>
-                <figcaption>This figure shows example HTML for a figure and caption.</figcaption>
+                <figcaption id="after-figure-code" tabindex="-1">This figure shows example HTML for a figure and
+                    caption.</figcaption>
             </figure>
-            <aside class="tip"><strong>Tip:</strong> Use figure and figcaption when a caption belongs to an image, code
-                example, diagram, or table.</aside>
+            <div class="tip"><strong>Tip:</strong> Use figure and figcaption when a caption belongs to an image, code
+                example, diagram, or table.</div>
         </section>
 
         <section id="generic-text">
@@ -119,13 +128,14 @@
             <p>A <span class="inline-highlight">span element</span> groups inline text when no semantic element is more
                 suitable</p>
             <p>Line one then break<br />Line two</p>
-            <p>The box below is narrow enough to show where the word can break.</p>
-            <p class="narrow-example">Thisverylongwordhasawbr<wbr />breakopportunitywhenneeded</p>
+            <p>The box below visually demonstrates a long word that can break at a wbr element when space is limited.
+            </p>
+            <p class="narrow-example" aria-hidden="true">Thisverylongwordhasawbr<wbr />breakopportunitywhenneeded</p>
             <hr />
             <p>The word <u>recieve</u> is underlined as misspelt</p>
-            <p><s>£20</s> £15 is the current price</p>
-            <aside class="tip"><strong>Tip:</strong> Use span only when another element does not describe the text
-                better</aside>
+            <p>Previous price: <s>£20</s>. Current price: £15.</p>
+            <div class="tip"><strong>Tip:</strong> Use span only when another element does not describe the text
+                better</div>
         </section>
 
         <section>
@@ -135,8 +145,8 @@
             <p>The price changed from <del cite="https://example.com/prices" datetime="2026-12-23">£20</del> to
                 <ins cite="https://example.com/prices" datetime="2026-12-23">£15</ins>
             </p>
-            <aside class="tip"><strong>Tip:</strong> Use del and ins when showing a meaningful change to content
-            </aside>
+            <div class="tip"><strong>Tip:</strong> Use del and ins when showing a meaningful change to content
+            </div>
         </section>
 
         <section>
@@ -145,20 +155,21 @@
             <p>The application displays <samp>Copied to clipboard</samp></p>
             <p>The area of a circle is π × <var>r</var><sup>2</sup></p>
             <p>Water is H<sub>2</sub>O</p>
-            <aside class="tip"><strong>Tip:</strong> Use kbd for a key someone presses and samp for computer output
-            </aside>
+            <div class="tip"><strong>Tip:</strong> Use kbd for a key someone presses and samp for computer output
+            </div>
         </section>
 
         <section>
             <h2 id="section-text-direction-and-pronunciation">Text direction and pronunciation</h2>
-            <p>Visitor name: <bdi>إيان</bdi></p>
+            <p>Visitor name: <bdi lang="ar">إيان</bdi></p>
+            <p>The following example uses bdo to display English text from right to left.</p>
             <p><bdo dir="rtl">This text is displayed from right to left</bdo></p>
-            <p><ruby>漢<rp>(</rp>
+            <p><ruby lang="ja">漢<rp>(</rp>
                     <rt>kan</rt>
                     <rp>)</rp>
                 </ruby> is shown with a pronunciation annotation</p>
-            <aside class="tip"><strong>Tip:</strong> Use bdi when user content could use a different writing direction
-            </aside>
+            <div class="tip"><strong>Tip:</strong> Use bdi when user content could use a different writing direction
+            </div>
         </section>
     </main>
 

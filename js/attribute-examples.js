@@ -8,13 +8,25 @@ if (quantity && total) {
 }
 
 if (!customElements.get("learning-button")) {
-    class LearningButton extends HTMLButtonElement {
-        connectedCallback() {
-            this.addEventListener("click", () => { this.textContent = "Custom button clicked"; });
-        }
-    }
+    class LearningButton extends HTMLButtonElement { }
     try { customElements.define("learning-button", LearningButton, { extends: "button" }); } catch (error) {
         console.info("Customised built-in elements are not supported", error);
+    }
+}
+
+const learningButton = document.querySelector("#learning-button-example");
+const learningButtonFeedback = document.querySelector("#learning-button-feedback");
+learningButton?.addEventListener("click", () => {
+    if (learningButtonFeedback) learningButtonFeedback.textContent = "Custom button activated.";
+});
+
+const dialogTrigger = document.querySelector("#attribute-dialog-trigger");
+const attributeDialog = document.querySelector("#attribute-dialog");
+if (dialogTrigger && attributeDialog && !("commandForElement" in HTMLButtonElement.prototype)) {
+    if (typeof attributeDialog.showModal === "function") {
+        dialogTrigger.addEventListener("click", () => attributeDialog.showModal());
+    } else {
+        dialogTrigger.disabled = true;
     }
 }
 

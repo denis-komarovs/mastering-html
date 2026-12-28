@@ -6,22 +6,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Examples of accessible HTML form elements." />
     <title>Forms & Status Indicators</title>
+    <link rel="icon" href="../favicon.ico" sizes="32x32" />
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/styles.css" />
     <script src="../js/page-navigation.js" defer></script>
+    <script src="../js/forms-example.js" defer></script>
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
         <h1>Forms & Status Indicators</h1>
 
-        <nav>
+        <nav aria-label="Main">
             <ul>
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="document-structure.html">Document Structure</a></li>
                 <li><a href="text-and-lists.html">Text and Lists</a></li>
                 <li><a href="links-media-and-embeds.html">Links, Media, and Embeds</a></li>
-                <li><a href="forms-and-status-indicators.html">Forms and Status</a></li>
+                <li><a href="forms-and-status-indicators.html" aria-current="page">Forms and Status</a></li>
                 <li><a href="tables.html">Tables</a></li>
                 <li><a href="interactive-elements.html">Interactive Elements</a></li>
                 <li><a href="metadata.html">Metadata</a></li>
@@ -32,45 +35,55 @@
         </nav>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
         <section id="contact-form">
             <h2 id="section-contact-form">Contact form</h2>
-            <p>Try moving through this form with the Tab key</p>
+            <p>This is a practice form. No message is sent. Fields marked required must be completed.</p>
 
-            <form action="#" method="get" autocomplete="on">
+            <form id="contact-example" action="#" method="get" autocomplete="on">
                 <fieldset>
                     <legend>Your details</legend>
 
-                    <label for="name">Name</label>
-                    <input id="name" name="name" type="text" autocomplete="name" required minlength="2"
-                        placeholder="Your name" />
+                    <div class="form-field">
+                        <label for="name">Name <span aria-hidden="true">(required)</span></label>
+                        <span id="name-hint">Enter at least 2 characters</span>
+                        <input id="name" name="name" type="text" autocomplete="name" required minlength="2"
+                            aria-describedby="name-hint" placeholder="Your name" />
+                    </div>
 
-                    <label for="email">Email address</label>
-                    <input id="email" name="email" type="email" autocomplete="email" required
-                        placeholder="you@example.com" />
+                    <div class="form-field">
+                        <label for="email">Email address <span aria-hidden="true">(required)</span></label>
+                        <input id="email" name="email" type="email" autocomplete="email" required
+                            placeholder="you@example.com" />
+                    </div>
                 </fieldset>
 
                 <fieldset>
                     <legend>Your message</legend>
 
-                    <label for="topic">Topic</label>
-                    <select id="topic" name="topic" required>
-                        <option value="" selected disabled>Choose a topic</option>
-                        <optgroup label="Core topics">
-                            <option value="html">HTML</option>
-                            <option value="accessibility">Accessibility</option>
-                        </optgroup>
-                        <optgroup label="Other">
-                            <option value="other">Other</option>
-                        </optgroup>
-                    </select>
+                    <div class="form-field">
+                        <label for="topic">Topic <span aria-hidden="true">(required)</span></label>
+                        <select id="topic" name="topic" required>
+                            <option value="" selected disabled>Choose a topic</option>
+                            <optgroup label="Core topics">
+                                <option value="html">HTML</option>
+                                <option value="accessibility">Accessibility</option>
+                            </optgroup>
+                            <optgroup label="Other">
+                                <option value="other">Other</option>
+                            </optgroup>
+                        </select>
+                    </div>
 
-                    <aside class="tip"><strong>Tip:</strong> Use optgroup to organise related options in a long list.
-                    </aside>
+                    <div class="tip"><strong>Tip:</strong> Use optgroup to organise related options in a long list.
+                    </div>
 
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="5" maxlength="500" required
-                        placeholder="Write your message"></textarea>
+                    <div class="form-field">
+                        <label for="message">Message <span aria-hidden="true">(required)</span></label>
+                        <span id="message-hint">Maximum 500 characters</span>
+                        <textarea id="message" name="message" rows="5" maxlength="500" required
+                            aria-describedby="message-hint" placeholder="Write your message"></textarea>
+                    </div>
                 </fieldset>
 
                 <fieldset>
@@ -79,6 +92,11 @@
                     <label class="choice"><input type="radio" name="contact-method" value="email" checked />
                         Email</label>
                     <label class="choice"><input type="radio" name="contact-method" value="phone" /> Phone</label>
+                    <div class="form-field">
+                        <label for="phone">Phone number</label>
+                        <span id="phone-hint">Required if you choose phone</span>
+                        <input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-hint" />
+                    </div>
                     <label class="choice"><input type="checkbox" name="updates" value="yes" /> Send me learning
                         updates</label>
                 </fieldset>
@@ -96,54 +114,63 @@
                 </fieldset>
 
                 <div class="form-actions">
-                    <button type="submit">Send message</button>
+                    <button type="submit" id="contact-submit" disabled>Submit practice form</button>
                     <button type="reset">Clear form</button>
                 </div>
             </form>
+            <p id="contact-feedback" role="status"></p>
+            <noscript>
+                <p>Enable JavaScript to submit the practice form. No message will be sent.</p>
+            </noscript>
 
-            <aside class="tip"><strong>Tip:</strong> Every form control needs a visible label that tells people what to
-                enter or choose</aside>
+            <div class="tip"><strong>Tip:</strong> Every form control needs a visible label that tells people what to
+                enter or choose</div>
         </section>
 
         <section>
             <h2 id="section-form-code-example">Form code example</h2>
-            <pre><code>&lt;label for="email"&gt;Email address&lt;/label&gt;
+            <p>The example below connects an email label to its input and makes the field required.</p>
+            <a class="visually-hidden-focusable" href="#after-form-code">Skip past the form code example</a>
+            <pre tabindex="0" data-scroll-focus><code>&lt;label for="email"&gt;Email address&lt;/label&gt;
 &lt;input
     id="email"
     name="email"
     type="email"
     autocomplete="email"
     required /&gt;</code></pre>
-            <aside class="tip"><strong>Tip:</strong> The label for value must match the input id value</aside>
+            <div class="tip" id="after-form-code" tabindex="-1"><strong>Tip:</strong> The label for value must match the
+                input id value</div>
         </section>
 
         <section id="status-progress">
             <h2 id="section-progress">Progress</h2>
             <label for="checklist-progress">Checklist progress</label>
             <progress id="checklist-progress" value="6" max="10">6 out of 10</progress>
-            <p>Six out of ten sections are complete</p>
-            <aside class="tip"><strong>Tip:</strong> Use progress for a task that is moving towards completion</aside>
+            <p>Example: six out of ten sections are complete. This value is fixed.</p>
+            <div class="tip"><strong>Tip:</strong> Use progress for a task that is moving towards completion</div>
         </section>
 
         <section>
             <h2 id="section-meter">Meter</h2>
             <label for="accessibility-score">Accessibility score</label>
             <meter id="accessibility-score" value="0.8" min="0" max="1" low="0.4" high="0.75" optimum="1">80%</meter>
-            <p>A meter shows a measurement within a known range</p>
-            <aside class="tip"><strong>Tip:</strong> Use meter for a measurement, not the progress of a task</aside>
+            <p>Example: the accessibility score is 80% of the maximum. This value is fixed.</p>
+            <div class="tip"><strong>Tip:</strong> Use meter for a measurement, not the progress of a task</div>
         </section>
 
         <section>
             <h2 id="section-output">Output</h2>
             <p>Your practice score is <output name="practice-score">7 out of 10</output></p>
             <p>Output is usually updated by a calculation, but this example uses a fixed result</p>
-            <aside class="tip"><strong>Tip:</strong> Use output when an interface calculates and displays a result
-            </aside>
+            <div class="tip"><strong>Tip:</strong> Use output when an interface calculates and displays a result
+            </div>
         </section>
 
         <section>
             <h2 id="section-status-code-example">Status code example</h2>
-            <pre><code>&lt;label for="checklist-progress"&gt;Checklist progress&lt;/label&gt;
+            <p>The example below labels a progress indicator and shows a meter with low, high, and optimum values.</p>
+            <a class="visually-hidden-focusable" href="#after-status-code">Skip past the status code example</a>
+            <pre tabindex="0" data-scroll-focus><code>&lt;label for="checklist-progress"&gt;Checklist progress&lt;/label&gt;
 &lt;progress id="checklist-progress" value="6" max="10"&gt;
     6 out of 10
 &lt;/progress&gt;
@@ -151,6 +178,7 @@
 &lt;meter value="0.8" min="0" max="1" low="0.4" high="0.75" optimum="1"&gt;
     80%
 &lt;/meter&gt;</code></pre>
+            <p id="after-status-code" tabindex="-1">These examples use fixed values to demonstrate the elements.</p>
         </section>
     </main>
 

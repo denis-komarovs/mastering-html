@@ -6,19 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Examples of semantic document structure elements." />
     <title>Document Structure</title>
+    <link rel="icon" href="../favicon.ico" sizes="32x32" />
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/styles.css" />
     <script src="../js/page-navigation.js" defer></script>
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
         <h1>Document Structure</h1>
 
-        <nav>
+        <nav aria-label="Main">
             <ul>
                 <li><a href="../index.html">Home</a></li>
-                <li><a href="document-structure.html">Document Structure</a></li>
+                <li><a href="document-structure.html" aria-current="page">Document Structure</a></li>
                 <li><a href="text-and-lists.html">Text and Lists</a></li>
                 <li><a href="links-media-and-embeds.html">Links, Media, and Embeds</a></li>
                 <li><a href="forms-and-status-indicators.html">Forms and Status</a></li>
@@ -32,16 +34,16 @@
         </nav>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
         <search>
             <h2 id="section-search-controls">Search controls</h2>
             <form class="search-form" action="https://www.google.com/search" method="get" target="_blank"
                 rel="noopener">
                 <label for="site-search">Search Google (opens in a new tab)</label>
                 <input id="site-search" name="q" type="search" placeholder="Search Google from this page" />
-                <button type="submit">Search</button>
+                <button type="submit" aria-label="Search Google (opens in a new tab)">Search Google</button>
             </form>
-            <aside class="tip"><strong>Tip:</strong> Use search to group controls whose purpose is searching.</aside>
+            <div class="tip"><strong>Tip:</strong> Use search to group controls whose purpose is searching.</div>
         </search>
 
         <section>
@@ -55,23 +57,25 @@
         <section>
             <h2 id="section-this-is-a-heading-2-inside-a-section">Planning a web page</h2>
             <p>A page is easier to understand when related information is organised into clearly labelled groups.</p>
-            <aside class="tip"><strong>Tip:</strong> Use section to group content with the same topic.</aside>
+            <div class="tip"><strong>Tip:</strong> Use section to group content with the same topic.</div>
         </section>
 
         <article>
             <header>
                 <h2 id="section-this-is-a-heading-2-inside-an-article">A beginner's guide to semantic HTML</h2>
                 <p>Published on <time datetime="2026-12-10">10 December 2026</time>.</p>
-                <aside class="tip"><strong>Tip:</strong> Use time for a date, time, or duration that machines can
-                    understand.</aside>
+                <div class="tip"><strong>Tip:</strong> Use time for a date, time, or duration that machines can
+                    understand.</div>
             </header>
 
-            <aside class="tip"><strong>Tip:</strong> Use article for self-contained content that could stand on its own.
-            </aside>
+            <div class="tip"><strong>Tip:</strong> Use article for self-contained content that could stand on its own.
+            </div>
 
             <section>
                 <h3>Organising a page</h3>
                 <p>Start with the main parts of the page, then group related content within them.</p>
+                <p>This example uses headings through level 6 to demonstrate the hierarchy. Most articles do not need
+                    this many levels.</p>
 
                 <h4>Grouping related content</h4>
                 <p>Use sections when content forms a distinct topic with its own heading.</p>
@@ -85,21 +89,24 @@
 
             <footer>
                 <p>Written by Denis Komarovs.</p>
-                <aside class="tip"><strong>Tip:</strong> Use an article footer for author, copyright, or related
-                    information.</aside>
+                <div class="tip"><strong>Tip:</strong> Use an article footer for author, copyright, or related
+                    information.</div>
             </footer>
         </article>
 
         <aside>
             <h2 id="section-this-is-a-heading-2-inside-an-aside">Related reading</h2>
             <p>Explore <a href="text-and-lists.html">text and lists</a> for more ways to give content meaning.</p>
-            <aside class="tip"><strong>Tip:</strong> Use aside for related information that is not essential to the main
-                content.</aside>
+            <div class="tip"><strong>Tip:</strong> Use aside for related information that is not essential to the main
+                content.</div>
         </aside>
 
         <section>
             <h2 id="section-structure-code-example">Structure code example</h2>
-            <pre><code>&lt;header&gt;
+            <p>A typical page has a header with a title and navigation, a main area containing the page content, and a
+                footer. The code below shows how those elements fit together.</p>
+            <a class="visually-hidden-focusable" href="#after-structure-code">Skip past the code example</a>
+            <pre tabindex="0" data-scroll-focus><code>&lt;header&gt;
     &lt;h1&gt;Page title&lt;/h1&gt;
     &lt;nav&gt;...&lt;/nav&gt;
 &lt;/header&gt;
@@ -111,16 +118,18 @@
 &lt;/main&gt;
 
 &lt;footer&gt;...&lt;/footer&gt;</code></pre>
-            <aside class="tip"><strong>Tip:</strong> Use a code block when showing code over multiple lines.</aside>
+            <div class="tip" id="after-structure-code" tabindex="-1"><strong>Tip:</strong> Use a code block when showing
+                code over multiple lines.</div>
         </section>
     </main>
 
     <footer>
         <address>
-            Contact: <a href="mailto:hello@example.com">hello@example.com</a>
+            <span aria-hidden="true">Contact: </span><a href="mailto:hello@example.com"
+                aria-label="Contact: hello@example.com">hello@example.com</a>
         </address>
-        <aside class="tip"><strong>Tip:</strong> Use address for contact details for the page or article author.</aside>
-        <aside class="tip"><strong>Tip:</strong> Use the page footer for copyright, contact, or site-wide links.</aside>
+        <div class="tip"><strong>Tip:</strong> Use address for contact details for the page or article author.</div>
+        <div class="tip"><strong>Tip:</strong> Use the page footer for copyright, contact, or site-wide links.</div>
     </footer>
 </body>
 

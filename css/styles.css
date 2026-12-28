@@ -217,6 +217,38 @@ main>article>footer>*+* {
 }
 
 /* Links and navigation */
+/* Hide a link visually until it receives keyboard focus while keeping it available to screen readers */
+.visually-hidden-focusable:not(:focus) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+.visually-hidden-focusable:focus {
+    display: inline-block;
+}
+
+.skip-link {
+    position: fixed;
+    top: var(--space-2);
+    left: var(--space-2);
+    z-index: 100;
+    padding: var(--space-3) var(--space-4);
+    background: var(--paper);
+    color: var(--blue-900);
+    transform: translateY(-200%);
+}
+
+.skip-link:focus {
+    transform: none;
+}
+
 a {
     color: var(--blue-700);
     text-decoration-thickness: 0.12em;
@@ -227,7 +259,7 @@ a:hover {
     color: var(--blue-900);
 }
 
-a:focus-visible {
+:focus-visible {
     outline: 3px solid var(--blue-700);
     outline-offset: 4px;
 }
@@ -238,6 +270,11 @@ nav ul {
     gap: var(--space-2) var(--space-5);
     padding: 0;
     list-style: none;
+}
+
+nav a[aria-current="page"] {
+    color: var(--blue-900);
+    font-weight: 700;
 }
 
 /* Undo the normal list-item margin so menu buttons align in a row */
@@ -399,14 +436,6 @@ select {
 
 textarea {
     resize: vertical;
-}
-
-input:focus-visible,
-textarea:focus-visible,
-select:focus-visible,
-button:focus-visible {
-    outline: 3px solid var(--blue-700);
-    outline-offset: 2px;
 }
 
 .form-actions {
@@ -628,7 +657,8 @@ canvas.embedded-example {
         padding: 0;
     }
 
-    nav {
+    nav,
+    .skip-link {
         display: none;
     }
 
@@ -636,5 +666,11 @@ canvas.embedded-example {
         position: static;
         max-height: none;
         overflow: visible;
+    }
+}
+
+@media (forced-colors: active) {
+    :focus-visible {
+        outline-color: Highlight;
     }
 }

@@ -7,7 +7,7 @@
     <title>HTML Attributes</title>
     <link rel="preload" href="../assets/small.png" as="image" imagesrcset="../assets/small.png 320w"
         imagesizes="300px" />
-    <link rel="icon" href="../assets/small.png" sizes="any" />
+    <link rel="icon" href="../favicon.ico" sizes="32x32" />
     <link rel="mask-icon" href="../assets/mask-icon.svg" color="#005ea8" />
     <link rel="alternate" href="metadata.html" title="Metadata examples" />
     <link rel="stylesheet" href="../css/reset.css" disabled />
@@ -16,7 +16,7 @@
     <link rel="stylesheet" href="../css/styles.css" title="Site styles" />
     <script type="module" src="../js/attribute-examples.js"></script>
     <script async src="../js/attribute-async.js" crossorigin="anonymous"
-        integrity="sha384-4GEVIatGPMnrP45iYQcxbT8hK98gggeguO3xOf6oBDhG7XenIMVBSUMrntd48AaM"></script>
+        integrity="sha384-nv4Vbuzt0q91VW2CCazyY8fattgzDZZXwa7Fvr0wIO72Rp2NsBeX01o9tTLsMM+V"></script>
     <script nomodule src="../js/attribute-legacy.js"></script>
     <style blocking="render">
         .attribute-example-note {
@@ -27,9 +27,10 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
         <h1>HTML Attributes</h1>
-        <nav>
+        <nav aria-label="Main">
             <ul>
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="document-structure.html">Document Structure</a></li>
@@ -39,15 +40,16 @@
                 <li><a href="tables.html">Tables</a></li>
                 <li><a href="interactive-elements.html">Interactive Elements</a></li>
                 <li><a href="metadata.html">Metadata</a></li>
-                <li><a href="attributes.html">HTML Attributes</a></li>
+                <li><a href="attributes.html" aria-current="page">HTML Attributes</a></li>
                 <li><a href="obsolete-elements.html">Obsolete Elements</a></li>
                 <li><a href="obsolete-attributes.html">Obsolete Attributes</a></li>
             </ul>
         </nav>
     </header>
-    <main>
+    <main id="main-content" tabindex="-1">
         <section>
             <h2 id="section-editing-and-input-hints">Editing and input hints</h2>
+            <p>Use example values in these fields. Submitting the form includes them in the page URL.</p>
             <p contenteditable="true" spellcheck="true" title="Click to edit this text" tabindex="0">Edit this sentence
                 and try the spell checker.</p>
             <p draggable="true">This sentence can be dragged.</p>
@@ -81,8 +83,8 @@
                 </div>
                 <button type="submit">Validate example</button>
             </form>
-            <aside class="tip"><strong>Tip:</strong> Input hints depend on the browser and device. The pattern is
-                checked when the form is submitted.</aside>
+            <div class="tip"><strong>Tip:</strong> Input hints depend on the browser and device. The pattern is
+                checked when the form is submitted.</div>
         </section>
         <section>
             <h2 id="section-lists-and-disclosures">Lists and disclosures</h2>
@@ -107,8 +109,8 @@
             </fieldset>
             <p inert>This text is visible, but its <a href="../index.html">link cannot be activated</a> while inert.</p>
             <p hidden>This content is hidden from the page.</p>
-            <aside class="tip"><strong>Tip:</strong> Hidden content is not displayed. Inert content remains visible but
-                cannot be interacted with.</aside>
+            <div class="tip"><strong>Tip:</strong> Hidden content is not displayed. Inert content remains visible but
+                cannot be interacted with and is removed from the accessibility tree while inert.</div>
         </section>
         <section>
             <h2 id="section-links-and-images">Links and images</h2>
@@ -119,7 +121,8 @@
         </section>
         <section>
             <h2 id="section-form-submission-options">Form submission options</h2>
-            <p>These forms submit to the same page to demonstrate validation and submission options.</p>
+            <p>These forms submit to the same page to demonstrate validation and submission options. Use example values
+                because submitted values appear in the URL.</p>
             <form class="compact-form" id="submission-example" name="submission-example" action="attributes.html"
                 method="get" accept-charset="UTF-8" target="_self">
                 <div class="form-field">
@@ -149,15 +152,19 @@
         </section>
         <section>
             <h2 id="section-table-relationships">Table relationships</h2>
-            <div class="table-wrapper" role="region" aria-label="Learning schedule table" tabindex="0">
+            <p id="attribute-table-hint">If the full table does not fit, focus it and use the left and right arrow keys
+                to scroll.</p>
+            <div class="table-wrapper" role="region" aria-label="Learning schedule table"
+                aria-describedby="attribute-table-hint" tabindex="0">
                 <table>
                     <caption>Learning schedule</caption>
+                    <colgroup span="1"></colgroup>
                     <colgroup span="2"></colgroup>
-                    <colgroup span="2"></colgroup>
+                    <colgroup span="1"></colgroup>
                     <thead>
                         <tr>
                             <th id="topic-heading" rowspan="2" scope="col" abbr="Topic">Topic</th>
-                            <th colspan="2" scope="colgroup">Practice</th>
+                            <th id="practice-heading" colspan="2" scope="colgroup">Practice</th>
                             <th id="notes-heading" rowspan="2" scope="col">Notes</th>
                         </tr>
                         <tr>
@@ -168,27 +175,32 @@
                     <tbody>
                         <tr>
                             <th id="html-heading" scope="row">HTML</th>
-                            <td headers="html-heading reading-heading">30 minutes</td>
-                            <td headers="html-heading coding-heading">45 minutes</td>
+                            <td headers="html-heading practice-heading reading-heading">30 minutes</td>
+                            <td headers="html-heading practice-heading coding-heading">45 minutes</td>
                             <td headers="html-heading notes-heading">Review forms</td>
                         </tr>
                     </tbody>
                 </table>
             </div>
-            <aside class="tip"><strong>Tip:</strong> Use colspan and rowspan to span cells, and headers to associate
-                complex data cells with their headings.</aside>
+            <div class="tip"><strong>Tip:</strong> Use colspan and rowspan to span cells, and headers to associate
+                complex data cells with their headings.</div>
         </section>
         <section>
             <h2 id="section-media-and-embedded-pages">Media and embedded pages</h2>
-            <iframe class="responsive-frame" title="A small example document" name="attribute-frame" sandbox
-                allow="fullscreen" allowfullscreen referrerpolicy="no-referrer"
+            <h3>Embedded document</h3>
+            <a class="visually-hidden-focusable" href="#attribute-video-heading">Skip past the embedded document</a>
+            <iframe class="responsive-frame" title="Document demonstrating the srcdoc attribute" name="attribute-frame"
+                sandbox allow="fullscreen" allowfullscreen referrerpolicy="no-referrer"
                 srcdoc="&lt;p&gt;This document is written in the srcdoc attribute.&lt;/p&gt;"></iframe>
-            <video controls muted loop autoplay playsinline preload="none" poster="../assets/medium.png" width="480">
+            <h3 id="attribute-video-heading" tabindex="-1">Video example</h3>
+            <video controls muted loop autoplay playsinline preload="none" poster="../assets/medium.png" width="480"
+                aria-label="Flower video demonstrating media attributes" aria-describedby="attribute-video-description">
                 <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm"
                     type="video/webm" />
                 Your browser does not support video.
             </video>
-            <p>The muted video requests autoplay and loops. Browsers may block autoplay, so use the controls if needed.
+            <p id="attribute-video-description">A flower moves gently in the wind. The muted video requests autoplay
+                and loops. Browsers may block autoplay, so use the controls if needed.
             </p>
             <img src="../assets/small.png" srcset="../assets/small.png 320w" sizes="(max-width: 40rem) 100vw, 300px"
                 alt="A brown tabby cat" width="320" height="480" fetchpriority="low" />
@@ -204,10 +216,12 @@
         </section>
         <section>
             <h2 id="section-dialog-and-modern-controls">Dialog and modern controls</h2>
-            <button type="button" commandfor="attribute-dialog" command="show-modal">Open dialog</button>
-            <dialog id="attribute-dialog" closedby="any">
-                <h3>Dialog example</h3>
-                <p>Close with the button or Escape.</p>
+            <button type="button" id="attribute-dialog-trigger" commandfor="attribute-dialog" command="show-modal">Open
+                dialog</button>
+            <dialog id="attribute-dialog" closedby="any" aria-labelledby="attribute-dialog-title"
+                aria-describedby="attribute-dialog-description">
+                <h3 id="attribute-dialog-title">Dialog example</h3>
+                <p id="attribute-dialog-description">Close with the button or Escape.</p>
                 <form method="dialog"><button autofocus>Close</button></form>
             </dialog>
             <div class="form-field">
@@ -215,7 +229,7 @@
                 <input id="colour-example" type="color" alpha colorspace="limited-srgb" />
             </div>
             <p><label class="choice"><input type="checkbox" switch /> Example switch</label></p>
-            <aside class="tip"><strong>Tip:</strong> Some newer attributes depend on browser support.</aside>
+            <div class="tip"><strong>Tip:</strong> Some newer attributes depend on browser support.</div>
         </section>
         <section>
             <h2 id="section-more-attribute-examples">More attribute examples</h2>
@@ -229,7 +243,7 @@
                 <input id="quantity-example" type="number" value="2" min="0" />
             </div>
             <p>Total at £5 each: £<output id="total-example" for="quantity-example">10</output></p>
-            <dialog open style="position: static; margin: 0">
+            <dialog open aria-label="Non-modal dialog example" style="position: static; margin: 0">
                 <p>This is a non-modal dialog shown with the open attribute.</p>
             </dialog>
             <div>
@@ -252,14 +266,19 @@
                 </div>
                 <button type="submit" formenctype="multipart/form-data">Send example upload</button>
             </form>
-            <p><a href="/map-result"><img src="../assets/small.png" alt="Click the cat to send image coordinates"
-                        width="120" height="180" ismap /></a></p>
+            <p><a href="/map-result"><img src="../assets/small.png"
+                        alt="Send a position from the cat image to the server" width="120" height="180" ismap /></a></p>
+            <p>The image map sends the position selected with a pointer. To try the result without a pointer,
+                <a href="/map-result?60,90">open the result for example coordinates 60, 90</a>.
+            </p>
             <p><a href="/ping-result" ping="/ping">Send an example ping</a> · <a href="/nonce-example">Open the nonce
                     example</a></p>
             <p>Neither the uploaded file nor the ping is saved.</p>
-            <iframe class="responsive-frame" title="Base target example"
+            <a class="visually-hidden-focusable" href="#learning-button-example">Skip past the base target example</a>
+            <iframe class="responsive-frame" title="Base target example with a link that opens in a new tab"
                 srcdoc="&lt;!doctype html&gt;&lt;html lang='en'&gt;&lt;head&gt;&lt;base target='_blank'&gt;&lt;title&gt;Base target example&lt;/title&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;The base target opens this &lt;a href='../index.html'&gt;home link&lt;/a&gt; in a new tab.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
-            <button type="button" is="learning-button">Customised button</button>
+            <button type="button" is="learning-button" id="learning-button-example">Customised button</button>
+            <p id="learning-button-feedback" role="status"></p>
             <form><label>Custom read-only field <learning-field name="example" readonly></learning-field></label></form>
             <div headingoffset="1">
                 <h3>Heading offset example</h3>
@@ -282,7 +301,10 @@
             <p>Some attributes depend on a server, a security policy, a custom element, or a particular browser. The
                 following examples show their syntax. They are not active on this page.</p>
             <h3>Loading and security</h3>
-            <pre><code>&lt;link rel="preload" href="photo.jpg" as="image"
+            <p>The code below illustrates resource loading and a content security policy.</p>
+            <a class="visually-hidden-focusable" href="#after-loading-code">Skip past the loading and security code
+                example</a>
+            <pre tabindex="0" data-scroll-focus><code>&lt;link rel="preload" href="photo.jpg" as="image"
       imagesrcset="small.jpg 400w, large.jpg 800w" imagesizes="100vw"&gt;
 &lt;script src="app.js" async crossorigin="anonymous"
         integrity="sha384-REPLACE_WITH_REAL_HASH"&gt;&lt;/script&gt;
@@ -290,26 +312,34 @@
 &lt;script nomodule src="fallback.js"&gt;&lt;/script&gt;
 &lt;style blocking="render" nonce="SERVER_GENERATED_VALUE"&gt;/* styles */&lt;/style&gt;
 &lt;meta http-equiv="content-security-policy" content="default-src 'self'"&gt;</code></pre>
-            <p>Integrity needs the resource's real hash. A nonce must be generated by the server for each response and
+            <p id="after-loading-code" tabindex="-1">Integrity needs the resource's real hash. A nonce must be generated
+                by the server for each response and
                 included in its content security policy. A static example cannot demonstrate those protections.</p>
             <h3>Forms and image maps</h3>
-            <pre><code>&lt;form action="/upload" method="post" enctype="multipart/form-data"&gt;
+            <p>The code below shows a file upload form, an output, and a server-side image map.</p>
+            <a class="visually-hidden-focusable" href="#after-forms-code">Skip past the forms and image maps code
+                example</a>
+            <pre tabindex="0" data-scroll-focus><code>&lt;form action="/upload" method="post" enctype="multipart/form-data"&gt;
     &lt;input type="file" name="photo"&gt;
     &lt;button formenctype="multipart/form-data"&gt;Upload&lt;/button&gt;
 &lt;/form&gt;
 &lt;output for="quantity price"&gt;0&lt;/output&gt;
 &lt;a href="/map"&gt;&lt;img src="map.png" alt="Map" ismap&gt;&lt;/a&gt;</code></pre>
-            <p>File uploads and server-side image maps require a server. An output's <code>for</code> identifies the
+            <p id="after-forms-code" tabindex="-1">File uploads and server-side image maps require a server. An output's
+                <code>for</code> identifies the
                 controls involved. JavaScript is still needed to calculate the result.</p>
             <h3>Declarative shadow roots</h3>
-            <pre><code>&lt;div&gt;
+            <p>The code below defines a declarative shadow root with a slot and configuration attributes.</p>
+            <a class="visually-hidden-focusable" href="#after-shadow-code">Skip past the shadow root code example</a>
+            <pre tabindex="0" data-scroll-focus><code>&lt;div&gt;
     &lt;template shadowrootmode="open" shadowrootclonable
               shadowrootdelegatesfocus shadowrootserializable
               shadowrootslotassignment="manual"&gt;
         &lt;slot&gt;&lt;/slot&gt;
     &lt;/template&gt;
 &lt;/div&gt;</code></pre>
-            <p>Declarative shadow-root options and custom element registries are advanced features with differing
+            <p id="after-shadow-code" tabindex="-1">Declarative shadow-root options and custom element registries are
+                advanced features with differing
                 browser
                 support. They control how a component's isolated content is created and accessed.</p>
             <h3>Other specialised attributes</h3>
@@ -334,7 +364,8 @@
                 </div>
                 <div>
                     <dt><code>color</code>, <code>sizes</code>, <code>disabled</code> and <code>title</code> on
-                        <code>link</code></dt>
+                        <code>link</code>
+                    </dt>
                     <dd>Configure certain icon links or stylesheet links. A stylesheet title can identify a stylesheet
                         set.</dd>
                 </div>

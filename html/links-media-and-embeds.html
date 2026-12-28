@@ -6,21 +6,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Examples of links, images, and media HTML elements." />
     <title>Links, Media, & Embedded Content</title>
+    <link rel="icon" href="../favicon.ico" sizes="32x32" />
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/styles.css" />
     <script src="../js/canvas-example.js" defer></script>
+    <script src="../js/responsive-image.js" defer></script>
     <script src="../js/page-navigation.js" defer></script>
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
         <h1>Links, Media &amp; Embeds</h1>
-        <nav>
+        <nav aria-label="Main">
             <ul>
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="document-structure.html">Document Structure</a></li>
                 <li><a href="text-and-lists.html">Text and Lists</a></li>
-                <li><a href="links-media-and-embeds.html">Links, Media, and Embeds</a></li>
+                <li><a href="links-media-and-embeds.html" aria-current="page">Links, Media, and Embeds</a></li>
                 <li><a href="forms-and-status-indicators.html">Forms and Status</a></li>
                 <li><a href="tables.html">Tables</a></li>
                 <li><a href="interactive-elements.html">Interactive Elements</a></li>
@@ -32,15 +35,15 @@
         </nav>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
         <section id="links">
             <h2 id="section-links">Links</h2>
             <p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">Read the HTML reference on MDN</a></p>
             <p><a href="https://www.w3.org/WAI/" target="_blank" rel="noopener">Open the W3C accessibility introduction
                     in a new tab</a></p>
             <p><a href="mailto:hello@example.com">Send an email</a></p>
-            <aside class="tip"><strong>Tip:</strong> Link text should explain where the link goes without relying on
-                surrounding text.</aside>
+            <div class="tip"><strong>Tip:</strong> Link text should explain where the link goes without relying on
+                surrounding text.</div>
         </section>
 
         <section>
@@ -50,9 +53,11 @@
                     height="480" loading="lazy" />
                 <figcaption>A local image with meaningful alternative text</figcaption>
             </figure>
-            <aside class="tip"><strong>Tip:</strong> Use alt text to describe useful image information. Decorative
-                images use <code>alt=""</code>.</aside>
-            <pre><code>&lt;img
+            <div class="tip"><strong>Tip:</strong> Use alt text to describe useful image information. Decorative
+                images use <code>alt=""</code>.</div>
+            <p>The code below shows the image source, description, and dimensions.</p>
+            <a class="visually-hidden-focusable" href="#section-responsive-images">Skip past the image code example</a>
+            <pre tabindex="0" data-scroll-focus><code>&lt;img
     src="small.png"
     alt="A close-up of a brown tabby cat"
     width="320"
@@ -60,37 +65,46 @@
         </section>
 
         <section>
-            <h2 id="section-responsive-images">Responsive images</h2>
-            <picture class="responsive-image">
-                <source media="(min-width: 64rem)" srcset="../assets/large.png" width="1600" height="1067" />
-                <source media="(min-width: 40rem)" srcset="../assets/medium.png" width="800" height="1200" />
-                <img src="../assets/small.png" alt="" width="320" height="480" loading="lazy" />
+            <h2 id="section-responsive-images" tabindex="-1">Responsive images</h2>
+            <picture class="responsive-image" id="responsive-photo">
+                <source media="(min-width: 64rem)" srcset="../assets/large.png" width="1600" height="1067"
+                    data-alt="Snow-covered mountains above a green valley" />
+                <source media="(min-width: 40rem)" srcset="../assets/medium.png" width="800" height="1200"
+                    data-alt="A path through a forest of tall trees" />
+                <img src="../assets/small.png"
+                    alt="A photograph of a cat, a forest, or mountains, depending on screen width"
+                    data-alt="A close-up of a brown tabby cat" width="320" height="480" loading="lazy" />
             </picture>
             <p>Small screens use the cat, medium screens use the forest, and large screens use the mountain. These
-                images
-                are decorative examples, so the image uses an empty alt attribute.</p>
-            <aside class="tip"><strong>Tip:</strong> Use picture when you need different image files for different
-                screen conditions.</aside>
-            <aside class="tip"><strong>Tip:</strong> Make sure you reduce the pixel size of the images before importing
+                images show different subjects, so JavaScript updates the image description to match the selected
+                source.</p>
+            <div class="tip"><strong>Tip:</strong> Use picture when you need different image files for different
+                screen conditions. Normally, choose images that share the same meaning so one alt text works for all of
+                them.</div>
+            <div class="tip"><strong>Tip:</strong> Make sure you reduce the pixel size of the images before importing
                 to make sure
-                it loads quickly.</aside>
-            <pre><code>&lt;picture&gt;
+                it loads quickly.</div>
+            <p>The code below selects an image source based on the screen width.</p>
+            <a class="visually-hidden-focusable" href="#section-audio-and-video">Skip past the picture code example</a>
+            <pre tabindex="0" data-scroll-focus><code>&lt;picture&gt;
     &lt;source media="(min-width: 64rem)" srcset="large.png" /&gt;
     &lt;source media="(min-width: 40rem)" srcset="medium.png" /&gt;
-    &lt;img src="small.png" alt="" /&gt;
+    &lt;img src="small.png" alt="A photograph of a cat, a forest, or mountains" /&gt;
 &lt;/picture&gt;</code></pre>
         </section>
 
         <section id="audio-video">
-            <h2 id="section-audio-and-video">Audio and video</h2>
-            <h3>Audio</h3>
-            <audio controls preload="metadata">
+            <h2 id="section-audio-and-video" tabindex="-1">Audio and video</h2>
+            <h3 id="horse-audio-title">Audio: Horse sound</h3>
+            <audio controls preload="metadata" aria-labelledby="horse-audio-title">
                 <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
                 Your browser does not support the audio element.
             </audio>
+            <p>Audio description: A horse vocalises. There is no spoken dialogue.</p>
 
-            <h3>Video</h3>
-            <video controls width="480" preload="metadata">
+            <h3 id="flower-video-title">Video: Flower in the wind</h3>
+            <video controls width="480" preload="metadata" aria-labelledby="flower-video-title"
+                aria-describedby="flower-video-description">
                 <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm"
                     type="video/webm" />
                 <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
@@ -99,10 +113,13 @@
                     srclang="en" />
                 Your browser does not support the video element.
             </video>
-            <aside class="tip"><strong>Tip:</strong> Use controls so people can pause, seek, and change the volume. Add
+            <p id="flower-video-description">Visual description: A flower moves gently in the wind.</p>
+            <div class="tip"><strong>Tip:</strong> Use controls so people can pause, seek, and change the volume. Add
                 captions with track when a video includes speech or meaningful sounds. This silent clip uses a text
-                description track for its visual content. Browser support for description tracks varies.</aside>
-            <pre><code>&lt;video controls&gt;
+                description track for its visual content. Browser support for description tracks varies.</div>
+            <p>The code below provides video sources and a visual description track.</p>
+            <a class="visually-hidden-focusable" href="#section-embedded-document">Skip past the video code example</a>
+            <pre tabindex="0" data-scroll-focus><code>&lt;video controls&gt;
     &lt;source src="video.webm" type="video/webm" /&gt;
     &lt;source src="video.mp4" type="video/mp4" /&gt;
     &lt;track kind="descriptions" src="description.vtt" srclang="en" label="English" /&gt;
@@ -110,23 +127,32 @@
         </section>
 
         <section id="embedded-document">
-            <h2 id="section-embedded-document">Embedded document</h2>
+            <h2 id="section-embedded-document" tabindex="-1">Embedded document</h2>
+            <a class="visually-hidden-focusable" href="#section-embedded-resource">Skip past the embedded document</a>
             <iframe class="embedded-example" title="The forms and status indicators page" loading="lazy"
                 src="forms-and-status-indicators.html#status-progress">
                 Your browser does not support inline frames.
             </iframe>
-            <aside class="tip"><strong>Tip:</strong> An iframe embeds another document.</aside>
+            <div class="tip"><strong>Tip:</strong> An iframe embeds another document.</div>
         </section>
 
         <section>
-            <h2 id="section-embedded-resource">Embedded resource</h2>
-            <object class="embedded-example" data="../assets/medium.png" type="image/png" width="600" height="300">
-                <p>The image could not be embedded. <a href="../assets/medium.png">Open it directly</a>.</p>
+            <h2 id="section-embedded-resource" tabindex="-1">Embedded resource</h2>
+            <h3>Object example</h3>
+            <object class="embedded-example" data="../assets/medium.png" type="image/png" width="600" height="300"
+                role="img" aria-label="A path through a forest of tall trees"
+                title="Forest photograph embedded with object">
+                <p>The forest image could not be embedded.</p>
             </object>
-            <p><embed src="../assets/small.png" type="image/png" width="180" height="120" /></p>
-            <aside class="tip"><strong>Tip:</strong> Object and embed can display a resource inside a page. Object can
+            <p>A path through a forest of tall trees. <a href="../assets/medium.png">Open the forest image</a>.</p>
+
+            <h3>Embed example</h3>
+            <p><embed src="../assets/small.png" type="image/png" width="180" height="120" role="img"
+                    aria-label="A close-up of a brown tabby cat" title="Cat photograph embedded with embed" /></p>
+            <p>A close-up of a brown tabby cat. <a href="../assets/small.png">Open the cat image</a>.</p>
+            <div class="tip"><strong>Tip:</strong> Object and embed can display a resource inside a page. Object can
                 also provide fallback content, such as a link to a PDF if it cannot be displayed.
-            </aside>
+            </div>
         </section>
 
         <section>
@@ -141,7 +167,7 @@
 
         <section>
             <h2 id="section-image-map">Image map</h2>
-            <div class="horizontal-scroll">
+            <div class="horizontal-scroll" role="region" aria-label="Scrollable image map" tabindex="0">
                 <img class="fixed-size-image" src="../assets/small.png" alt="A brown tabby cat" usemap="#cat-map"
                     width="160" height="240" />
             </div>

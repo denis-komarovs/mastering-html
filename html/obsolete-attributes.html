@@ -6,15 +6,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Recognise obsolete HTML attributes and their modern alternatives." />
     <title>Obsolete HTML Attributes</title>
+    <link rel="icon" href="../favicon.ico" sizes="32x32" />
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/styles.css" />
     <script src="../js/page-navigation.js" defer></script>
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
         <h1>Obsolete HTML Attributes</h1>
-        <nav>
+        <nav aria-label="Main">
             <ul>
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="document-structure.html">Document Structure</a></li>
@@ -26,22 +28,25 @@
                 <li><a href="metadata.html">Metadata</a></li>
                 <li><a href="attributes.html">HTML Attributes</a></li>
                 <li><a href="obsolete-elements.html">Obsolete Elements</a></li>
-                <li><a href="obsolete-attributes.html">Obsolete Attributes</a></li>
+                <li><a href="obsolete-attributes.html" aria-current="page">Obsolete Attributes</a></li>
             </ul>
         </nav>
     </header>
-    <main>
+    <main id="main-content" tabindex="-1">
         <section>
             <h2 id="section-recognising-old-attributes">Recognising old attributes</h2>
             <p>Older HTML used attributes to control presentation, embed plugins, and connect to browser-specific
                 features. The examples below are displayed as text so they can be studied without using the obsolete
                 markup.</p>
-            <aside class="tip"><strong>Tip:</strong> An attribute can be obsolete on one element but still valid on
-                another. For example, <code>for</code> is valid on <code>label</code> and <code>output</code>.</aside>
+            <p id="obsolete-attributes-table-hint">If a table does not fit, focus it and use the left and right arrow
+                keys to scroll.</p>
+            <div class="tip"><strong>Tip:</strong> An attribute can be obsolete on one element but still valid on
+                another. For example, <code>for</code> is valid on <code>label</code> and <code>output</code>.</div>
         </section>
         <section>
             <h2 id="section-presentation-and-tables">Presentation and tables</h2>
-            <div class="table-wrapper">
+            <div class="table-wrapper" role="region" aria-label="Old presentation and table attributes"
+                aria-describedby="obsolete-attributes-table-hint" tabindex="0">
                 <table>
                     <caption>Old presentation and table attributes</caption>
                     <thead>
@@ -92,16 +97,21 @@
                     </tbody>
                 </table>
             </div>
-            <pre><code>&lt;!-- Old --&gt;
+            <p>The code compares old table presentation attributes with a table styled using a CSS class.</p>
+            <a class="visually-hidden-focusable" href="#after-obsolete-attributes-code">Skip past the obsolete
+                attributes code example</a>
+            <pre tabindex="0" data-scroll-focus><code>&lt;!-- Old --&gt;
 &lt;table bgcolor="lightblue" cellpadding="8"&gt;...&lt;/table&gt;
 
 &lt;!-- Modern --&gt;
 &lt;table class="example-table"&gt;...&lt;/table&gt;</code></pre>
-            <p>Use a stylesheet to set the modern table's background and cell padding.</p>
+            <p id="after-obsolete-attributes-code" tabindex="-1">Use a stylesheet to set the modern table's background
+                and cell padding.</p>
         </section>
         <section>
             <h2 id="section-links-scripts-and-images">Links, scripts, and images</h2>
-            <div class="table-wrapper">
+            <div class="table-wrapper" role="region" aria-label="Old link, script, and image attributes"
+                aria-describedby="obsolete-attributes-table-hint" tabindex="0">
                 <table>
                     <caption>Old link, script, and image attributes</caption>
                     <thead>
@@ -167,7 +177,8 @@
         </section>
         <section>
             <h2 id="section-plugins-frames-and-data-binding">Plugins, frames, and data binding</h2>
-            <div class="table-wrapper">
+            <div class="table-wrapper" role="region" aria-label="Other obsolete attributes"
+                aria-describedby="obsolete-attributes-table-hint" tabindex="0">
                 <table>
                     <caption>Other obsolete attributes</caption>
                     <thead>

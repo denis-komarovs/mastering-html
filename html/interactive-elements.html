@@ -4,8 +4,9 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Examples of interactive HTML elements that work without JavaScript." />
+    <meta name="description" content="Examples of interactive HTML elements and keyboard controls." />
     <title>Interactive Elements</title>
+    <link rel="icon" href="../favicon.ico" sizes="32x32" />
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/styles.css" />
     <script src="../js/interactive-elements.js" defer></script>
@@ -13,10 +14,11 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
         <h1>Interactive Elements</h1>
 
-        <nav>
+        <nav aria-label="Main">
             <ul>
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="document-structure.html">Document Structure</a></li>
@@ -24,7 +26,7 @@
                 <li><a href="links-media-and-embeds.html">Links, Media, and Embeds</a></li>
                 <li><a href="forms-and-status-indicators.html">Forms and Status</a></li>
                 <li><a href="tables.html">Tables</a></li>
-                <li><a href="interactive-elements.html">Interactive Elements</a></li>
+                <li><a href="interactive-elements.html" aria-current="page">Interactive Elements</a></li>
                 <li><a href="metadata.html">Metadata</a></li>
                 <li><a href="attributes.html">HTML Attributes</a></li>
                 <li><a href="obsolete-elements.html">Obsolete Elements</a></li>
@@ -33,9 +35,10 @@
         </nav>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
         <section>
             <h2 id="section-details-and-summary">Details and summary</h2>
+            <p>Focus a question and press Enter or Space to show or hide its answer.</p>
 
             <details>
                 <summary>What is semantic HTML?</summary>
@@ -48,35 +51,41 @@
                 <p>The summary is the visible control that opens and closes a details section</p>
             </details>
 
-            <aside class="tip"><strong>Tip:</strong> Use details and summary for optional information that people can
-                show when they want it</aside>
+            <div class="tip"><strong>Tip:</strong> Use details and summary for optional information that people can
+                show when they want it</div>
         </section>
 
         <section>
             <h2 id="section-popover">Popover</h2>
-            <p>A popover can be shown and hidden with HTML alone in modern browsers</p>
+            <p>A popover can be shown and hidden with HTML alone in modern browsers. Press Escape or use the close
+                button to dismiss the tip.</p>
 
-            <button type="button" popovertarget="html-popover">Show HTML tip</button>
+            <button id="open-popover" type="button" popovertarget="html-popover">Show HTML tip</button>
 
             <div id="html-popover" popover>
                 <h3>HTML tip</h3>
                 <p>Use a button for an action and a link for navigation</p>
-                <button type="button" popovertarget="html-popover" popovertargetaction="hide">Close tip</button>
+                <button id="close-popover" type="button" popovertarget="html-popover" popovertargetaction="hide">Close
+                    tip</button>
             </div>
 
-            <aside class="tip"><strong>Tip:</strong> Popovers work well for short extra information, not essential
-                content</aside>
+            <div class="tip"><strong>Tip:</strong> Popovers work well for short extra information, not essential
+                content</div>
         </section>
 
         <section>
             <h2 id="section-dialog">Dialog</h2>
-            <button id="open-dialog" type="button">Open dialog</button>
-            <dialog id="html-dialog" aria-labelledby="dialog-title">
+            <button id="open-dialog" type="button" disabled>Open dialog</button>
+            <dialog id="html-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
                 <h3 id="dialog-title">A native dialog</h3>
-                <p>A dialog is for a focused task or message that needs attention.</p>
+                <p id="dialog-description">A dialog is for a focused task or message that needs attention. Press Escape
+                    or use the close button to return to the page.</p>
                 <button id="close-dialog" type="button">Close dialog</button>
             </dialog>
-            <aside class="tip"><strong>Tip:</strong> Use a dialog sparingly for important, focused interactions.</aside>
+            <noscript>
+                <p>Enable JavaScript to try the dialog example.</p>
+            </noscript>
+            <div class="tip"><strong>Tip:</strong> Use a dialog sparingly for important, focused interactions.</div>
         </section>
 
         <section>
@@ -85,8 +94,8 @@
                 <span slot="title">Reusable lesson card</span>
                 <span slot="content">The template creates this card, and slots place these two pieces of content.</span>
             </lesson-card>
-            <aside class="tip"><strong>Tip:</strong> Templates hold reusable markup. Slots are placeholders inside a
-                web component for content supplied by the page.</aside>
+            <div class="tip"><strong>Tip:</strong> Templates hold reusable markup. Slots are placeholders inside a
+                web component for content supplied by the page.</div>
         </section>
 
         <template id="lesson-card-template">
@@ -115,7 +124,8 @@
 
         <section>
             <h2 id="section-selected-content">Selected content</h2>
-            <select class="selected-content-example" aria-label="Choose a learning topic">
+            <label for="learning-topic">Choose a learning topic</label>
+            <select class="selected-content-example" id="learning-topic">
                 <button type="button">
                     <selectedcontent></selectedcontent>
                 </button>
@@ -129,7 +139,10 @@
 
         <section>
             <h2 id="section-interactive-code-example">Interactive code example</h2>
-            <pre><code>&lt;details&gt;
+            <p>The code below shows a disclosure with a summary, followed by a button that opens a popover.</p>
+            <a class="visually-hidden-focusable" href="#after-interactive-code">Skip past the interactive code
+                example</a>
+            <pre tabindex="0" data-scroll-focus><code>&lt;details&gt;
     &lt;summary&gt;What is semantic HTML?&lt;/summary&gt;
     &lt;p&gt;HTML that describes content meaning&lt;/p&gt;
 &lt;/details&gt;
@@ -141,6 +154,8 @@
 &lt;div id="html-tip" popover&gt;
     A short HTML tip
 &lt;/div&gt;</code></pre>
+            <p id="after-interactive-code" tabindex="-1">Use details for information readers can expand and a popover
+                for brief additional content.</p>
         </section>
     </main>
 
